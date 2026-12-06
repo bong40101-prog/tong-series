@@ -2,14 +2,14 @@
   "schema": 2,
   "country": "KR",
   "source": "https://trends.google.com/trending?geo=KR&hours=24&hl=ko",
-  "updatedAt": "2026-12-05T21:28:00.443493+00:00",
+  "updatedAt": "2026-12-06T02:40:06.793105+00:00",
   "items": [
     {
-      "title": "오경미",
-      "traffic": "10000"
+      "title": "하지원",
+      "traffic": "50000"
     },
     {
-      "title": "오픈ai",
+      "title": "캐디",
       "traffic": "20000"
     },
     {
@@ -17,27 +17,47 @@
       "traffic": "20000"
     },
     {
-      "title": "역주행",
+      "title": "드라마",
       "traffic": "20000"
+    },
+    {
+      "title": "헨리 여권 지수",
+      "traffic": "5000"
+    },
+    {
+      "title": "바르셀로나 대 셀타 비고",
+      "traffic": "5000"
+    },
+    {
+      "title": "브렌트퍼드 대 맨 시티",
+      "traffic": "5000"
     },
     {
       "title": "통장",
-      "traffic": "20000"
+      "traffic": "50000"
     },
     {
-      "title": "캐디",
-      "traffic": "20000"
+      "title": "이호재",
+      "traffic": "2000"
+    },
+    {
+      "title": "날씨",
+      "traffic": "200000"
     },
     {
       "title": "소연",
       "traffic": "5000"
     },
     {
-      "title": "이서진",
-      "traffic": "20000"
+      "title": "송해",
+      "traffic": "2000"
     },
     {
-      "title": "헨리 여권 지수",
+      "title": "강남구",
+      "traffic": "2000"
+    },
+    {
+      "title": "옥주현",
       "traffic": "2000"
     },
     {
@@ -45,44 +65,24 @@
       "traffic": "5000"
     },
     {
-      "title": "우승",
-      "traffic": "10000"
-    },
-    {
-      "title": "브렌트퍼드 대 맨 시티",
-      "traffic": "2000"
-    },
-    {
       "title": "애스턴 빌라 대 크리스털 팰리스",
-      "traffic": "2000"
-    },
-    {
-      "title": "연차",
       "traffic": "5000"
-    },
-    {
-      "title": "노팅엄 포레스트 대 브라이턴",
-      "traffic": "1000"
-    },
-    {
-      "title": "ufc",
-      "traffic": "5000"
-    },
-    {
-      "title": "라이프치히 대 마인츠 05",
-      "traffic": "2000"
-    },
-    {
-      "title": "김보민",
-      "traffic": "2000"
     },
     {
       "title": "지예은",
-      "traffic": "1000"
+      "traffic": "2000"
     },
     {
-      "title": "이호재",
-      "traffic": "1000"
+      "title": "예방 접종",
+      "traffic": "2000"
+    },
+    {
+      "title": "bwf 월드투어 파이널",
+      "traffic": "2000"
+    },
+    {
+      "title": "성과급",
+      "traffic": "2000"
     }
   ],
   "groups": [
@@ -93,17 +93,17 @@
       "source": "https://trends.google.com/trending?geo=KR&hours=24&hl=ko",
       "method": "google_feed_order",
       "googleCategoryIds": [],
-      "updatedAt": "2026-12-05T21:28:00.443493+00:00",
+      "updatedAt": "2026-12-06T02:40:06.793105+00:00",
       "status": "ok",
       "refreshFailed": false,
-      "totalAvailable": 177,
+      "totalAvailable": 147,
       "items": [
         {
-          "title": "오경미",
-          "traffic": "10000"
+          "title": "하지원",
+          "traffic": "50000"
         },
         {
-          "title": "오픈ai",
+          "title": "캐디",
           "traffic": "20000"
         },
         {
@@ -111,27 +111,47 @@
           "traffic": "20000"
         },
         {
-          "title": "역주행",
+          "title": "드라마",
           "traffic": "20000"
+        },
+        {
+          "title": "헨리 여권 지수",
+          "traffic": "5000"
+        },
+        {
+          "title": "바르셀로나 대 셀타 비고",
+          "traffic": "5000"
+        },
+        {
+          "title": "브렌트퍼드 대 맨 시티",
+          "traffic": "5000"
         },
         {
           "title": "통장",
-          "traffic": "20000"
+          "traffic": "50000"
         },
         {
-          "title": "캐디",
-          "traffic": "20000"
+          "title": "이호재",
+          "traffic": "2000"
+        },
+        {
+          "title": "날씨",
+          "traffic": "200000"
         },
         {
           "title": "소연",
           "traffic": "5000"
         },
         {
-          "title": "이서진",
-          "traffic": "20000"
+          "title": "송해",
+          "traffic": "2000"
         },
         {
-          "title": "헨리 여권 지수",
+          "title": "강남구",
+          "traffic": "2000"
+        },
+        {
+          "title": "옥주현",
           "traffic": "2000"
         },
         {
@@ -139,44 +159,24 @@
           "traffic": "5000"
         },
         {
-          "title": "우승",
-          "traffic": "10000"
-        },
-        {
-          "title": "브렌트퍼드 대 맨 시티",
-          "traffic": "2000"
-        },
-        {
           "title": "애스턴 빌라 대 크리스털 팰리스",
-          "traffic": "2000"
-        },
-        {
-          "title": "연차",
           "traffic": "5000"
-        },
-        {
-          "title": "노팅엄 포레스트 대 브라이턴",
-          "traffic": "1000"
-        },
-        {
-          "title": "ufc",
-          "traffic": "5000"
-        },
-        {
-          "title": "라이프치히 대 마인츠 05",
-          "traffic": "2000"
-        },
-        {
-          "title": "김보민",
-          "traffic": "2000"
         },
         {
           "title": "지예은",
-          "traffic": "1000"
+          "traffic": "2000"
         },
         {
-          "title": "이호재",
-          "traffic": "1000"
+          "title": "예방 접종",
+          "traffic": "2000"
+        },
+        {
+          "title": "bwf 월드투어 파이널",
+          "traffic": "2000"
+        },
+        {
+          "title": "성과급",
+          "traffic": "2000"
         }
       ]
     },
@@ -189,15 +189,11 @@
       "googleCategoryIds": [
         5
       ],
-      "updatedAt": "2026-12-05T21:28:00.443493+00:00",
+      "updatedAt": "2026-12-06T02:40:06.793105+00:00",
       "status": "ok",
       "refreshFailed": false,
-      "totalAvailable": 8,
+      "totalAvailable": 7,
       "items": [
-        {
-          "title": "닭",
-          "traffic": "50000"
-        },
         {
           "title": "방어",
           "traffic": "2000"
@@ -237,57 +233,13 @@
       "googleCategoryIds": [
         4
       ],
-      "updatedAt": "2026-12-05T21:28:00.443493+00:00",
+      "updatedAt": "2026-12-06T02:40:06.793105+00:00",
       "status": "ok",
       "refreshFailed": false,
-      "totalAvailable": 171,
+      "totalAvailable": 169,
       "items": [
         {
-          "title": "캐디",
-          "traffic": "20000"
-        },
-        {
-          "title": "소연",
-          "traffic": "5000"
-        },
-        {
-          "title": "이서진",
-          "traffic": "20000"
-        },
-        {
-          "title": "안성훈",
-          "traffic": "10000"
-        },
-        {
-          "title": "태진아",
-          "traffic": "5000"
-        },
-        {
-          "title": "김보민",
-          "traffic": "2000"
-        },
-        {
-          "title": "이호재",
-          "traffic": "5000"
-        },
-        {
-          "title": "지예은",
-          "traffic": "1000"
-        },
-        {
-          "title": "100 일 의 거짓말",
-          "traffic": "20000"
-        },
-        {
-          "title": "기프트",
-          "traffic": "20000"
-        },
-        {
-          "title": "김훈",
-          "traffic": "200"
-        },
-        {
-          "title": "n서울타워",
+          "title": "하지원",
           "traffic": "50000"
         },
         {
@@ -295,7 +247,7 @@
           "traffic": "50000"
         },
         {
-          "title": "홍서범",
+          "title": "캐디",
           "traffic": "20000"
         },
         {
@@ -303,24 +255,68 @@
           "traffic": "10000"
         },
         {
-          "title": "장영란",
+          "title": "진자림",
           "traffic": "20000"
         },
         {
-          "title": "정을영",
+          "title": "이호재",
+          "traffic": "10000"
+        },
+        {
+          "title": "소연",
+          "traffic": "5000"
+        },
+        {
+          "title": "태진아",
+          "traffic": "5000"
+        },
+        {
+          "title": "안성훈",
+          "traffic": "10000"
+        },
+        {
+          "title": "유하",
+          "traffic": "10000"
+        },
+        {
+          "title": "지예은",
+          "traffic": "2000"
+        },
+        {
+          "title": "김장훈",
+          "traffic": "5000"
+        },
+        {
+          "title": "김보민",
+          "traffic": "2000"
+        },
+        {
+          "title": "김훈",
+          "traffic": "1000"
+        },
+        {
+          "title": "기프트",
+          "traffic": "20000"
+        },
+        {
+          "title": "조윤희",
+          "traffic": "2000"
+        },
+        {
+          "title": "신의구슬",
+          "traffic": "2000"
+        },
+        {
+          "title": "박정수",
           "traffic": "50000"
         },
         {
-          "title": "박철규",
+          "title": "조진웅",
           "traffic": "10000"
         },
         {
-          "title": "이찬원",
-          "traffic": "10000"
-        },
-        {
-          "title": "현혹",
-          "traffic": "20000"
+          "title": "대탈출 도시괴담",
+          "traffic": "5000"
         }
       ]
     },
@@ -331,7 +327,7 @@
       "source": "https://trends.google.com/trending?geo=KR&hours=168&hl=ko",
       "method": "related_keyword_filter",
       "googleCategoryIds": [],
-      "updatedAt": "2026-12-05T21:28:00.443493+00:00",
+      "updatedAt": "2026-12-06T02:40:06.793105+00:00",
       "status": "ok",
       "refreshFailed": false,
       "totalAvailable": 0,
@@ -346,29 +342,21 @@
       "googleCategoryIds": [
         1
       ],
-      "updatedAt": "2026-12-05T21:28:00.443493+00:00",
+      "updatedAt": "2026-12-06T02:40:06.793105+00:00",
       "status": "ok",
       "refreshFailed": false,
-      "totalAvailable": 17,
+      "totalAvailable": 15,
       "items": [
         {
           "title": "패밀리 카",
-          "traffic": "50000"
-        },
-        {
-          "title": "사업",
-          "traffic": "500"
-        },
-        {
-          "title": "현대 아이오닉",
           "traffic": "100000"
         },
         {
-          "title": "현대 싼타페",
-          "traffic": "5000"
+          "title": "아이오닉 5",
+          "traffic": "10000"
         },
         {
-          "title": "로보택시",
+          "title": "현대 싼타페",
           "traffic": "5000"
         },
         {
@@ -430,7 +418,7 @@
       "googleCategoryIds": [
         19
       ],
-      "updatedAt": "2026-12-05T21:28:00.443493+00:00",
+      "updatedAt": "2026-12-06T02:40:06.793105+00:00",
       "status": "ok",
       "refreshFailed": false,
       "totalAvailable": 10,
@@ -452,6 +440,10 @@
           "traffic": "1000"
         },
         {
+          "title": "부산 도시철도",
+          "traffic": "1000"
+        },
+        {
           "title": "잔도",
           "traffic": "500"
         },
@@ -462,10 +454,6 @@
         {
           "title": "보현산댐 출렁다리",
           "traffic": "200"
-        },
-        {
-          "title": "제주특별자치도",
-          "traffic": "1000"
         },
         {
           "title": "에어로케이",
@@ -486,21 +474,17 @@
       "googleCategoryIds": [
         3
       ],
-      "updatedAt": "2026-12-05T21:28:00.443493+00:00",
+      "updatedAt": "2026-12-06T02:40:06.793105+00:00",
       "status": "ok",
       "refreshFailed": false,
-      "totalAvailable": 239,
+      "totalAvailable": 230,
       "items": [
         {
           "title": "부자 아빠 가난한 아빠",
-          "traffic": "50000"
+          "traffic": "100000"
         },
         {
-          "title": "오픈ai",
-          "traffic": "20000"
-        },
-        {
-          "title": "비트코인 시세",
+          "title": "권상우",
           "traffic": "10000"
         },
         {
@@ -508,19 +492,55 @@
           "traffic": "5000"
         },
         {
-          "title": "권상우",
+          "title": "성과급",
           "traffic": "10000"
         },
         {
-          "title": "btc",
+          "title": "xrp",
           "traffic": "2000"
+        },
+        {
+          "title": "kf-21 보라매",
+          "traffic": "1000"
         },
         {
           "title": "은행원",
           "traffic": "1000"
         },
         {
+          "title": "bitcoin",
+          "traffic": "2000"
+        },
+        {
+          "title": "콩",
+          "traffic": "500"
+        },
+        {
           "title": "사업",
+          "traffic": "10000"
+        },
+        {
+          "title": "주가",
+          "traffic": "20000"
+        },
+        {
+          "title": "대한민국 과학기술정보통신부",
+          "traffic": "500"
+        },
+        {
+          "title": "국도",
+          "traffic": "1000"
+        },
+        {
+          "title": "서호정",
+          "traffic": "500"
+        },
+        {
+          "title": "조원태",
+          "traffic": "200"
+        },
+        {
+          "title": "청년",
           "traffic": "500"
         },
         {
@@ -528,47 +548,15 @@
           "traffic": "200000"
         },
         {
-          "title": "xrp",
+          "title": "적금",
           "traffic": "1000"
-        },
-        {
-          "title": "현대 아이오닉",
-          "traffic": "100000"
-        },
-        {
-          "title": "주가",
-          "traffic": "20000"
-        },
-        {
-          "title": "서호정",
-          "traffic": "200"
         },
         {
           "title": "주주",
           "traffic": "20000"
         },
         {
-          "title": "소방관",
-          "traffic": "5000"
-        },
-        {
-          "title": "최윤정",
-          "traffic": "10000"
-        },
-        {
-          "title": "삼성그룹",
-          "traffic": "20000"
-        },
-        {
-          "title": "철도망",
-          "traffic": "10000"
-        },
-        {
-          "title": "닭",
-          "traffic": "50000"
-        },
-        {
-          "title": "김구라",
+          "title": "재건축",
           "traffic": "20000"
         }
       ]
@@ -583,22 +571,22 @@
         15,
         18
       ],
-      "updatedAt": "2026-12-05T21:28:00.443493+00:00",
+      "updatedAt": "2026-12-06T02:40:06.793105+00:00",
       "status": "ok",
       "refreshFailed": false,
-      "totalAvailable": 28,
+      "totalAvailable": 27,
       "items": [
         {
           "title": "메모리 부족",
           "traffic": "2000"
         },
         {
-          "title": "반도체 산업",
-          "traffic": "1000"
-        },
-        {
           "title": "갤럭시 s27",
           "traffic": "5000"
+        },
+        {
+          "title": "반도체 산업",
+          "traffic": "1000"
         },
         {
           "title": "삼성",
@@ -619,10 +607,6 @@
         {
           "title": "기상",
           "traffic": "500"
-        },
-        {
-          "title": "tsmc",
-          "traffic": "2000"
         },
         {
           "title": "5세대 이동 통신",
@@ -649,10 +633,6 @@
           "traffic": "200"
         },
         {
-          "title": "뮤즈",
-          "traffic": "100"
-        },
-        {
           "title": "소프트웨어 개발",
           "traffic": "1000"
         },
@@ -661,12 +641,20 @@
           "traffic": "200"
         },
         {
+          "title": "뮤즈",
+          "traffic": "100"
+        },
+        {
           "title": "기온",
           "traffic": "100"
         },
         {
           "title": "아이폰 듀오",
           "traffic": "100"
+        },
+        {
+          "title": "티빙",
+          "traffic": "2000"
         }
       ]
     },
@@ -679,11 +667,15 @@
       "googleCategoryIds": [
         17
       ],
-      "updatedAt": "2026-12-05T21:28:00.443493+00:00",
+      "updatedAt": "2026-12-06T02:40:06.793105+00:00",
       "status": "ok",
       "refreshFailed": false,
-      "totalAvailable": 238,
+      "totalAvailable": 236,
       "items": [
+        {
+          "title": "원태인",
+          "traffic": "50000"
+        },
         {
           "title": "첼시 대 리버풀",
           "traffic": "20000"
@@ -693,23 +685,23 @@
           "traffic": "20000"
         },
         {
+          "title": "바르셀로나 대 셀타 비고",
+          "traffic": "10000"
+        },
+        {
           "title": "브렌트퍼드 대 맨 시티",
-          "traffic": "2000"
-        },
-        {
-          "title": "애스턴 빌라 대 크리스털 팰리스",
-          "traffic": "2000"
-        },
-        {
-          "title": "노팅엄 포레스트 대 브라이턴",
-          "traffic": "1000"
-        },
-        {
-          "title": "ufc",
           "traffic": "5000"
         },
         {
-          "title": "라이프치히 대 마인츠 05",
+          "title": "애스턴 빌라 대 크리스털 팰리스",
+          "traffic": "5000"
+        },
+        {
+          "title": "bwf 월드투어 파이널",
+          "traffic": "2000"
+        },
+        {
+          "title": "배구",
           "traffic": "2000"
         },
         {
@@ -717,52 +709,48 @@
           "traffic": "2000"
         },
         {
-          "title": "barcelona vs celta",
-          "traffic": "500"
-        },
-        {
-          "title": "울브스 대 사우샘프턴",
-          "traffic": "2000"
-        },
-        {
           "title": "박준용",
           "traffic": "2000"
         },
         {
-          "title": "비야레알 대 레알 소시에다드",
+          "title": "라이프치히 대 마인츠 05",
+          "traffic": "2000"
+        },
+        {
+          "title": "노팅엄 포레스트 대 브라이턴",
+          "traffic": "1000"
+        },
+        {
+          "title": "barcelona vs celta",
+          "traffic": "1000"
+        },
+        {
+          "title": "프로시노네 대 인테르",
+          "traffic": "1000"
+        },
+        {
+          "title": "뉴잉글랜드 대 콜럼버스 크루",
           "traffic": "200"
         },
         {
-          "title": "man utd vs coventry city",
-          "traffic": "5000"
+          "title": "fc barcelona vs rc celta de vigo standings",
+          "traffic": "500"
         },
         {
-          "title": "맨유",
-          "traffic": "5000"
+          "title": "이적",
+          "traffic": "100000"
+        },
+        {
+          "title": "비야레알 대 레알 소시에다드",
+          "traffic": "500"
         },
         {
           "title": "바이에른 대 파더보른",
           "traffic": "20000"
         },
         {
-          "title": "박진만",
-          "traffic": "100000"
-        },
-        {
-          "title": "레버쿠젠 대 묀헨글라트바흐",
-          "traffic": "500"
-        },
-        {
-          "title": "원태인",
-          "traffic": "50000"
-        },
-        {
-          "title": "ngoại hạng anh",
-          "traffic": "1000"
-        },
-        {
-          "title": "토트넘 대 풀럼",
-          "traffic": "20000"
+          "title": "맨유",
+          "traffic": "10000"
         }
       ]
     },
@@ -775,11 +763,15 @@
       "googleCategoryIds": [
         7
       ],
-      "updatedAt": "2026-12-05T21:28:00.443493+00:00",
+      "updatedAt": "2026-12-06T02:40:06.793105+00:00",
       "status": "ok",
       "refreshFailed": false,
-      "totalAvailable": 24,
+      "totalAvailable": 23,
       "items": [
+        {
+          "title": "예방 접종",
+          "traffic": "2000"
+        },
         {
           "title": "식도암",
           "traffic": "10000"
@@ -797,19 +789,15 @@
           "traffic": "2000"
         },
         {
-          "title": "산후우울증",
-          "traffic": "20000"
-        },
-        {
-          "title": "로봇",
-          "traffic": "2000"
-        },
-        {
           "title": "혈액 검사",
           "traffic": "5000"
         },
         {
           "title": "근육",
+          "traffic": "2000"
+        },
+        {
+          "title": "로봇",
           "traffic": "2000"
         },
         {
@@ -833,10 +821,6 @@
           "traffic": "1000"
         },
         {
-          "title": "혈관",
-          "traffic": "1000"
-        },
-        {
           "title": "실신",
           "traffic": "200"
         },
@@ -849,16 +833,20 @@
           "traffic": "1000"
         },
         {
-          "title": "도박",
-          "traffic": "200"
-        },
-        {
           "title": "노로바이러스",
           "traffic": "1000"
         },
         {
+          "title": "도박",
+          "traffic": "200"
+        },
+        {
           "title": "백신",
           "traffic": "500"
+        },
+        {
+          "title": "세균",
+          "traffic": "200"
         }
       ]
     }
