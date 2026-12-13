@@ -2,22 +2,18 @@
   "schema": 2,
   "country": "KR",
   "source": "https://trends.google.com/trending?geo=KR&hours=24&hl=ko",
-  "updatedAt": "2026-12-12T08:29:28.954225+00:00",
+  "updatedAt": "2026-12-13T00:28:44.596064+00:00",
   "items": [
     {
-      "title": "배당",
-      "traffic": "100000"
+      "title": "날씨",
+      "traffic": "200000"
     },
     {
-      "title": "구준엽",
+      "title": "김선근",
       "traffic": "20000"
     },
     {
-      "title": "은행",
-      "traffic": "20000"
-    },
-    {
-      "title": "고현정",
+      "title": "박현호",
       "traffic": "20000"
     },
     {
@@ -25,63 +21,67 @@
       "traffic": "20000"
     },
     {
-      "title": "개고기",
+      "title": "윤문식",
       "traffic": "10000"
     },
     {
-      "title": "김선근",
-      "traffic": "5000"
+      "title": "걷기",
+      "traffic": "10000"
+    },
+    {
+      "title": "김정은",
+      "traffic": "10000"
+    },
+    {
+      "title": "리버풀 대 리즈 유나이티드",
+      "traffic": "10000"
     },
     {
       "title": "이원주",
       "traffic": "10000"
     },
     {
-      "title": "위고 요리스",
-      "traffic": "20000"
-    },
-    {
-      "title": "넥슨라이브",
-      "traffic": "10000"
-    },
-    {
-      "title": "광주 대 서울e",
-      "traffic": "5000"
-    },
-    {
-      "title": "김정은",
-      "traffic": "5000"
-    },
-    {
       "title": "백하나",
       "traffic": "5000"
     },
     {
-      "title": "정지선",
-      "traffic": "5000"
-    },
-    {
-      "title": "강성태",
-      "traffic": "10000"
-    },
-    {
-      "title": "삼성 갤럭시 폴드",
+      "title": "폐기물",
       "traffic": "5000"
     },
     {
       "title": "김가연",
+      "traffic": "5000"
+    },
+    {
+      "title": "아 던트 뉴스",
       "traffic": "2000"
     },
     {
-      "title": "유재석",
+      "title": "이병헌",
       "traffic": "2000"
     },
     {
-      "title": "걷기",
+      "title": "psg 대 파리",
+      "traffic": "5000"
+    },
+    {
+      "title": "박상원",
       "traffic": "2000"
     },
     {
-      "title": "폐기물",
+      "title": "나는 solo, 그 후 사랑은 계속된다",
+      "traffic": "1000"
+    },
+    {
+      "title": "fifa u-17 월드컵",
+      "traffic": "10000"
+    },
+    {
+      "title": "정지선",
+      "traffic": "10000"
+    },
+    {
+      "title": "로또",
       "traffic": "5000"
     }
   ],
@@ -93,25 +93,21 @@
       "source": "https://trends.google.com/trending?geo=KR&hours=24&hl=ko",
       "method": "google_feed_order",
       "googleCategoryIds": [],
-      "updatedAt": "2026-12-12T08:29:28.954225+00:00",
+      "updatedAt": "2026-12-13T00:28:44.596064+00:00",
       "status": "ok",
       "refreshFailed": false,
-      "totalAvailable": 139,
+      "totalAvailable": 149,
       "items": [
         {
-          "title": "배당",
-          "traffic": "100000"
+          "title": "날씨",
+          "traffic": "200000"
         },
         {
-          "title": "구준엽",
+          "title": "김선근",
           "traffic": "20000"
         },
         {
-          "title": "은행",
-          "traffic": "20000"
-        },
-        {
-          "title": "고현정",
+          "title": "박현호",
           "traffic": "20000"
         },
         {
@@ -119,63 +115,67 @@
           "traffic": "20000"
         },
         {
-          "title": "개고기",
+          "title": "윤문식",
           "traffic": "10000"
         },
         {
-          "title": "김선근",
-          "traffic": "5000"
+          "title": "걷기",
+          "traffic": "10000"
+        },
+        {
+          "title": "김정은",
+          "traffic": "10000"
+        },
+        {
+          "title": "리버풀 대 리즈 유나이티드",
+          "traffic": "10000"
         },
         {
           "title": "이원주",
           "traffic": "10000"
         },
         {
-          "title": "위고 요리스",
-          "traffic": "20000"
-        },
-        {
-          "title": "넥슨라이브",
-          "traffic": "10000"
-        },
-        {
-          "title": "광주 대 서울e",
-          "traffic": "5000"
-        },
-        {
-          "title": "김정은",
-          "traffic": "5000"
-        },
-        {
           "title": "백하나",
           "traffic": "5000"
         },
         {
-          "title": "정지선",
-          "traffic": "5000"
-        },
-        {
-          "title": "강성태",
-          "traffic": "10000"
-        },
-        {
-          "title": "삼성 갤럭시 폴드",
+          "title": "폐기물",
           "traffic": "5000"
         },
         {
           "title": "김가연",
+          "traffic": "5000"
+        },
+        {
+          "title": "아 던트 뉴스",
           "traffic": "2000"
         },
         {
-          "title": "유재석",
+          "title": "이병헌",
           "traffic": "2000"
         },
         {
-          "title": "걷기",
+          "title": "psg 대 파리",
+          "traffic": "5000"
+        },
+        {
+          "title": "박상원",
           "traffic": "2000"
         },
         {
-          "title": "폐기물",
+          "title": "나는 solo, 그 후 사랑은 계속된다",
+          "traffic": "1000"
+        },
+        {
+          "title": "fifa u-17 월드컵",
+          "traffic": "10000"
+        },
+        {
+          "title": "정지선",
+          "traffic": "10000"
+        },
+        {
+          "title": "로또",
           "traffic": "5000"
         }
       ]
@@ -189,13 +189,21 @@
       "googleCategoryIds": [
         5
       ],
-      "updatedAt": "2026-12-12T08:29:28.954225+00:00",
+      "updatedAt": "2026-12-13T00:28:44.596064+00:00",
       "status": "ok",
       "refreshFailed": false,
-      "totalAvailable": 12,
+      "totalAvailable": 13,
       "items": [
         {
-          "title": "맥도날드 치이카와",
+          "title": "컵라면",
+          "traffic": "10000"
+        },
+        {
+          "title": "커피",
+          "traffic": "2000"
+        },
+        {
+          "title": "해피밀",
           "traffic": "20000"
         },
         {
@@ -205,10 +213,6 @@
         {
           "title": "카페",
           "traffic": "5000"
-        },
-        {
-          "title": "커피",
-          "traffic": "200"
         },
         {
           "title": "커피빈",
@@ -253,25 +257,25 @@
       "googleCategoryIds": [
         4
       ],
-      "updatedAt": "2026-12-12T08:29:28.954225+00:00",
+      "updatedAt": "2026-12-13T00:28:44.596064+00:00",
       "status": "ok",
       "refreshFailed": false,
-      "totalAvailable": 199,
+      "totalAvailable": 200,
       "items": [
         {
-          "title": "혜리",
+          "title": "구준엽",
           "traffic": "50000"
         },
         {
-          "title": "기안84",
-          "traffic": "50000"
+          "title": "혜리",
+          "traffic": "100000"
         },
         {
           "title": "김지수",
-          "traffic": "20000"
+          "traffic": "50000"
         },
         {
-          "title": "구준엽",
+          "title": "김선근",
           "traffic": "20000"
         },
         {
@@ -279,64 +283,64 @@
           "traffic": "20000"
         },
         {
-          "title": "김선근",
-          "traffic": "5000"
+          "title": "기안84",
+          "traffic": "50000"
         },
         {
-          "title": "정지선",
-          "traffic": "5000"
+          "title": "박현호",
+          "traffic": "20000"
         },
         {
-          "title": "김가연",
-          "traffic": "2000"
+          "title": "윤문식",
+          "traffic": "10000"
         },
         {
           "title": "유재석",
           "traffic": "10000"
         },
         {
-          "title": "아이들",
+          "title": "이영애",
           "traffic": "5000"
         },
         {
-          "title": "강호동",
+          "title": "김가연",
+          "traffic": "5000"
+        },
+        {
+          "title": "이병헌",
           "traffic": "10000"
         },
         {
-          "title": "이순채 얼굴",
-          "traffic": "5000"
+          "title": "나는 solo, 그 후 사랑은 계속된다",
+          "traffic": "10000"
+        },
+        {
+          "title": "정지선",
+          "traffic": "10000"
         },
         {
           "title": "천천히 강렬하게",
           "traffic": "5000"
         },
         {
-          "title": "이영애",
+          "title": "천무 다연장로켓",
+          "traffic": "2000"
+        },
+        {
+          "title": "서울경제",
           "traffic": "2000"
         },
         {
           "title": "윤혜진",
-          "traffic": "1000"
-        },
-        {
-          "title": "호프",
-          "traffic": "5000"
-        },
-        {
-          "title": "홍지윤",
           "traffic": "2000"
         },
         {
-          "title": "오마이뉴스",
-          "traffic": "1000"
+          "title": "코믹월드",
+          "traffic": "2000"
         },
         {
-          "title": "코드 쿤스트",
+          "title": "노희경",
           "traffic": "1000"
-        },
-        {
-          "title": "천무 다연장로켓",
-          "traffic": "500"
         }
       ]
     },
@@ -347,7 +351,7 @@
       "source": "https://trends.google.com/trending?geo=KR&hours=168&hl=ko",
       "method": "related_keyword_filter",
       "googleCategoryIds": [],
-      "updatedAt": "2026-12-12T08:29:28.954225+00:00",
+      "updatedAt": "2026-12-13T00:28:44.596064+00:00",
       "status": "ok",
       "refreshFailed": false,
       "totalAvailable": 0,
@@ -362,11 +366,15 @@
       "googleCategoryIds": [
         1
       ],
-      "updatedAt": "2026-12-12T08:29:28.954225+00:00",
+      "updatedAt": "2026-12-13T00:28:44.596064+00:00",
       "status": "ok",
       "refreshFailed": false,
       "totalAvailable": 10,
       "items": [
+        {
+          "title": "뷰익",
+          "traffic": "5000"
+        },
         {
           "title": "제네시스 g90",
           "traffic": "10000"
@@ -374,14 +382,6 @@
         {
           "title": "개인택시",
           "traffic": "20000"
-        },
-        {
-          "title": "뷰익",
-          "traffic": "5000"
-        },
-        {
-          "title": "음주 운전",
-          "traffic": "200"
         },
         {
           "title": "신동",
@@ -394,6 +394,10 @@
         {
           "title": "g90",
           "traffic": "1000"
+        },
+        {
+          "title": "칸",
+          "traffic": "200"
         },
         {
           "title": "싼타페",
@@ -418,14 +422,14 @@
       "googleCategoryIds": [
         19
       ],
-      "updatedAt": "2026-12-12T08:29:28.954225+00:00",
+      "updatedAt": "2026-12-13T00:28:44.596064+00:00",
       "status": "ok",
       "refreshFailed": false,
-      "totalAvailable": 11,
+      "totalAvailable": 10,
       "items": [
         {
-          "title": "아 던트 뉴스",
-          "traffic": "1000"
+          "title": "seoul airport",
+          "traffic": "500"
         },
         {
           "title": "월미도",
@@ -448,24 +452,20 @@
           "traffic": "2000"
         },
         {
-          "title": "여객선",
-          "traffic": "200"
-        },
-        {
-          "title": "아시아나항공",
-          "traffic": "2000"
-        },
-        {
           "title": "리조트",
           "traffic": "1000"
         },
         {
-          "title": "종로구",
-          "traffic": "500"
+          "title": "아던트뉴스",
+          "traffic": "200"
         },
         {
-          "title": "눈꽃",
+          "title": "여객선",
           "traffic": "200"
+        },
+        {
+          "title": "종로구",
+          "traffic": "500"
         }
       ]
     },
@@ -478,90 +478,90 @@
       "googleCategoryIds": [
         3
       ],
-      "updatedAt": "2026-12-12T08:29:28.954225+00:00",
+      "updatedAt": "2026-12-13T00:28:44.596064+00:00",
       "status": "ok",
       "refreshFailed": false,
-      "totalAvailable": 181,
+      "totalAvailable": 184,
       "items": [
         {
-          "title": "배당",
-          "traffic": "100000"
+          "title": "개고기",
+          "traffic": "20000"
         },
         {
-          "title": "개고기",
-          "traffic": "10000"
+          "title": "은행",
+          "traffic": "50000"
         },
         {
           "title": "폐기물",
           "traffic": "5000"
         },
         {
+          "title": "이병헌",
+          "traffic": "10000"
+        },
+        {
           "title": "테라파워",
           "traffic": "5000"
         },
         {
-          "title": "양자 컴퓨터",
+          "title": "고덕국제신도시",
+          "traffic": "1000"
+        },
+        {
+          "title": "2027",
           "traffic": "2000"
         },
         {
-          "title": "임금",
-          "traffic": "2000"
+          "title": "배당",
+          "traffic": "100000"
+        },
+        {
+          "title": "seoul airport",
+          "traffic": "500"
+        },
+        {
+          "title": "부채",
+          "traffic": "1000"
+        },
+        {
+          "title": "아시아나항공",
+          "traffic": "1000"
         },
         {
           "title": "세계금협회",
           "traffic": "500"
         },
         {
-          "title": "상장",
-          "traffic": "5000"
-        },
-        {
           "title": "예금",
           "traffic": "50000"
         },
         {
-          "title": "교보생명보험",
-          "traffic": "200"
+          "title": "청도군",
+          "traffic": "500"
         },
         {
           "title": "경매",
           "traffic": "100000"
         },
         {
-          "title": "현대모비스",
-          "traffic": "2000"
+          "title": "조세",
+          "traffic": "100000"
         },
         {
           "title": "여객기",
           "traffic": "20000"
         },
         {
-          "title": "조세",
-          "traffic": "100000"
+          "title": "세액공제",
+          "traffic": "100"
         },
         {
-          "title": "자폭형 무인 항공기",
+          "title": "상장",
           "traffic": "5000"
-        },
-        {
-          "title": "전주시",
-          "traffic": "1000"
-        },
-        {
-          "title": "지수",
-          "traffic": "10000"
         },
         {
           "title": "ott 서비스",
           "traffic": "20000"
-        },
-        {
-          "title": "법안",
-          "traffic": "2000"
-        },
-        {
-          "title": "청주국제공항",
-          "traffic": "5000"
         }
       ]
     },
@@ -575,29 +575,29 @@
         15,
         18
       ],
-      "updatedAt": "2026-12-12T08:29:28.954225+00:00",
+      "updatedAt": "2026-12-13T00:28:44.596064+00:00",
       "status": "ok",
       "refreshFailed": false,
-      "totalAvailable": 23,
+      "totalAvailable": 25,
       "items": [
         {
           "title": "삼성 갤럭시 폴드",
           "traffic": "10000"
         },
         {
-          "title": "게임 엔진",
-          "traffic": "1000"
-        },
-        {
-          "title": "gpt 6.3",
-          "traffic": "1000"
+          "title": "seoul weather",
+          "traffic": "500"
         },
         {
           "title": "페이코",
           "traffic": "20000"
         },
         {
-          "title": "넥슨",
+          "title": "게임 엔진",
+          "traffic": "1000"
+        },
+        {
+          "title": "astra 6.3",
           "traffic": "1000"
         },
         {
@@ -609,7 +609,11 @@
           "traffic": "2000"
         },
         {
-          "title": "카카오",
+          "title": "아이폰",
+          "traffic": "200"
+        },
+        {
+          "title": "삼성 갤럭시 z 시리즈",
           "traffic": "500"
         },
         {
@@ -621,12 +625,16 @@
           "traffic": "1000"
         },
         {
-          "title": "cve-2026-142748",
-          "traffic": "1000"
+          "title": "카카오",
+          "traffic": "500"
         },
         {
           "title": "수학",
           "traffic": "2000"
+        },
+        {
+          "title": "cve-2026-142748",
+          "traffic": "1000"
         },
         {
           "title": "이건재",
@@ -649,15 +657,7 @@
           "traffic": "200"
         },
         {
-          "title": "5세대 이동 통신",
-          "traffic": "200"
-        },
-        {
           "title": "푸앵카레 추측",
-          "traffic": "200"
-        },
-        {
-          "title": "장수군",
           "traffic": "200"
         }
       ]
@@ -671,90 +671,90 @@
       "googleCategoryIds": [
         17
       ],
-      "updatedAt": "2026-12-12T08:29:28.954225+00:00",
+      "updatedAt": "2026-12-13T00:28:44.596064+00:00",
       "status": "ok",
       "refreshFailed": false,
-      "totalAvailable": 215,
+      "totalAvailable": 204,
       "items": [
-        {
-          "title": "은행",
-          "traffic": "20000"
-        },
         {
           "title": "위고 요리스",
           "traffic": "20000"
-        },
-        {
-          "title": "광주 대 서울e",
-          "traffic": "5000"
         },
         {
           "title": "백하나",
           "traffic": "20000"
         },
         {
-          "title": "신인감독 김연경 2",
+          "title": "리버풀 대 리즈 유나이티드",
+          "traffic": "10000"
+        },
+        {
+          "title": "psg 대 파리",
           "traffic": "5000"
         },
         {
-          "title": "lpba 당구",
+          "title": "박상원",
           "traffic": "2000"
-        },
-        {
-          "title": "박시후",
-          "traffic": "50000"
-        },
-        {
-          "title": "제레미 비슬리",
-          "traffic": "2000"
-        },
-        {
-          "title": "로스앤젤레스 다저스",
-          "traffic": "2000"
-        },
-        {
-          "title": "제임스 매디슨",
-          "traffic": "50000"
-        },
-        {
-          "title": "육상 경기",
-          "traffic": "1000"
-        },
-        {
-          "title": "jer vs nep",
-          "traffic": "1000"
         },
         {
           "title": "fifa u-17 월드컵",
           "traffic": "10000"
         },
         {
-          "title": "jersey vs nepal",
-          "traffic": "500"
-        },
-        {
-          "title": "왕 즈이",
-          "traffic": "50000"
-        },
-        {
-          "title": "로베르토 마르티네스",
-          "traffic": "500"
-        },
-        {
-          "title": "창원 lg 대 울산 현대모비스",
+          "title": "김세진",
           "traffic": "1000"
         },
         {
-          "title": "안지현",
-          "traffic": "20000"
+          "title": "제임스 매디슨",
+          "traffic": "50000"
         },
         {
-          "title": "안양 정관장 대 고양 소노",
+          "title": "신인감독 김연경 2",
+          "traffic": "10000"
+        },
+        {
+          "title": "맨체스터 시티 fc 대 첼시",
+          "traffic": "2000"
+        },
+        {
+          "title": "입스위치 대 뉴캐슬",
+          "traffic": "2000"
+        },
+        {
+          "title": "제레미 비슬리",
+          "traffic": "2000"
+        },
+        {
+          "title": "도르트문트 대 아우크스부르크",
+          "traffic": "1000"
+        },
+        {
+          "title": "man city vs chelsea",
+          "traffic": "1000"
+        },
+        {
+          "title": "ufc 335",
+          "traffic": "1000"
+        },
+        {
+          "title": "치어리더",
+          "traffic": "2000"
+        },
+        {
+          "title": "코디 폰세",
           "traffic": "500"
         },
         {
-          "title": "황희찬",
-          "traffic": "10000"
+          "title": "제시 린가드",
+          "traffic": "500"
+        },
+        {
+          "title": "málaga vs barcelona",
+          "traffic": "1000"
+        },
+        {
+          "title": "málaga cf vs fc barcelona standings",
+          "traffic": "500"
         }
       ]
     },
@@ -767,26 +767,38 @@
       "googleCategoryIds": [
         7
       ],
-      "updatedAt": "2026-12-12T08:29:28.954225+00:00",
+      "updatedAt": "2026-12-13T00:28:44.596064+00:00",
       "status": "ok",
       "refreshFailed": false,
-      "totalAvailable": 24,
+      "totalAvailable": 23,
       "items": [
         {
-          "title": "체온",
-          "traffic": "2000"
+          "title": "홍역",
+          "traffic": "500"
+        },
+        {
+          "title": "청도군",
+          "traffic": "500"
         },
         {
           "title": "묵인희",
           "traffic": "20000"
         },
         {
-          "title": "상급종합병원",
+          "title": "최준희",
+          "traffic": "50000"
+        },
+        {
+          "title": "종합병원",
           "traffic": "20000"
         },
         {
-          "title": "최준희",
-          "traffic": "50000"
+          "title": "체온",
+          "traffic": "2000"
+        },
+        {
+          "title": "단백질",
+          "traffic": "10000"
         },
         {
           "title": "모기",
@@ -797,24 +809,12 @@
           "traffic": "2000"
         },
         {
-          "title": "단백질",
-          "traffic": "10000"
-        },
-        {
-          "title": "예방 접종",
-          "traffic": "5000"
-        },
-        {
           "title": "합병증",
           "traffic": "2000"
         },
         {
           "title": "뼈",
           "traffic": "1000"
-        },
-        {
-          "title": "노화",
-          "traffic": "2000"
         },
         {
           "title": "코오롱티슈진",
@@ -825,32 +825,32 @@
           "traffic": "500"
         },
         {
-          "title": "코로나 바이러스",
-          "traffic": "500"
-        },
-        {
           "title": "간호사",
           "traffic": "1000"
+        },
+        {
+          "title": "코로나 바이러스",
+          "traffic": "500"
         },
         {
           "title": "유방암",
           "traffic": "1000"
         },
         {
-          "title": "권역응급의료센터",
-          "traffic": "200"
-        },
-        {
           "title": "연구개발",
           "traffic": "500"
         },
         {
-          "title": "약사공론",
-          "traffic": "100"
+          "title": "권역응급의료센터",
+          "traffic": "200"
         },
         {
           "title": "여주시",
           "traffic": "200"
+        },
+        {
+          "title": "약사공론",
+          "traffic": "100"
         }
       ]
     }
