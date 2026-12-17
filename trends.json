@@ -2,14 +2,18 @@
   "schema": 2,
   "country": "KR",
   "source": "https://trends.google.com/trending?geo=KR&hours=24&hl=ko",
-  "updatedAt": "2026-12-17T06:15:35.077182+00:00",
+  "updatedAt": "2026-12-17T13:17:14.966328+00:00",
   "items": [
     {
-      "title": "김영옥",
-      "traffic": "100000"
+      "title": "부부",
+      "traffic": "50000"
     },
     {
-      "title": "부부",
+      "title": "전 청조",
+      "traffic": "10000"
+    },
+    {
+      "title": "남편",
       "traffic": "20000"
     },
     {
@@ -17,72 +21,68 @@
       "traffic": "20000"
     },
     {
-      "title": "남편",
+      "title": "경찰관",
       "traffic": "10000"
     },
     {
-      "title": "배구",
-      "traffic": "20000"
+      "title": "최저임금",
+      "traffic": "10000"
     },
     {
-      "title": "mc몽",
-      "traffic": "20000"
-    },
-    {
-      "title": "경찰관",
-      "traffic": "5000"
+      "title": "샐러리 캡",
+      "traffic": "10000"
     },
     {
       "title": "lg 트윈스",
       "traffic": "20000"
     },
     {
-      "title": "리버풀 대 본머스",
+      "title": "장윤정",
       "traffic": "10000"
     },
     {
-      "title": "압구정 현대 3 차 아파트",
-      "traffic": "10000"
-    },
-    {
-      "title": "산후조리원",
-      "traffic": "5000"
-    },
-    {
-      "title": "이화영",
-      "traffic": "5000"
-    },
-    {
-      "title": "박삼구",
-      "traffic": "5000"
-    },
-    {
-      "title": "최저임금",
-      "traffic": "5000"
-    },
-    {
-      "title": "상자",
-      "traffic": "5000"
-    },
-    {
-      "title": "오현규",
-      "traffic": "5000"
-    },
-    {
-      "title": "한동훈",
-      "traffic": "5000"
-    },
-    {
-      "title": "신진 서",
+      "title": "가정폭력",
       "traffic": "2000"
     },
     {
-      "title": "고소영",
+      "title": "당구 선수",
+      "traffic": "2000"
+    },
+    {
+      "title": "종정",
+      "traffic": "2000"
+    },
+    {
+      "title": "어린이",
+      "traffic": "2000"
+    },
+    {
+      "title": "신진서",
       "traffic": "5000"
     },
     {
-      "title": "스마일게이트",
+      "title": "맨체스터 유나이티드 fc",
       "traffic": "2000"
+    },
+    {
+      "title": "2030 년 fifa 월드컵",
+      "traffic": "2000"
+    },
+    {
+      "title": "한파",
+      "traffic": "500"
+    },
+    {
+      "title": "ai 버블",
+      "traffic": "1000"
+    },
+    {
+      "title": "뉴스1",
+      "traffic": "2000"
+    },
+    {
+      "title": "울산 현대모비스 대 원주 db",
+      "traffic": "1000"
     }
   ],
   "groups": [
@@ -93,17 +93,21 @@
       "source": "https://trends.google.com/trending?geo=KR&hours=24&hl=ko",
       "method": "google_feed_order",
       "googleCategoryIds": [],
-      "updatedAt": "2026-12-17T06:15:35.077182+00:00",
+      "updatedAt": "2026-12-17T13:17:14.966328+00:00",
       "status": "ok",
       "refreshFailed": false,
-      "totalAvailable": 165,
+      "totalAvailable": 175,
       "items": [
         {
-          "title": "김영옥",
-          "traffic": "100000"
+          "title": "부부",
+          "traffic": "50000"
         },
         {
-          "title": "부부",
+          "title": "전 청조",
+          "traffic": "10000"
+        },
+        {
+          "title": "남편",
           "traffic": "20000"
         },
         {
@@ -111,72 +115,68 @@
           "traffic": "20000"
         },
         {
-          "title": "남편",
+          "title": "경찰관",
           "traffic": "10000"
         },
         {
-          "title": "배구",
-          "traffic": "20000"
+          "title": "최저임금",
+          "traffic": "10000"
         },
         {
-          "title": "mc몽",
-          "traffic": "20000"
-        },
-        {
-          "title": "경찰관",
-          "traffic": "5000"
+          "title": "샐러리 캡",
+          "traffic": "10000"
         },
         {
           "title": "lg 트윈스",
           "traffic": "20000"
         },
         {
-          "title": "리버풀 대 본머스",
+          "title": "장윤정",
           "traffic": "10000"
         },
         {
-          "title": "압구정 현대 3 차 아파트",
-          "traffic": "10000"
-        },
-        {
-          "title": "산후조리원",
-          "traffic": "5000"
-        },
-        {
-          "title": "이화영",
-          "traffic": "5000"
-        },
-        {
-          "title": "박삼구",
-          "traffic": "5000"
-        },
-        {
-          "title": "최저임금",
-          "traffic": "5000"
-        },
-        {
-          "title": "상자",
-          "traffic": "5000"
-        },
-        {
-          "title": "오현규",
-          "traffic": "5000"
-        },
-        {
-          "title": "한동훈",
-          "traffic": "5000"
-        },
-        {
-          "title": "신진 서",
+          "title": "가정폭력",
           "traffic": "2000"
         },
         {
-          "title": "고소영",
+          "title": "당구 선수",
+          "traffic": "2000"
+        },
+        {
+          "title": "종정",
+          "traffic": "2000"
+        },
+        {
+          "title": "어린이",
+          "traffic": "2000"
+        },
+        {
+          "title": "신진서",
           "traffic": "5000"
         },
         {
-          "title": "스마일게이트",
+          "title": "맨체스터 유나이티드 fc",
           "traffic": "2000"
+        },
+        {
+          "title": "2030 년 fifa 월드컵",
+          "traffic": "2000"
+        },
+        {
+          "title": "한파",
+          "traffic": "500"
+        },
+        {
+          "title": "ai 버블",
+          "traffic": "1000"
+        },
+        {
+          "title": "뉴스1",
+          "traffic": "2000"
+        },
+        {
+          "title": "울산 현대모비스 대 원주 db",
+          "traffic": "1000"
         }
       ]
     },
@@ -189,10 +189,10 @@
       "googleCategoryIds": [
         5
       ],
-      "updatedAt": "2026-12-17T06:15:35.077182+00:00",
+      "updatedAt": "2026-12-17T13:17:14.966328+00:00",
       "status": "ok",
       "refreshFailed": false,
-      "totalAvailable": 11,
+      "totalAvailable": 10,
       "items": [
         {
           "title": "김",
@@ -207,20 +207,16 @@
           "traffic": "5000"
         },
         {
-          "title": "울진군",
-          "traffic": "200"
-        },
-        {
-          "title": "농산물",
-          "traffic": "1000"
-        },
-        {
           "title": "케이크",
           "traffic": "2000"
         },
         {
           "title": "커피",
           "traffic": "5000"
+        },
+        {
+          "title": "울진군",
+          "traffic": "200"
         },
         {
           "title": "딸기",
@@ -249,10 +245,10 @@
       "googleCategoryIds": [
         4
       ],
-      "updatedAt": "2026-12-17T06:15:35.077182+00:00",
+      "updatedAt": "2026-12-17T13:17:14.966328+00:00",
       "status": "ok",
       "refreshFailed": false,
-      "totalAvailable": 174,
+      "totalAvailable": 173,
       "items": [
         {
           "title": "김영옥",
@@ -271,68 +267,68 @@
           "traffic": "10000"
         },
         {
-          "title": "mc몽",
-          "traffic": "20000"
+          "title": "장윤정",
+          "traffic": "10000"
         },
         {
           "title": "투어스",
           "traffic": "10000"
         },
         {
-          "title": "고소영",
-          "traffic": "5000"
-        },
-        {
-          "title": "미스터트롯4",
+          "title": "김준호",
           "traffic": "10000"
         },
         {
           "title": "시크릿워즈",
-          "traffic": "2000"
-        },
-        {
-          "title": "조진웅",
-          "traffic": "10000"
+          "traffic": "5000"
         },
         {
           "title": "듄3",
           "traffic": "5000"
         },
         {
+          "title": "doomsday",
+          "traffic": "5000"
+        },
+        {
+          "title": "토르",
+          "traffic": "10000"
+        },
+        {
           "title": "가능한 사랑",
           "traffic": "2000"
         },
         {
-          "title": "doomsday",
-          "traffic": "2000"
+          "title": "나 혼자 산다",
+          "traffic": "500"
         },
         {
-          "title": "토르",
-          "traffic": "2000"
+          "title": "mc몽",
+          "traffic": "20000"
+        },
+        {
+          "title": "창",
+          "traffic": "200"
         },
         {
           "title": "손 새은",
           "traffic": "2000"
         },
         {
-          "title": "캐스팅",
-          "traffic": "20000"
+          "title": "미스터트롯4",
+          "traffic": "10000"
         },
         {
-          "title": "김승현",
-          "traffic": "50000"
+          "title": "전인화",
+          "traffic": "200"
         },
         {
           "title": "구준엽",
           "traffic": "100000"
         },
         {
-          "title": "차정원",
-          "traffic": "100000"
-        },
-        {
-          "title": "스토브리그",
-          "traffic": "20000"
+          "title": "김승현",
+          "traffic": "50000"
         }
       ]
     },
@@ -343,7 +339,7 @@
       "source": "https://trends.google.com/trending?geo=KR&hours=168&hl=ko",
       "method": "related_keyword_filter",
       "googleCategoryIds": [],
-      "updatedAt": "2026-12-17T06:15:35.077182+00:00",
+      "updatedAt": "2026-12-17T13:17:14.966328+00:00",
       "status": "ok",
       "refreshFailed": false,
       "totalAvailable": 0,
@@ -358,22 +354,22 @@
       "googleCategoryIds": [
         1
       ],
-      "updatedAt": "2026-12-17T06:15:35.077182+00:00",
+      "updatedAt": "2026-12-17T13:17:14.966328+00:00",
       "status": "ok",
       "refreshFailed": false,
       "totalAvailable": 14,
       "items": [
         {
           "title": "경찰관",
-          "traffic": "5000"
-        },
-        {
-          "title": "비야 디",
-          "traffic": "5000"
+          "traffic": "10000"
         },
         {
           "title": "제네시스 g80",
           "traffic": "1000"
+        },
+        {
+          "title": "비야 디",
+          "traffic": "5000"
         },
         {
           "title": "현대 싼타페",
@@ -396,6 +392,10 @@
           "traffic": "1000"
         },
         {
+          "title": "elle",
+          "traffic": "200"
+        },
+        {
           "title": "제네시스 g90",
           "traffic": "1000"
         },
@@ -406,10 +406,6 @@
         {
           "title": "플러그인 하이브리드 자동차",
           "traffic": "500"
-        },
-        {
-          "title": "신동",
-          "traffic": "1000"
         },
         {
           "title": "신호등",
@@ -430,7 +426,7 @@
       "googleCategoryIds": [
         19
       ],
-      "updatedAt": "2026-12-17T06:15:35.077182+00:00",
+      "updatedAt": "2026-12-17T13:17:14.966328+00:00",
       "status": "ok",
       "refreshFailed": false,
       "totalAvailable": 11,
@@ -464,12 +460,12 @@
           "traffic": "200"
         },
         {
-          "title": "파라타항공",
-          "traffic": "100"
-        },
-        {
           "title": "3호선",
           "traffic": "200"
+        },
+        {
+          "title": "파라타항공",
+          "traffic": "100"
         },
         {
           "title": "광역철도",
@@ -490,7 +486,7 @@
       "googleCategoryIds": [
         3
       ],
-      "updatedAt": "2026-12-17T06:15:35.077182+00:00",
+      "updatedAt": "2026-12-17T13:17:14.966328+00:00",
       "status": "ok",
       "refreshFailed": false,
       "totalAvailable": 211,
@@ -500,80 +496,80 @@
           "traffic": "100000"
         },
         {
+          "title": "부부",
+          "traffic": "50000"
+        },
+        {
+          "title": "최저임금",
+          "traffic": "10000"
+        },
+        {
           "title": "아시아나",
           "traffic": "20000"
         },
         {
-          "title": "네이버페이",
-          "traffic": "20000"
+          "title": "ai 버블",
+          "traffic": "2000"
+        },
+        {
+          "title": "새벽배송",
+          "traffic": "1000"
+        },
+        {
+          "title": "노원구",
+          "traffic": "500"
         },
         {
           "title": "이마트",
           "traffic": "20000"
         },
         {
-          "title": "최저임금",
-          "traffic": "5000"
-        },
-        {
-          "title": "공장",
-          "traffic": "2000"
-        },
-        {
-          "title": "창원시",
-          "traffic": "5000"
+          "title": "교통망",
+          "traffic": "1000"
         },
         {
           "title": "택시",
+          "traffic": "5000"
+        },
+        {
+          "title": "퇴직금",
           "traffic": "2000"
         },
         {
-          "title": "스페이스 엑스 스타링크",
-          "traffic": "1000"
+          "title": "보스턴다이내믹스",
+          "traffic": "500"
         },
         {
-          "title": "한국경제",
-          "traffic": "1000"
-        },
-        {
-          "title": "뉴스1",
-          "traffic": "2000"
-        },
-        {
-          "title": "우리은행",
-          "traffic": "1000"
-        },
-        {
-          "title": "관리종목",
-          "traffic": "2000"
-        },
-        {
-          "title": "위례신도시",
-          "traffic": "1000"
-        },
-        {
-          "title": "김",
-          "traffic": "1000"
-        },
-        {
-          "title": "생계",
+          "title": "네이버페이",
           "traffic": "20000"
-        },
-        {
-          "title": "여객선",
-          "traffic": "200"
         },
         {
           "title": "뉴스",
           "traffic": "50000"
         },
         {
-          "title": "영일만",
-          "traffic": "200"
+          "title": "공장",
+          "traffic": "5000"
         },
         {
-          "title": "자화전자",
-          "traffic": "200"
+          "title": "창원시",
+          "traffic": "5000"
+        },
+        {
+          "title": "주식",
+          "traffic": "50000"
+        },
+        {
+          "title": "백화점",
+          "traffic": "10000"
+        },
+        {
+          "title": "어뢰발사관",
+          "traffic": "20000"
+        },
+        {
+          "title": "스페이스 엑스 스타링크",
+          "traffic": "2000"
         }
       ]
     },
@@ -587,11 +583,15 @@
         15,
         18
       ],
-      "updatedAt": "2026-12-17T06:15:35.077182+00:00",
+      "updatedAt": "2026-12-17T13:17:14.966328+00:00",
       "status": "ok",
       "refreshFailed": false,
-      "totalAvailable": 24,
+      "totalAvailable": 25,
       "items": [
+        {
+          "title": "skydive",
+          "traffic": "5000"
+        },
         {
           "title": "삼성 갤럭시 z 시리즈",
           "traffic": "20000"
@@ -601,20 +601,12 @@
           "traffic": "20000"
         },
         {
+          "title": "스페이스 엑스 스타링크",
+          "traffic": "2000"
+        },
+        {
           "title": "클로드 듀엣",
           "traffic": "10000"
-        },
-        {
-          "title": "skydive",
-          "traffic": "5000"
-        },
-        {
-          "title": "스페이스 엑스 스타링크",
-          "traffic": "1000"
-        },
-        {
-          "title": "제미나이 에이전트",
-          "traffic": "2000"
         },
         {
           "title": "lg",
@@ -623,6 +615,14 @@
         {
           "title": "삼성 갤럭시 폴드",
           "traffic": "10000"
+        },
+        {
+          "title": "제미나이 에이전트",
+          "traffic": "2000"
+        },
+        {
+          "title": "넥슨",
+          "traffic": "1000"
         },
         {
           "title": "ces",
@@ -645,12 +645,12 @@
           "traffic": "500"
         },
         {
-          "title": "알람",
-          "traffic": "100"
-        },
-        {
           "title": "skhy",
           "traffic": "1000"
+        },
+        {
+          "title": "알람",
+          "traffic": "100"
         },
         {
           "title": "instagram",
@@ -667,10 +667,6 @@
         {
           "title": "무료중계",
           "traffic": "200"
-        },
-        {
-          "title": "lg디스플레이",
-          "traffic": "200"
         }
       ]
     },
@@ -683,37 +679,25 @@
       "googleCategoryIds": [
         17
       ],
-      "updatedAt": "2026-12-17T06:15:35.077182+00:00",
+      "updatedAt": "2026-12-17T13:17:14.966328+00:00",
       "status": "ok",
       "refreshFailed": false,
-      "totalAvailable": 229,
+      "totalAvailable": 236,
       "items": [
         {
           "title": "arosa 대 아틀레티코",
           "traffic": "20000"
         },
         {
-          "title": "배구",
-          "traffic": "20000"
+          "title": "샐러리 캡",
+          "traffic": "50000"
         },
         {
           "title": "lg 트윈스",
           "traffic": "20000"
         },
         {
-          "title": "리버풀 대 본머스",
-          "traffic": "10000"
-        },
-        {
-          "title": "오현규",
-          "traffic": "10000"
-        },
-        {
           "title": "카트라이더",
-          "traffic": "5000"
-        },
-        {
-          "title": "psg 대 마멜로디 선다운즈",
           "traffic": "5000"
         },
         {
@@ -721,31 +705,51 @@
           "traffic": "2000"
         },
         {
+          "title": "2030 년 fifa 월드컵",
+          "traffic": "2000"
+        },
+        {
+          "title": "울산 현대모비스 대 원주 db",
+          "traffic": "1000"
+        },
+        {
           "title": "한웨",
-          "traffic": "500"
+          "traffic": "1000"
+        },
+        {
+          "title": "리버풀 대 본머스",
+          "traffic": "20000"
         },
         {
           "title": "키움 히어로즈",
-          "traffic": "50000"
+          "traffic": "20000"
+        },
+        {
+          "title": "오현규",
+          "traffic": "10000"
+        },
+        {
+          "title": "england vs south africa",
+          "traffic": "200"
         },
         {
           "title": "크리스털 팰리스 대 선덜랜드",
           "traffic": "5000"
         },
         {
-          "title": "아리엘 후라도",
-          "traffic": "500"
+          "title": "신인감독 김연경",
+          "traffic": "20000"
         },
         {
           "title": "최형우",
           "traffic": "10000"
         },
         {
-          "title": "신인감독 김연경",
-          "traffic": "20000"
+          "title": "psg 대 마멜로디 선다운즈",
+          "traffic": "5000"
         },
         {
-          "title": "하비에르 아기레",
+          "title": "헐 시티 대 토트넘",
           "traffic": "20000"
         },
         {
@@ -753,20 +757,12 @@
           "traffic": "10000"
         },
         {
-          "title": "헐 시티 대 토트넘",
+          "title": "하비에르 아기레",
           "traffic": "20000"
         },
         {
-          "title": "투수",
-          "traffic": "5000"
-        },
-        {
-          "title": "송지아",
+          "title": "김도영",
           "traffic": "2000"
-        },
-        {
-          "title": "우지원",
-          "traffic": "10000"
         }
       ]
     },
@@ -779,22 +775,26 @@
       "googleCategoryIds": [
         7
       ],
-      "updatedAt": "2026-12-17T06:15:35.077182+00:00",
+      "updatedAt": "2026-12-17T13:17:14.966328+00:00",
       "status": "ok",
       "refreshFailed": false,
-      "totalAvailable": 22,
+      "totalAvailable": 21,
       "items": [
         {
-          "title": "산후조리원",
-          "traffic": "5000"
+          "title": "한파",
+          "traffic": "500"
+        },
+        {
+          "title": "모더나",
+          "traffic": "200"
         },
         {
           "title": "약",
           "traffic": "100000"
         },
         {
-          "title": "경상남도",
-          "traffic": "100"
+          "title": "산후조리원",
+          "traffic": "10000"
         },
         {
           "title": "혈당",
@@ -803,14 +803,6 @@
         {
           "title": "홍역",
           "traffic": "10000"
-        },
-        {
-          "title": "셀트리온",
-          "traffic": "500"
-        },
-        {
-          "title": "정읍시",
-          "traffic": "500"
         },
         {
           "title": "묵인희",
@@ -829,12 +821,12 @@
           "traffic": "2000"
         },
         {
-          "title": "의약품",
-          "traffic": "1000"
+          "title": "셀트리온",
+          "traffic": "500"
         },
         {
-          "title": "체온",
-          "traffic": "2000"
+          "title": "의약품",
+          "traffic": "1000"
         },
         {
           "title": "인플루엔자",
@@ -863,6 +855,10 @@
         {
           "title": "권역응급의료센터",
           "traffic": "200"
+        },
+        {
+          "title": "약사공론",
+          "traffic": "100"
         }
       ]
     }
