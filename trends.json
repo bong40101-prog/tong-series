@@ -2,10 +2,14 @@
   "schema": 2,
   "country": "KR",
   "source": "https://trends.google.com/trending?geo=KR&hours=24&hl=ko",
-  "updatedAt": "2026-12-18T13:51:41.985354+00:00",
+  "updatedAt": "2026-12-18T18:28:07.086661+00:00",
   "items": [
     {
       "title": "분리 수거",
+      "traffic": "20000"
+    },
+    {
+      "title": "천천히 강렬하게",
       "traffic": "20000"
     },
     {
@@ -13,76 +17,72 @@
       "traffic": "10000"
     },
     {
-      "title": "천천히 강렬하게",
-      "traffic": "10000"
-    },
-    {
-      "title": "이준호",
-      "traffic": "10000"
-    },
-    {
       "title": "모로코",
       "traffic": "5000"
     },
     {
-      "title": "이준영",
-      "traffic": "10000"
-    },
-    {
-      "title": "재난지원금",
-      "traffic": "5000"
-    },
-    {
       "title": "이청아",
-      "traffic": "2000"
-    },
-    {
-      "title": "비서",
-      "traffic": "10000"
-    },
-    {
-      "title": "보령시",
       "traffic": "5000"
-    },
-    {
-      "title": "학교",
-      "traffic": "10000"
     },
     {
       "title": "골 때리는 그녀들",
       "traffic": "2000"
     },
     {
+      "title": "재난지원금",
+      "traffic": "5000"
+    },
+    {
       "title": "대만",
       "traffic": "2000"
     },
     {
-      "title": "한우",
-      "traffic": "5000"
-    },
-    {
       "title": "배우자",
-      "traffic": "1000"
-    },
-    {
-      "title": "박민",
-      "traffic": "5000"
+      "traffic": "2000"
     },
     {
       "title": "고속도로",
       "traffic": "2000"
     },
     {
-      "title": "이다현",
+      "title": "평창군",
+      "traffic": "1000"
+    },
+    {
+      "title": "정은채",
       "traffic": "2000"
     },
     {
-      "title": "박동원",
-      "traffic": "2000"
+      "title": "로벤",
+      "traffic": "1000"
     },
     {
-      "title": "호두",
-      "traffic": "2000"
+      "title": "이준호",
+      "traffic": "10000"
+    },
+    {
+      "title": "이준영",
+      "traffic": "10000"
+    },
+    {
+      "title": "시장",
+      "traffic": "1000"
+    },
+    {
+      "title": "비서",
+      "traffic": "10000"
+    },
+    {
+      "title": "노소영",
+      "traffic": "10000"
+    },
+    {
+      "title": "아들",
+      "traffic": "500"
+    },
+    {
+      "title": "산악회 복귀",
+      "traffic": "500"
     }
   ],
   "groups": [
@@ -93,13 +93,17 @@
       "source": "https://trends.google.com/trending?geo=KR&hours=24&hl=ko",
       "method": "google_feed_order",
       "googleCategoryIds": [],
-      "updatedAt": "2026-12-18T13:51:41.985354+00:00",
+      "updatedAt": "2026-12-18T18:28:07.086661+00:00",
       "status": "ok",
       "refreshFailed": false,
-      "totalAvailable": 166,
+      "totalAvailable": 172,
       "items": [
         {
           "title": "분리 수거",
+          "traffic": "20000"
+        },
+        {
+          "title": "천천히 강렬하게",
           "traffic": "20000"
         },
         {
@@ -107,76 +111,72 @@
           "traffic": "10000"
         },
         {
-          "title": "천천히 강렬하게",
-          "traffic": "10000"
-        },
-        {
-          "title": "이준호",
-          "traffic": "10000"
-        },
-        {
           "title": "모로코",
           "traffic": "5000"
         },
         {
-          "title": "이준영",
-          "traffic": "10000"
-        },
-        {
-          "title": "재난지원금",
-          "traffic": "5000"
-        },
-        {
           "title": "이청아",
-          "traffic": "2000"
-        },
-        {
-          "title": "비서",
-          "traffic": "10000"
-        },
-        {
-          "title": "보령시",
           "traffic": "5000"
-        },
-        {
-          "title": "학교",
-          "traffic": "10000"
         },
         {
           "title": "골 때리는 그녀들",
           "traffic": "2000"
         },
         {
+          "title": "재난지원금",
+          "traffic": "5000"
+        },
+        {
           "title": "대만",
           "traffic": "2000"
         },
         {
-          "title": "한우",
-          "traffic": "5000"
-        },
-        {
           "title": "배우자",
-          "traffic": "1000"
-        },
-        {
-          "title": "박민",
-          "traffic": "5000"
+          "traffic": "2000"
         },
         {
           "title": "고속도로",
           "traffic": "2000"
         },
         {
-          "title": "이다현",
+          "title": "평창군",
+          "traffic": "1000"
+        },
+        {
+          "title": "정은채",
           "traffic": "2000"
         },
         {
-          "title": "박동원",
-          "traffic": "2000"
+          "title": "로벤",
+          "traffic": "1000"
         },
         {
-          "title": "호두",
-          "traffic": "2000"
+          "title": "이준호",
+          "traffic": "10000"
+        },
+        {
+          "title": "이준영",
+          "traffic": "10000"
+        },
+        {
+          "title": "시장",
+          "traffic": "1000"
+        },
+        {
+          "title": "비서",
+          "traffic": "10000"
+        },
+        {
+          "title": "노소영",
+          "traffic": "10000"
+        },
+        {
+          "title": "아들",
+          "traffic": "500"
+        },
+        {
+          "title": "산악회 복귀",
+          "traffic": "500"
         }
       ]
     },
@@ -189,18 +189,14 @@
       "googleCategoryIds": [
         5
       ],
-      "updatedAt": "2026-12-18T13:51:41.985354+00:00",
+      "updatedAt": "2026-12-18T18:28:07.086661+00:00",
       "status": "ok",
       "refreshFailed": false,
-      "totalAvailable": 11,
+      "totalAvailable": 10,
       "items": [
         {
           "title": "한우",
           "traffic": "5000"
-        },
-        {
-          "title": "편의점",
-          "traffic": "2000"
         },
         {
           "title": "서장훈의 이웃집 백만장자",
@@ -211,12 +207,12 @@
           "traffic": "5000"
         },
         {
-          "title": "김",
-          "traffic": "1000"
-        },
-        {
           "title": "케이크",
           "traffic": "2000"
+        },
+        {
+          "title": "김",
+          "traffic": "1000"
         },
         {
           "title": "커피",
@@ -249,61 +245,29 @@
       "googleCategoryIds": [
         4
       ],
-      "updatedAt": "2026-12-18T13:51:41.985354+00:00",
+      "updatedAt": "2026-12-18T18:28:07.086661+00:00",
       "status": "ok",
       "refreshFailed": false,
       "totalAvailable": 167,
       "items": [
         {
           "title": "둠스데이",
-          "traffic": "200000"
-        },
-        {
-          "title": "김영희",
-          "traffic": "20000"
+          "traffic": "100000"
         },
         {
           "title": "천천히 강렬하게",
-          "traffic": "10000"
-        },
-        {
-          "title": "이준호",
-          "traffic": "10000"
+          "traffic": "20000"
         },
         {
           "title": "전인화",
           "traffic": "10000"
         },
         {
-          "title": "이준영",
-          "traffic": "10000"
-        },
-        {
-          "title": "미스터트롯4",
-          "traffic": "20000"
+          "title": "박웅",
+          "traffic": "5000"
         },
         {
           "title": "이청아",
-          "traffic": "2000"
-        },
-        {
-          "title": "투어스",
-          "traffic": "10000"
-        },
-        {
-          "title": "보령시",
-          "traffic": "5000"
-        },
-        {
-          "title": "박근형",
-          "traffic": "10000"
-        },
-        {
-          "title": "손 새은",
-          "traffic": "5000"
-        },
-        {
-          "title": "박웅",
           "traffic": "5000"
         },
         {
@@ -315,7 +279,7 @@
           "traffic": "2000"
         },
         {
-          "title": "doomsday",
+          "title": "손 새은",
           "traffic": "5000"
         },
         {
@@ -323,15 +287,47 @@
           "traffic": "100000"
         },
         {
+          "title": "토르",
+          "traffic": "10000"
+        },
+        {
           "title": "조현아",
           "traffic": "100000"
         },
         {
-          "title": "가요대축제",
+          "title": "센트리",
           "traffic": "2000"
         },
         {
-          "title": "토르",
+          "title": "정은채",
+          "traffic": "2000"
+        },
+        {
+          "title": "닥터 둠",
+          "traffic": "5000"
+        },
+        {
+          "title": "로벤",
+          "traffic": "1000"
+        },
+        {
+          "title": "이준호",
+          "traffic": "10000"
+        },
+        {
+          "title": "이준영",
+          "traffic": "10000"
+        },
+        {
+          "title": "미스터트롯4",
+          "traffic": "20000"
+        },
+        {
+          "title": "산악회 복귀",
+          "traffic": "500"
+        },
+        {
+          "title": "박근형",
           "traffic": "10000"
         }
       ]
@@ -343,7 +339,7 @@
       "source": "https://trends.google.com/trending?geo=KR&hours=168&hl=ko",
       "method": "related_keyword_filter",
       "googleCategoryIds": [],
-      "updatedAt": "2026-12-18T13:51:41.985354+00:00",
+      "updatedAt": "2026-12-18T18:28:07.086661+00:00",
       "status": "ok",
       "refreshFailed": false,
       "totalAvailable": 0,
@@ -358,10 +354,10 @@
       "googleCategoryIds": [
         1
       ],
-      "updatedAt": "2026-12-18T13:51:41.985354+00:00",
+      "updatedAt": "2026-12-18T18:28:07.086661+00:00",
       "status": "ok",
       "refreshFailed": false,
-      "totalAvailable": 12,
+      "totalAvailable": 11,
       "items": [
         {
           "title": "현대 싼타페",
@@ -376,11 +372,11 @@
           "traffic": "1000"
         },
         {
-          "title": "아우디",
+          "title": "지커",
           "traffic": "2000"
         },
         {
-          "title": "지커",
+          "title": "아우디",
           "traffic": "2000"
         },
         {
@@ -406,10 +402,6 @@
         {
           "title": "신호등",
           "traffic": "200"
-        },
-        {
-          "title": "칸",
-          "traffic": "200"
         }
       ]
     },
@@ -422,7 +414,7 @@
       "googleCategoryIds": [
         19
       ],
-      "updatedAt": "2026-12-18T13:51:41.985354+00:00",
+      "updatedAt": "2026-12-18T18:28:07.086661+00:00",
       "status": "ok",
       "refreshFailed": false,
       "totalAvailable": 16,
@@ -436,12 +428,12 @@
           "traffic": "1000"
         },
         {
-          "title": "현대 미술",
-          "traffic": "1000"
-        },
-        {
           "title": "울릉도",
           "traffic": "2000"
+        },
+        {
+          "title": "현대 미술",
+          "traffic": "1000"
         },
         {
           "title": "지하철",
@@ -502,66 +494,42 @@
       "googleCategoryIds": [
         3
       ],
-      "updatedAt": "2026-12-18T13:51:41.985354+00:00",
+      "updatedAt": "2026-12-18T18:28:07.086661+00:00",
       "status": "ok",
       "refreshFailed": false,
-      "totalAvailable": 224,
+      "totalAvailable": 218,
       "items": [
-        {
-          "title": "분리 수거",
-          "traffic": "20000"
-        },
         {
           "title": "모로코",
           "traffic": "5000"
         },
         {
-          "title": "한우",
+          "title": "재난지원금",
           "traffic": "5000"
         },
         {
           "title": "고속도로",
-          "traffic": "2000"
-        },
-        {
-          "title": "창원시",
           "traffic": "5000"
-        },
-        {
-          "title": "시장",
-          "traffic": "500"
         },
         {
           "title": "연금 개혁",
           "traffic": "100000"
         },
         {
+          "title": "시장",
+          "traffic": "20000"
+        },
+        {
           "title": "최저임금",
           "traffic": "20000"
         },
         {
+          "title": "한우",
+          "traffic": "5000"
+        },
+        {
           "title": "아시아나",
           "traffic": "20000"
-        },
-        {
-          "title": "빅테크",
-          "traffic": "5000"
-        },
-        {
-          "title": "이마트",
-          "traffic": "20000"
-        },
-        {
-          "title": "대한민국 국세청",
-          "traffic": "2000"
-        },
-        {
-          "title": "압구정동",
-          "traffic": "5000"
-        },
-        {
-          "title": "금",
-          "traffic": "5000"
         },
         {
           "title": "뉴스",
@@ -572,20 +540,44 @@
           "traffic": "20000"
         },
         {
-          "title": "외국인",
-          "traffic": "10000"
+          "title": "대한민국 국세청",
+          "traffic": "2000"
         },
         {
-          "title": "한경",
-          "traffic": "500"
+          "title": "빅테크",
+          "traffic": "5000"
+        },
+        {
+          "title": "외국인",
+          "traffic": "10000"
         },
         {
           "title": "네이버페이",
           "traffic": "20000"
         },
         {
+          "title": "압구정동",
+          "traffic": "5000"
+        },
+        {
           "title": "주식",
           "traffic": "50000"
+        },
+        {
+          "title": "금",
+          "traffic": "5000"
+        },
+        {
+          "title": "사업",
+          "traffic": "1000"
+        },
+        {
+          "title": "어뢰발사관",
+          "traffic": "20000"
+        },
+        {
+          "title": "문화일보",
+          "traffic": "2000"
         }
       ]
     },
@@ -599,18 +591,30 @@
         15,
         18
       ],
-      "updatedAt": "2026-12-18T13:51:41.985354+00:00",
+      "updatedAt": "2026-12-18T18:28:07.086661+00:00",
       "status": "ok",
       "refreshFailed": false,
-      "totalAvailable": 18,
+      "totalAvailable": 23,
       "items": [
         {
           "title": "삼성 갤럭시 z 시리즈",
           "traffic": "20000"
         },
         {
+          "title": "빅테크",
+          "traffic": "5000"
+        },
+        {
           "title": "네이버페이",
           "traffic": "20000"
+        },
+        {
+          "title": "skydive",
+          "traffic": "5000"
+        },
+        {
+          "title": "일본 지진",
+          "traffic": "500"
         },
         {
           "title": "lg",
@@ -625,6 +629,10 @@
           "traffic": "2000"
         },
         {
+          "title": "포항시",
+          "traffic": "500"
+        },
+        {
           "title": "xrp 레저",
           "traffic": "500"
         },
@@ -633,12 +641,12 @@
           "traffic": "500"
         },
         {
-          "title": "lg전자",
-          "traffic": "1000"
-        },
-        {
           "title": "서울경제",
           "traffic": "2000"
+        },
+        {
+          "title": "lg전자",
+          "traffic": "1000"
         },
         {
           "title": "데이비드 베이커",
@@ -667,14 +675,6 @@
         {
           "title": "알람",
           "traffic": "100"
-        },
-        {
-          "title": "lg디스플레이",
-          "traffic": "200"
-        },
-        {
-          "title": "아이폰",
-          "traffic": "200"
         }
       ]
     },
@@ -687,17 +687,37 @@
       "googleCategoryIds": [
         17
       ],
-      "updatedAt": "2026-12-18T13:51:41.985354+00:00",
+      "updatedAt": "2026-12-18T18:28:07.086661+00:00",
       "status": "ok",
       "refreshFailed": false,
       "totalAvailable": 230,
       "items": [
         {
+          "title": "카트라이더",
+          "traffic": "5000"
+        },
+        {
           "title": "박민",
           "traffic": "20000"
         },
         {
-          "title": "카트라이더",
+          "title": "샐러리 캡",
+          "traffic": "50000"
+        },
+        {
+          "title": "키움 히어로즈",
+          "traffic": "50000"
+        },
+        {
+          "title": "박동원",
+          "traffic": "10000"
+        },
+        {
+          "title": "arosa 대 아틀레티코",
+          "traffic": "20000"
+        },
+        {
+          "title": "정수빈",
           "traffic": "5000"
         },
         {
@@ -705,43 +725,7 @@
           "traffic": "2000"
         },
         {
-          "title": "박동원",
-          "traffic": "10000"
-        },
-        {
-          "title": "리노베이션",
-          "traffic": "1000"
-        },
-        {
-          "title": "추재현",
-          "traffic": "50000"
-        },
-        {
-          "title": "샐러리 캡",
-          "traffic": "50000"
-        },
-        {
-          "title": "정수빈",
-          "traffic": "5000"
-        },
-        {
-          "title": "arosa 대 아틀레티코",
-          "traffic": "20000"
-        },
-        {
           "title": "nep vs nam",
-          "traffic": "5000"
-        },
-        {
-          "title": "임금",
-          "traffic": "10000"
-        },
-        {
-          "title": "축구",
-          "traffic": "5000"
-        },
-        {
-          "title": "플리트우드 대 에버턴",
           "traffic": "5000"
         },
         {
@@ -749,7 +733,11 @@
           "traffic": "5000"
         },
         {
-          "title": "리버풀 대 본머스",
+          "title": "축구",
+          "traffic": "5000"
+        },
+        {
+          "title": "임금",
           "traffic": "10000"
         },
         {
@@ -757,7 +745,15 @@
           "traffic": "20000"
         },
         {
-          "title": "오현규",
+          "title": "리노베이션",
+          "traffic": "1000"
+        },
+        {
+          "title": "플리트우드 대 에버턴",
+          "traffic": "5000"
+        },
+        {
+          "title": "리버풀 대 본머스",
           "traffic": "10000"
         },
         {
@@ -765,11 +761,15 @@
           "traffic": "20000"
         },
         {
-          "title": "england vs south africa",
-          "traffic": "200"
+          "title": "오현규",
+          "traffic": "10000"
         },
         {
           "title": "최형우",
+          "traffic": "10000"
+        },
+        {
+          "title": "맨 시티 대 브래드퍼드 시티",
           "traffic": "10000"
         }
       ]
@@ -783,22 +783,22 @@
       "googleCategoryIds": [
         7
       ],
-      "updatedAt": "2026-12-18T13:51:41.985354+00:00",
+      "updatedAt": "2026-12-18T18:28:07.086661+00:00",
       "status": "ok",
       "refreshFailed": false,
-      "totalAvailable": 16,
+      "totalAvailable": 17,
       "items": [
+        {
+          "title": "약",
+          "traffic": "100000"
+        },
         {
           "title": "호두",
           "traffic": "2000"
         },
         {
           "title": "강릉아산병원",
-          "traffic": "10000"
-        },
-        {
-          "title": "약",
-          "traffic": "100000"
+          "traffic": "20000"
         },
         {
           "title": "산후조리원",
@@ -821,12 +821,16 @@
           "traffic": "2000"
         },
         {
+          "title": "의약품",
+          "traffic": "1000"
+        },
+        {
           "title": "모더나",
           "traffic": "500"
         },
         {
-          "title": "의약품",
-          "traffic": "1000"
+          "title": "경찰",
+          "traffic": "200"
         },
         {
           "title": "셀트리온",
