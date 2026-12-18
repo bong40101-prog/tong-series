@@ -2,7 +2,7 @@
   "schema": 2,
   "country": "KR",
   "source": "https://trends.google.com/trending?geo=KR&hours=24&hl=ko",
-  "updatedAt": "2026-12-17T22:24:52.949179+00:00",
+  "updatedAt": "2026-12-18T01:37:08.472456+00:00",
   "items": [
     {
       "title": "전 청조",
@@ -13,75 +13,75 @@
       "traffic": "50000"
     },
     {
-      "title": "최저임금",
+      "title": "이준영",
       "traffic": "10000"
     },
     {
-      "title": "샐러리 캡",
-      "traffic": "10000"
+      "title": "임금",
+      "traffic": "5000"
     },
     {
       "title": "남편",
       "traffic": "20000"
     },
     {
-      "title": "드라마",
+      "title": "가정폭력",
+      "traffic": "5000"
+    },
+    {
+      "title": "샐러리 캡",
       "traffic": "10000"
+    },
+    {
+      "title": "조혜련",
+      "traffic": "5000"
+    },
+    {
+      "title": "보령시",
+      "traffic": "2000"
     },
     {
       "title": "장윤정",
       "traffic": "10000"
     },
     {
+      "title": "비서",
+      "traffic": "2000"
+    },
+    {
+      "title": "재난지원금",
+      "traffic": "2000"
+    },
+    {
       "title": "당구 선수",
       "traffic": "2000"
     },
     {
-      "title": "가정폭력",
+      "title": "대한민국 국세청",
       "traffic": "2000"
     },
     {
-      "title": "종정",
+      "title": "박근형",
       "traffic": "2000"
-    },
-    {
-      "title": "조혜련",
-      "traffic": "2000"
-    },
-    {
-      "title": "나 혼자 산다",
-      "traffic": "2000"
-    },
-    {
-      "title": "real ávila vs real madrid",
-      "traffic": "2000"
-    },
-    {
-      "title": "신진서",
-      "traffic": "5000"
-    },
-    {
-      "title": "플리트우드 대 에버턴",
-      "traffic": "1000"
-    },
-    {
-      "title": "어린이",
-      "traffic": "5000"
     },
     {
       "title": "민희진",
       "traffic": "2000"
     },
     {
-      "title": "택시",
-      "traffic": "5000"
+      "title": "드라마",
+      "traffic": "20000"
     },
     {
-      "title": "이준영",
+      "title": "나 혼자 산다",
+      "traffic": "2000"
+    },
+    {
+      "title": "모병제",
       "traffic": "1000"
     },
     {
-      "title": "대한민국 국세청",
+      "title": "분리수거",
       "traffic": "1000"
     }
   ],
@@ -93,10 +93,10 @@
       "source": "https://trends.google.com/trending?geo=KR&hours=24&hl=ko",
       "method": "google_feed_order",
       "googleCategoryIds": [],
-      "updatedAt": "2026-12-17T22:24:52.949179+00:00",
+      "updatedAt": "2026-12-18T01:37:08.472456+00:00",
       "status": "ok",
       "refreshFailed": false,
-      "totalAvailable": 154,
+      "totalAvailable": 162,
       "items": [
         {
           "title": "전 청조",
@@ -107,75 +107,75 @@
           "traffic": "50000"
         },
         {
-          "title": "최저임금",
+          "title": "이준영",
           "traffic": "10000"
         },
         {
-          "title": "샐러리 캡",
-          "traffic": "10000"
+          "title": "임금",
+          "traffic": "5000"
         },
         {
           "title": "남편",
           "traffic": "20000"
         },
         {
-          "title": "드라마",
+          "title": "가정폭력",
+          "traffic": "5000"
+        },
+        {
+          "title": "샐러리 캡",
           "traffic": "10000"
+        },
+        {
+          "title": "조혜련",
+          "traffic": "5000"
+        },
+        {
+          "title": "보령시",
+          "traffic": "2000"
         },
         {
           "title": "장윤정",
           "traffic": "10000"
         },
         {
+          "title": "비서",
+          "traffic": "2000"
+        },
+        {
+          "title": "재난지원금",
+          "traffic": "2000"
+        },
+        {
           "title": "당구 선수",
           "traffic": "2000"
         },
         {
-          "title": "가정폭력",
+          "title": "대한민국 국세청",
           "traffic": "2000"
         },
         {
-          "title": "종정",
+          "title": "박근형",
           "traffic": "2000"
-        },
-        {
-          "title": "조혜련",
-          "traffic": "2000"
-        },
-        {
-          "title": "나 혼자 산다",
-          "traffic": "2000"
-        },
-        {
-          "title": "real ávila vs real madrid",
-          "traffic": "2000"
-        },
-        {
-          "title": "신진서",
-          "traffic": "5000"
-        },
-        {
-          "title": "플리트우드 대 에버턴",
-          "traffic": "1000"
-        },
-        {
-          "title": "어린이",
-          "traffic": "5000"
         },
         {
           "title": "민희진",
           "traffic": "2000"
         },
         {
-          "title": "택시",
-          "traffic": "5000"
+          "title": "드라마",
+          "traffic": "20000"
         },
         {
-          "title": "이준영",
+          "title": "나 혼자 산다",
+          "traffic": "2000"
+        },
+        {
+          "title": "모병제",
           "traffic": "1000"
         },
         {
-          "title": "대한민국 국세청",
+          "title": "분리수거",
           "traffic": "1000"
         }
       ]
@@ -189,30 +189,34 @@
       "googleCategoryIds": [
         5
       ],
-      "updatedAt": "2026-12-17T22:24:52.949179+00:00",
+      "updatedAt": "2026-12-18T01:37:08.472456+00:00",
       "status": "ok",
       "refreshFailed": false,
-      "totalAvailable": 13,
+      "totalAvailable": 14,
       "items": [
         {
           "title": "방어",
           "traffic": "5000"
         },
         {
-          "title": "배추",
-          "traffic": "500"
+          "title": "편의점",
+          "traffic": "1000"
         },
         {
-          "title": "울진군",
+          "title": "배추",
+          "traffic": "2000"
+        },
+        {
+          "title": "벼",
           "traffic": "200"
         },
         {
-          "title": "서장훈의 이웃집 백만장 자",
-          "traffic": "5000"
+          "title": "울진군",
+          "traffic": "500"
         },
         {
-          "title": "배달",
-          "traffic": "1000"
+          "title": "서장훈의 이웃집 백만장자",
+          "traffic": "5000"
         },
         {
           "title": "컴포즈",
@@ -257,7 +261,7 @@
       "googleCategoryIds": [
         4
       ],
-      "updatedAt": "2026-12-17T22:24:52.949179+00:00",
+      "updatedAt": "2026-12-18T01:37:08.472456+00:00",
       "status": "ok",
       "refreshFailed": false,
       "totalAvailable": 173,
@@ -271,76 +275,76 @@
           "traffic": "100000"
         },
         {
+          "title": "둠스데이",
+          "traffic": "100000"
+        },
+        {
           "title": "부부",
           "traffic": "50000"
+        },
+        {
+          "title": "이준영",
+          "traffic": "10000"
+        },
+        {
+          "title": "미스터트롯4",
+          "traffic": "20000"
         },
         {
           "title": "김영희",
           "traffic": "10000"
         },
         {
-          "title": "둠스데이",
-          "traffic": "100000"
+          "title": "조혜련",
+          "traffic": "5000"
         },
         {
-          "title": "미스터트롯4",
-          "traffic": "10000"
-        },
-        {
-          "title": "드라마",
-          "traffic": "10000"
+          "title": "보령시",
+          "traffic": "2000"
         },
         {
           "title": "장윤정",
           "traffic": "10000"
         },
         {
-          "title": "조혜련",
+          "title": "투어스",
+          "traffic": "10000"
+        },
+        {
+          "title": "박근형",
           "traffic": "2000"
         },
         {
-          "title": "김준호",
+          "title": "듄3",
           "traffic": "10000"
+        },
+        {
+          "title": "드라마",
+          "traffic": "20000"
         },
         {
           "title": "나 혼자 산다",
           "traffic": "2000"
         },
         {
-          "title": "투어스",
-          "traffic": "10000"
-        },
-        {
-          "title": "이준영",
-          "traffic": "1000"
-        },
-        {
-          "title": "정동원",
-          "traffic": "500"
-        },
-        {
           "title": "손 새은",
           "traffic": "2000"
         },
         {
-          "title": "경기도교육청 조원청사",
-          "traffic": "200"
-        },
-        {
-          "title": "mc몽",
-          "traffic": "20000"
-        },
-        {
-          "title": "구준엽",
-          "traffic": "100000"
-        },
-        {
-          "title": "avengers doomsday",
+          "title": "doomsday",
           "traffic": "5000"
         },
         {
-          "title": "고현정",
-          "traffic": "100000"
+          "title": "정동원",
+          "traffic": "1000"
+        },
+        {
+          "title": "전인화",
+          "traffic": "1000"
+        },
+        {
+          "title": "환희",
+          "traffic": "500"
         }
       ]
     },
@@ -351,7 +355,7 @@
       "source": "https://trends.google.com/trending?geo=KR&hours=168&hl=ko",
       "method": "related_keyword_filter",
       "googleCategoryIds": [],
-      "updatedAt": "2026-12-17T22:24:52.949179+00:00",
+      "updatedAt": "2026-12-18T01:37:08.472456+00:00",
       "status": "ok",
       "refreshFailed": false,
       "totalAvailable": 0,
@@ -366,7 +370,7 @@
       "googleCategoryIds": [
         1
       ],
-      "updatedAt": "2026-12-17T22:24:52.949179+00:00",
+      "updatedAt": "2026-12-18T01:37:08.472456+00:00",
       "status": "ok",
       "refreshFailed": false,
       "totalAvailable": 12,
@@ -376,12 +380,12 @@
           "traffic": "5000"
         },
         {
-          "title": "제네시스 g80",
-          "traffic": "1000"
+          "title": "현대차",
+          "traffic": "5000"
         },
         {
-          "title": "현대 싼타페",
-          "traffic": "5000"
+          "title": "제네시스 g80",
+          "traffic": "1000"
         },
         {
           "title": "아우디",
@@ -430,11 +434,19 @@
       "googleCategoryIds": [
         19
       ],
-      "updatedAt": "2026-12-17T22:24:52.949179+00:00",
+      "updatedAt": "2026-12-18T01:37:08.472456+00:00",
       "status": "ok",
       "refreshFailed": false,
-      "totalAvailable": 12,
+      "totalAvailable": 13,
       "items": [
+        {
+          "title": "항공대",
+          "traffic": "200"
+        },
+        {
+          "title": "산타",
+          "traffic": "100"
+        },
         {
           "title": "울릉도",
           "traffic": "2000"
@@ -452,16 +464,12 @@
           "traffic": "1000"
         },
         {
-          "title": "트레킹",
-          "traffic": "500"
-        },
-        {
           "title": "청도군",
           "traffic": "500"
         },
         {
-          "title": "리조트",
-          "traffic": "1000"
+          "title": "트레킹",
+          "traffic": "500"
         },
         {
           "title": "부산일보",
@@ -494,17 +502,61 @@
       "googleCategoryIds": [
         3
       ],
-      "updatedAt": "2026-12-17T22:24:52.949179+00:00",
+      "updatedAt": "2026-12-18T01:37:08.472456+00:00",
       "status": "ok",
       "refreshFailed": false,
-      "totalAvailable": 211,
+      "totalAvailable": 217,
       "items": [
+        {
+          "title": "아시아나",
+          "traffic": "20000"
+        },
+        {
+          "title": "재난지원금",
+          "traffic": "2000"
+        },
+        {
+          "title": "분리수거",
+          "traffic": "1000"
+        },
+        {
+          "title": "해약환급금",
+          "traffic": "1000"
+        },
+        {
+          "title": "압구정동",
+          "traffic": "2000"
+        },
         {
           "title": "연금 개혁",
           "traffic": "100000"
         },
         {
-          "title": "박삼구",
+          "title": "보스턴다이내믹스",
+          "traffic": "1000"
+        },
+        {
+          "title": "검단신도시",
+          "traffic": "1000"
+        },
+        {
+          "title": "고용노동부",
+          "traffic": "200"
+        },
+        {
+          "title": "교통망",
+          "traffic": "1000"
+        },
+        {
+          "title": "배추",
+          "traffic": "2000"
+        },
+        {
+          "title": "마이크론 주가",
+          "traffic": "2000"
+        },
+        {
+          "title": "이마트",
           "traffic": "20000"
         },
         {
@@ -512,56 +564,8 @@
           "traffic": "10000"
         },
         {
-          "title": "이마트",
-          "traffic": "20000"
-        },
-        {
-          "title": "창원시",
-          "traffic": "5000"
-        },
-        {
-          "title": "ai 버블",
-          "traffic": "1000"
-        },
-        {
-          "title": "보스턴다이내믹스",
-          "traffic": "1000"
-        },
-        {
-          "title": "마이크론 실적발표",
-          "traffic": "1000"
-        },
-        {
-          "title": "근로장려금",
-          "traffic": "2000"
-        },
-        {
-          "title": "배추",
-          "traffic": "500"
-        },
-        {
-          "title": "한국경제",
-          "traffic": "2000"
-        },
-        {
-          "title": "새벽배송",
-          "traffic": "1000"
-        },
-        {
-          "title": "교통망",
-          "traffic": "1000"
-        },
-        {
-          "title": "검단신도시",
+          "title": "벼",
           "traffic": "200"
-        },
-        {
-          "title": "연구",
-          "traffic": "500"
-        },
-        {
-          "title": "태양광 발전",
-          "traffic": "500"
         },
         {
           "title": "생계",
@@ -572,8 +576,12 @@
           "traffic": "50000"
         },
         {
-          "title": "울진군",
+          "title": "항공대",
           "traffic": "200"
+        },
+        {
+          "title": "세척",
+          "traffic": "2000"
         },
         {
           "title": "네이버페이",
@@ -591,30 +599,38 @@
         15,
         18
       ],
-      "updatedAt": "2026-12-17T22:24:52.949179+00:00",
+      "updatedAt": "2026-12-18T01:37:08.472456+00:00",
       "status": "ok",
       "refreshFailed": false,
-      "totalAvailable": 26,
+      "totalAvailable": 28,
       "items": [
         {
-          "title": "연구",
-          "traffic": "500"
+          "title": "skydive",
+          "traffic": "5000"
         },
         {
-          "title": "xrp 레저",
-          "traffic": "200"
+          "title": "한양대",
+          "traffic": "1000"
+        },
+        {
+          "title": "연구",
+          "traffic": "1000"
         },
         {
           "title": "삼성 갤럭시 z 시리즈",
-          "traffic": "20000"
+          "traffic": "50000"
         },
         {
           "title": "네이버페이",
           "traffic": "20000"
         },
         {
-          "title": "skydive",
-          "traffic": "5000"
+          "title": "anthropic",
+          "traffic": "100"
+        },
+        {
+          "title": "nvda",
+          "traffic": "500"
         },
         {
           "title": "lg",
@@ -623,10 +639,6 @@
         {
           "title": "스페이스 엑스 스타링크",
           "traffic": "2000"
-        },
-        {
-          "title": "삼성 갤럭시 폴드",
-          "traffic": "10000"
         },
         {
           "title": "제미나이 에이전트",
@@ -643,6 +655,10 @@
         {
           "title": "서울경제",
           "traffic": "2000"
+        },
+        {
+          "title": "앤트로픽",
+          "traffic": "200"
         },
         {
           "title": "게임 엔진",
@@ -667,14 +683,6 @@
         {
           "title": "알람",
           "traffic": "100"
-        },
-        {
-          "title": "lg전자",
-          "traffic": "500"
-        },
-        {
-          "title": "아머드코어",
-          "traffic": "500"
         }
       ]
     },
@@ -687,66 +695,66 @@
       "googleCategoryIds": [
         17
       ],
-      "updatedAt": "2026-12-17T22:24:52.949179+00:00",
+      "updatedAt": "2026-12-18T01:37:08.472456+00:00",
       "status": "ok",
       "refreshFailed": false,
-      "totalAvailable": 228,
+      "totalAvailable": 232,
       "items": [
         {
-          "title": "lg 트윈스",
-          "traffic": "20000"
-        },
-        {
           "title": "샐러리 캡",
-          "traffic": "50000"
-        },
-        {
-          "title": "real ávila vs real madrid",
-          "traffic": "2000"
-        },
-        {
-          "title": "맨체스터 유나이티드 fc",
-          "traffic": "2000"
+          "traffic": "10000"
         },
         {
           "title": "플리트우드 대 에버턴",
+          "traffic": "5000"
+        },
+        {
+          "title": "맨체스터 유나이티드 fc",
+          "traffic": "5000"
+        },
+        {
+          "title": "축구",
+          "traffic": "2000"
+        },
+        {
+          "title": "필라데피아 대 댈러스",
           "traffic": "1000"
-        },
-        {
-          "title": "오현규",
-          "traffic": "10000"
-        },
-        {
-          "title": "리그컵",
-          "traffic": "10000"
-        },
-        {
-          "title": "2030 년 fifa 월드컵",
-          "traffic": "2000"
-        },
-        {
-          "title": "김도영",
-          "traffic": "2000"
-        },
-        {
-          "title": "이다현",
-          "traffic": "500"
         },
         {
           "title": "추재현",
           "traffic": "20000"
         },
         {
+          "title": "real ávila vs real madrid",
+          "traffic": "2000"
+        },
+        {
+          "title": "김연경",
+          "traffic": "20000"
+        },
+        {
+          "title": "2030 년 fifa 월드컵",
+          "traffic": "2000"
+        },
+        {
+          "title": "lg 트윈스",
+          "traffic": "20000"
+        },
+        {
+          "title": "정상빈",
+          "traffic": "500"
+        },
+        {
           "title": "arosa 대 아틀레티코",
           "traffic": "20000"
         },
         {
-          "title": "real ávila – реал мадрид",
-          "traffic": "200"
+          "title": "토마스 프랑크",
+          "traffic": "5000"
         },
         {
-          "title": "아리엘 후라도",
-          "traffic": "10000"
+          "title": "김도영",
+          "traffic": "2000"
         },
         {
           "title": "리버풀 대 본머스",
@@ -757,20 +765,20 @@
           "traffic": "5000"
         },
         {
-          "title": "카를로스 알카라스",
-          "traffic": "1000"
+          "title": "두산 베어스",
+          "traffic": "500"
+        },
+        {
+          "title": "오현규",
+          "traffic": "10000"
         },
         {
           "title": "신인감독 김연경",
           "traffic": "20000"
         },
         {
-          "title": "헐 시티 대 토트넘",
-          "traffic": "20000"
-        },
-        {
-          "title": "두산 베어스",
-          "traffic": "200"
+          "title": "최형우",
+          "traffic": "10000"
         }
       ]
     },
@@ -783,10 +791,10 @@
       "googleCategoryIds": [
         7
       ],
-      "updatedAt": "2026-12-17T22:24:52.949179+00:00",
+      "updatedAt": "2026-12-18T01:37:08.472456+00:00",
       "status": "ok",
       "refreshFailed": false,
-      "totalAvailable": 20,
+      "totalAvailable": 19,
       "items": [
         {
           "title": "약",
@@ -801,8 +809,8 @@
           "traffic": "5000"
         },
         {
-          "title": "모더나",
-          "traffic": "500"
+          "title": "노동조합",
+          "traffic": "200"
         },
         {
           "title": "홍역",
@@ -811,6 +819,14 @@
         {
           "title": "묵인희",
           "traffic": "20000"
+        },
+        {
+          "title": "모더나",
+          "traffic": "500"
+        },
+        {
+          "title": "셀트리온",
+          "traffic": "100"
         },
         {
           "title": "기억",
@@ -829,16 +845,12 @@
           "traffic": "1000"
         },
         {
-          "title": "셀트리온",
-          "traffic": "500"
+          "title": "치매",
+          "traffic": "2000"
         },
         {
           "title": "인플루엔자",
           "traffic": "500"
-        },
-        {
-          "title": "치매",
-          "traffic": "2000"
         },
         {
           "title": "화순전남대학교병원",
@@ -859,14 +871,6 @@
         {
           "title": "권역응급의료센터",
           "traffic": "200"
-        },
-        {
-          "title": "약사공론",
-          "traffic": "100"
-        },
-        {
-          "title": "베트남",
-          "traffic": "100"
         }
       ]
     }
