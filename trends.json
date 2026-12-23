@@ -2,23 +2,15 @@
   "schema": 2,
   "country": "KR",
   "source": "https://trends.google.com/trending?geo=KR&hours=24&hl=ko",
-  "updatedAt": "2026-12-23T16:40:01.591410+00:00",
+  "updatedAt": "2026-12-23T21:35:58.495479+00:00",
   "items": [
     {
       "title": "거창군",
-      "traffic": "10000"
-    },
-    {
-      "title": "전남대",
       "traffic": "20000"
     },
     {
-      "title": "백진희",
-      "traffic": "50000"
-    },
-    {
-      "title": "김주원",
-      "traffic": "10000"
+      "title": "히 샬리 송",
+      "traffic": "20000"
     },
     {
       "title": "통장",
@@ -29,12 +21,28 @@
       "traffic": "5000"
     },
     {
-      "title": "황성빈",
+      "title": "김용빈",
+      "traffic": "5000"
+    },
+    {
+      "title": "유강남",
+      "traffic": "5000"
+    },
+    {
+      "title": "헨리",
+      "traffic": "50000"
+    },
+    {
+      "title": "김주원",
       "traffic": "10000"
     },
     {
-      "title": "히 샬리 송",
+      "title": "전남대",
       "traffic": "10000"
+    },
+    {
+      "title": "윤정수",
+      "traffic": "2000"
     },
     {
       "title": "클린트 이스트우드",
@@ -45,11 +53,7 @@
       "traffic": "5000"
     },
     {
-      "title": "유강남",
-      "traffic": "5000"
-    },
-    {
-      "title": "윤정수",
+      "title": "카를로스 카라스코",
       "traffic": "2000"
     },
     {
@@ -57,23 +61,7 @@
       "traffic": "20000"
     },
     {
-      "title": "카를로스 카라스코",
-      "traffic": "2000"
-    },
-    {
-      "title": "지퍼",
-      "traffic": "5000"
-    },
-    {
-      "title": "김용빈",
-      "traffic": "5000"
-    },
-    {
-      "title": "파면",
-      "traffic": "5000"
-    },
-    {
-      "title": "중앙그룹",
+      "title": "파운드리",
       "traffic": "2000"
     },
     {
@@ -81,7 +69,19 @@
       "traffic": "2000"
     },
     {
-      "title": "파운드리",
+      "title": "중앙그룹",
+      "traffic": "2000"
+    },
+    {
+      "title": "파면",
+      "traffic": "5000"
+    },
+    {
+      "title": "지퍼",
+      "traffic": "5000"
+    },
+    {
+      "title": "알아흘리 사우디 대 알나스르",
       "traffic": "2000"
     }
   ],
@@ -93,26 +93,18 @@
       "source": "https://trends.google.com/trending?geo=KR&hours=24&hl=ko",
       "method": "google_feed_order",
       "googleCategoryIds": [],
-      "updatedAt": "2026-12-23T16:40:01.591410+00:00",
+      "updatedAt": "2026-12-23T21:35:58.495479+00:00",
       "status": "ok",
       "refreshFailed": false,
-      "totalAvailable": 132,
+      "totalAvailable": 133,
       "items": [
         {
           "title": "거창군",
-          "traffic": "10000"
-        },
-        {
-          "title": "전남대",
           "traffic": "20000"
         },
         {
-          "title": "백진희",
-          "traffic": "50000"
-        },
-        {
-          "title": "김주원",
-          "traffic": "10000"
+          "title": "히 샬리 송",
+          "traffic": "20000"
         },
         {
           "title": "통장",
@@ -123,12 +115,28 @@
           "traffic": "5000"
         },
         {
-          "title": "황성빈",
+          "title": "김용빈",
+          "traffic": "5000"
+        },
+        {
+          "title": "유강남",
+          "traffic": "5000"
+        },
+        {
+          "title": "헨리",
+          "traffic": "50000"
+        },
+        {
+          "title": "김주원",
           "traffic": "10000"
         },
         {
-          "title": "히 샬리 송",
+          "title": "전남대",
           "traffic": "10000"
+        },
+        {
+          "title": "윤정수",
+          "traffic": "2000"
         },
         {
           "title": "클린트 이스트우드",
@@ -139,11 +147,7 @@
           "traffic": "5000"
         },
         {
-          "title": "유강남",
-          "traffic": "5000"
-        },
-        {
-          "title": "윤정수",
+          "title": "카를로스 카라스코",
           "traffic": "2000"
         },
         {
@@ -151,23 +155,7 @@
           "traffic": "20000"
         },
         {
-          "title": "카를로스 카라스코",
-          "traffic": "2000"
-        },
-        {
-          "title": "지퍼",
-          "traffic": "5000"
-        },
-        {
-          "title": "김용빈",
-          "traffic": "5000"
-        },
-        {
-          "title": "파면",
-          "traffic": "5000"
-        },
-        {
-          "title": "중앙그룹",
+          "title": "파운드리",
           "traffic": "2000"
         },
         {
@@ -175,7 +163,19 @@
           "traffic": "2000"
         },
         {
-          "title": "파운드리",
+          "title": "중앙그룹",
+          "traffic": "2000"
+        },
+        {
+          "title": "파면",
+          "traffic": "5000"
+        },
+        {
+          "title": "지퍼",
+          "traffic": "5000"
+        },
+        {
+          "title": "알아흘리 사우디 대 알나스르",
           "traffic": "2000"
         }
       ]
@@ -189,7 +189,7 @@
       "googleCategoryIds": [
         5
       ],
-      "updatedAt": "2026-12-23T16:40:01.591410+00:00",
+      "updatedAt": "2026-12-23T21:35:58.495479+00:00",
       "status": "ok",
       "refreshFailed": false,
       "totalAvailable": 18,
@@ -197,6 +197,10 @@
         {
           "title": "과일",
           "traffic": "20000"
+        },
+        {
+          "title": "음식점",
+          "traffic": "5000"
         },
         {
           "title": "버거킹",
@@ -215,24 +219,20 @@
           "traffic": "2000"
         },
         {
-          "title": "상자",
-          "traffic": "10000"
-        },
-        {
           "title": "대게",
           "traffic": "10000"
         },
         {
-          "title": "케이크",
-          "traffic": "1000"
-        },
-        {
-          "title": "돼지",
-          "traffic": "1000"
+          "title": "상자",
+          "traffic": "10000"
         },
         {
           "title": "한우",
           "traffic": "10000"
+        },
+        {
+          "title": "돼지",
+          "traffic": "1000"
         },
         {
           "title": "버거킹 달력",
@@ -277,21 +277,17 @@
       "googleCategoryIds": [
         4
       ],
-      "updatedAt": "2026-12-23T16:40:01.591410+00:00",
+      "updatedAt": "2026-12-23T21:35:58.495479+00:00",
       "status": "ok",
       "refreshFailed": false,
-      "totalAvailable": 172,
+      "totalAvailable": 171,
       "items": [
         {
+          "title": "에일리",
+          "traffic": "200000"
+        },
+        {
           "title": "재혼 황후",
-          "traffic": "20000"
-        },
-        {
-          "title": "허경환",
-          "traffic": "50000"
-        },
-        {
-          "title": "버츄얼 유튜버",
           "traffic": "20000"
         },
         {
@@ -299,11 +295,15 @@
           "traffic": "50000"
         },
         {
-          "title": "대진연",
-          "traffic": "10000"
+          "title": "허경환",
+          "traffic": "50000"
         },
         {
           "title": "이부진",
+          "traffic": "5000"
+        },
+        {
+          "title": "김용빈",
           "traffic": "5000"
         },
         {
@@ -315,36 +315,40 @@
           "traffic": "20000"
         },
         {
-          "title": "클린트 이스트우드",
-          "traffic": "10000"
-        },
-        {
           "title": "윤정수",
           "traffic": "2000"
         },
         {
-          "title": "김용빈",
-          "traffic": "20000"
+          "title": "클린트 이스트우드",
+          "traffic": "10000"
         },
         {
           "title": "차은우",
           "traffic": "5000"
         },
         {
-          "title": "에일리",
-          "traffic": "200000"
+          "title": "공효진",
+          "traffic": "10000"
         },
         {
-          "title": "청년문화예술패스",
-          "traffic": "1000"
+          "title": "중앙그룹",
+          "traffic": "2000"
+        },
+        {
+          "title": "심형탁",
+          "traffic": "500"
+        },
+        {
+          "title": "이시아",
+          "traffic": "5000"
         },
         {
           "title": "박보검",
           "traffic": "50000"
         },
         {
-          "title": "이시아",
-          "traffic": "5000"
+          "title": "김연경",
+          "traffic": "2000"
         },
         {
           "title": "이정재",
@@ -355,12 +359,8 @@
           "traffic": "100000"
         },
         {
-          "title": "가수",
-          "traffic": "10000"
-        },
-        {
-          "title": "김소유",
-          "traffic": "20000"
+          "title": "김희애",
+          "traffic": "200"
         }
       ]
     },
@@ -371,7 +371,7 @@
       "source": "https://trends.google.com/trending?geo=KR&hours=168&hl=ko",
       "method": "related_keyword_filter",
       "googleCategoryIds": [],
-      "updatedAt": "2026-12-23T16:40:01.591410+00:00",
+      "updatedAt": "2026-12-23T21:35:58.495479+00:00",
       "status": "ok",
       "refreshFailed": false,
       "totalAvailable": 0,
@@ -386,10 +386,10 @@
       "googleCategoryIds": [
         1
       ],
-      "updatedAt": "2026-12-23T16:40:01.591410+00:00",
+      "updatedAt": "2026-12-23T21:35:58.495479+00:00",
       "status": "ok",
       "refreshFailed": false,
-      "totalAvailable": 11,
+      "totalAvailable": 12,
       "items": [
         {
           "title": "기아 pv5",
@@ -406,6 +406,10 @@
         {
           "title": "kg모빌리티",
           "traffic": "5000"
+        },
+        {
+          "title": "비야디 자동차",
+          "traffic": "2000"
         },
         {
           "title": "제네시스 gv90",
@@ -446,14 +450,14 @@
       "googleCategoryIds": [
         19
       ],
-      "updatedAt": "2026-12-23T16:40:01.591410+00:00",
+      "updatedAt": "2026-12-23T21:35:58.495479+00:00",
       "status": "ok",
       "refreshFailed": false,
       "totalAvailable": 12,
       "items": [
         {
           "title": "거창군",
-          "traffic": "10000"
+          "traffic": "20000"
         },
         {
           "title": "트레킹",
@@ -510,14 +514,14 @@
       "googleCategoryIds": [
         3
       ],
-      "updatedAt": "2026-12-23T16:40:01.591410+00:00",
+      "updatedAt": "2026-12-23T21:35:58.495479+00:00",
       "status": "ok",
       "refreshFailed": false,
-      "totalAvailable": 226,
+      "totalAvailable": 221,
       "items": [
         {
           "title": "거창군",
-          "traffic": "10000"
+          "traffic": "20000"
         },
         {
           "title": "과일",
@@ -532,16 +536,20 @@
           "traffic": "5000"
         },
         {
-          "title": "중앙그룹",
-          "traffic": "2000"
-        },
-        {
           "title": "파운드리",
           "traffic": "2000"
         },
         {
+          "title": "원자력 발전소",
+          "traffic": "10000"
+        },
+        {
           "title": "괴산군수",
           "traffic": "2000"
+        },
+        {
+          "title": "구축함",
+          "traffic": "10000"
         },
         {
           "title": "이찬진",
@@ -552,12 +560,12 @@
           "traffic": "200000"
         },
         {
-          "title": "연금",
-          "traffic": "50000"
+          "title": "보험",
+          "traffic": "200"
         },
         {
-          "title": "원자력 발전소",
-          "traffic": "10000"
+          "title": "연금",
+          "traffic": "50000"
         },
         {
           "title": "국내총생산",
@@ -572,8 +580,12 @@
           "traffic": "50000"
         },
         {
-          "title": "구축함",
-          "traffic": "10000"
+          "title": "대구광역시",
+          "traffic": "100"
+        },
+        {
+          "title": "pce",
+          "traffic": "200"
         },
         {
           "title": "sk하이닉스",
@@ -586,14 +598,6 @@
         {
           "title": "삼성e&a",
           "traffic": "10000"
-        },
-        {
-          "title": "중소기업",
-          "traffic": "10000"
-        },
-        {
-          "title": "화장실",
-          "traffic": "20000"
         }
       ]
     },
@@ -607,17 +611,25 @@
         15,
         18
       ],
-      "updatedAt": "2026-12-23T16:40:01.591410+00:00",
+      "updatedAt": "2026-12-23T21:35:58.495479+00:00",
       "status": "ok",
       "refreshFailed": false,
       "totalAvailable": 27,
       "items": [
         {
+          "title": "웨이퍼",
+          "traffic": "20000"
+        },
+        {
           "title": "가짜 ai",
           "traffic": "20000"
         },
         {
-          "title": "웨이퍼",
+          "title": "가짜ai",
+          "traffic": "10000"
+        },
+        {
+          "title": "앤트로픽",
           "traffic": "20000"
         },
         {
@@ -627,10 +639,6 @@
         {
           "title": "유기 발광 다이오드",
           "traffic": "500"
-        },
-        {
-          "title": "앤트로픽",
-          "traffic": "20000"
         },
         {
           "title": "lg전자",
@@ -645,20 +653,16 @@
           "traffic": "10000"
         },
         {
-          "title": "오픈ai",
+          "title": "xbox",
           "traffic": "1000"
         },
         {
-          "title": "xbox",
+          "title": "오픈ai",
           "traffic": "1000"
         },
         {
           "title": "한빛사",
           "traffic": "500"
-        },
-        {
-          "title": "삼성 엑시노스",
-          "traffic": "200"
         },
         {
           "title": "제미나이 헬륨",
@@ -669,6 +673,10 @@
           "traffic": "2000"
         },
         {
+          "title": "삼성 엑시노스",
+          "traffic": "200"
+        },
+        {
           "title": "빅테크",
           "traffic": "5000"
         },
@@ -677,20 +685,16 @@
           "traffic": "2000"
         },
         {
-          "title": "한국경제신문사",
-          "traffic": "100"
+          "title": "스페이스 엑스 스타링크",
+          "traffic": "2000"
         },
         {
           "title": "우주 탐사선",
           "traffic": "200"
         },
         {
-          "title": "스페이스 엑스 스타링크",
-          "traffic": "2000"
-        },
-        {
-          "title": "nvda",
-          "traffic": "200"
+          "title": "한국경제신문사",
+          "traffic": "100"
         }
       ]
     },
@@ -703,26 +707,26 @@
       "googleCategoryIds": [
         17
       ],
-      "updatedAt": "2026-12-23T16:40:01.591410+00:00",
+      "updatedAt": "2026-12-23T21:35:58.495479+00:00",
       "status": "ok",
       "refreshFailed": false,
-      "totalAvailable": 199,
+      "totalAvailable": 189,
       "items": [
         {
-          "title": "김주원",
-          "traffic": "10000"
+          "title": "히 샬리 송",
+          "traffic": "20000"
         },
         {
           "title": "황성빈",
           "traffic": "10000"
         },
         {
-          "title": "히 샬리 송",
-          "traffic": "20000"
-        },
-        {
           "title": "유강남",
           "traffic": "5000"
+        },
+        {
+          "title": "김주원",
+          "traffic": "10000"
         },
         {
           "title": "카를로스 카라스코",
@@ -730,19 +734,35 @@
         },
         {
           "title": "알아흘리 사우디 대 알나스르",
-          "traffic": "500"
+          "traffic": "2000"
         },
         {
           "title": "서현숙",
           "traffic": "5000"
         },
         {
+          "title": "배구",
+          "traffic": "10000"
+        },
+        {
+          "title": "al-ahli vs al-nassr",
+          "traffic": "500"
+        },
+        {
+          "title": "임기영",
+          "traffic": "2000"
+        },
+        {
           "title": "트레이드",
           "traffic": "50000"
         },
         {
-          "title": "배구",
-          "traffic": "5000"
+          "title": "마이클 로렌젠",
+          "traffic": "2000"
+        },
+        {
+          "title": "전북 현대 모터스 fc",
+          "traffic": "1000"
         },
         {
           "title": "양의지",
@@ -754,35 +774,19 @@
         },
         {
           "title": "아스널 대 맨유",
-          "traffic": "50000"
-        },
-        {
-          "title": "고양 소노 대 대구 한국가스공사",
-          "traffic": "1000"
+          "traffic": "20000"
         },
         {
           "title": "최충연",
           "traffic": "20000"
         },
         {
-          "title": "임기영",
-          "traffic": "2000"
-        },
-        {
           "title": "첼시 대 애스턴 빌라",
           "traffic": "10000"
         },
         {
-          "title": "인테르 대 라치오",
-          "traffic": "2000"
-        },
-        {
           "title": "리버풀 대 토트넘",
           "traffic": "20000"
-        },
-        {
-          "title": "중견수",
-          "traffic": "5000"
         },
         {
           "title": "정동윤",
@@ -799,17 +803,21 @@
       "googleCategoryIds": [
         7
       ],
-      "updatedAt": "2026-12-23T16:40:01.591410+00:00",
+      "updatedAt": "2026-12-23T21:35:58.495479+00:00",
       "status": "ok",
       "refreshFailed": false,
-      "totalAvailable": 18,
+      "totalAvailable": 21,
       "items": [
         {
-          "title": "술",
+          "title": "군포시",
+          "traffic": "200"
+        },
+        {
+          "title": "헌혈",
           "traffic": "2000"
         },
         {
-          "title": "치매",
+          "title": "술",
           "traffic": "2000"
         },
         {
@@ -817,16 +825,16 @@
           "traffic": "10000"
         },
         {
-          "title": "보육",
-          "traffic": "100"
+          "title": "치매",
+          "traffic": "2000"
+        },
+        {
+          "title": "입원",
+          "traffic": "200"
         },
         {
           "title": "강릉아산병원",
           "traffic": "2000"
-        },
-        {
-          "title": "hlb이노베이션",
-          "traffic": "200"
         },
         {
           "title": "호두",
@@ -837,28 +845,36 @@
           "traffic": "2000"
         },
         {
+          "title": "hlb이노베이션",
+          "traffic": "200"
+        },
+        {
           "title": "오은영",
           "traffic": "2000"
         },
         {
-          "title": "연구개발",
-          "traffic": "200"
+          "title": "보육",
+          "traffic": "100"
         },
         {
           "title": "메르스",
           "traffic": "500"
         },
         {
-          "title": "메디게이트뉴스",
-          "traffic": "100"
+          "title": "연구개발",
+          "traffic": "200"
+        },
+        {
+          "title": "단국대",
+          "traffic": "1000"
         },
         {
           "title": "셀트리온",
           "traffic": "200"
         },
         {
-          "title": "단국대",
-          "traffic": "1000"
+          "title": "메디게이트뉴스",
+          "traffic": "100"
         },
         {
           "title": "모더나",
@@ -867,10 +883,6 @@
         {
           "title": "tv chosun",
           "traffic": "200"
-        },
-        {
-          "title": "접종",
-          "traffic": "100"
         },
         {
           "title": "경찰",
