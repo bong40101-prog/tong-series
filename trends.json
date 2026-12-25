@@ -2,11 +2,11 @@
   "schema": 2,
   "country": "KR",
   "source": "https://trends.google.com/trending?geo=KR&hours=24&hl=ko",
-  "updatedAt": "2026-12-24T20:45:37.451858+00:00",
+  "updatedAt": "2026-12-25T00:51:57.762544+00:00",
   "items": [
     {
-      "title": "경찰",
-      "traffic": "20000"
+      "title": "날씨",
+      "traffic": "200000"
     },
     {
       "title": "이상민",
@@ -14,7 +14,11 @@
     },
     {
       "title": "이재용",
-      "traffic": "10000"
+      "traffic": "20000"
+    },
+    {
+      "title": "경찰",
+      "traffic": "20000"
     },
     {
       "title": "가비",
@@ -25,64 +29,60 @@
       "traffic": "5000"
     },
     {
+      "title": "배당",
+      "traffic": "20000"
+    },
+    {
       "title": "시위",
       "traffic": "5000"
     },
     {
+      "title": "이지영",
+      "traffic": "5000"
+    },
+    {
+      "title": "장기 기증",
+      "traffic": "20000"
+    },
+    {
       "title": "신차",
-      "traffic": "2000"
+      "traffic": "5000"
+    },
+    {
+      "title": "패션",
+      "traffic": "5000"
     },
     {
       "title": "김연아",
       "traffic": "5000"
     },
     {
-      "title": "선거일",
+      "title": "천소윤",
       "traffic": "5000"
-    },
-    {
-      "title": "홍윤화",
-      "traffic": "5000"
-    },
-    {
-      "title": "이지영",
-      "traffic": "2000"
-    },
-    {
-      "title": "이현중",
-      "traffic": "5000"
-    },
-    {
-      "title": "서장훈",
-      "traffic": "2000"
-    },
-    {
-      "title": "러시아",
-      "traffic": "2000"
     },
     {
       "title": "스파이더맨",
+      "traffic": "5000"
+    },
+    {
+      "title": "성시경 사랑이 눈에 보이는 것보다 가까이 있음",
       "traffic": "2000"
     },
     {
-      "title": "서태지",
+      "title": "박주호",
       "traffic": "1000"
     },
     {
       "title": "단발",
-      "traffic": "1000"
+      "traffic": "2000"
     },
     {
-      "title": "성시경 사랑이 눈에 보이는 것보다 가까이 있음",
-      "traffic": "500"
+      "title": "서태지",
+      "traffic": "2000"
     },
     {
-      "title": "고경표",
-      "traffic": "1000"
-    },
-    {
-      "title": "조영남",
-      "traffic": "1000"
+      "title": "치매",
+      "traffic": "2000"
     }
   ],
   "groups": [
@@ -93,14 +93,14 @@
       "source": "https://trends.google.com/trending?geo=KR&hours=24&hl=ko",
       "method": "google_feed_order",
       "googleCategoryIds": [],
-      "updatedAt": "2026-12-24T20:45:37.451858+00:00",
+      "updatedAt": "2026-12-25T00:51:57.762544+00:00",
       "status": "ok",
       "refreshFailed": false,
-      "totalAvailable": 171,
+      "totalAvailable": 159,
       "items": [
         {
-          "title": "경찰",
-          "traffic": "20000"
+          "title": "날씨",
+          "traffic": "200000"
         },
         {
           "title": "이상민",
@@ -108,7 +108,11 @@
         },
         {
           "title": "이재용",
-          "traffic": "10000"
+          "traffic": "20000"
+        },
+        {
+          "title": "경찰",
+          "traffic": "20000"
         },
         {
           "title": "가비",
@@ -119,64 +123,60 @@
           "traffic": "5000"
         },
         {
+          "title": "배당",
+          "traffic": "20000"
+        },
+        {
           "title": "시위",
           "traffic": "5000"
         },
         {
+          "title": "이지영",
+          "traffic": "5000"
+        },
+        {
+          "title": "장기 기증",
+          "traffic": "20000"
+        },
+        {
           "title": "신차",
-          "traffic": "2000"
+          "traffic": "5000"
+        },
+        {
+          "title": "패션",
+          "traffic": "5000"
         },
         {
           "title": "김연아",
           "traffic": "5000"
         },
         {
-          "title": "선거일",
+          "title": "천소윤",
           "traffic": "5000"
-        },
-        {
-          "title": "홍윤화",
-          "traffic": "5000"
-        },
-        {
-          "title": "이지영",
-          "traffic": "2000"
-        },
-        {
-          "title": "이현중",
-          "traffic": "5000"
-        },
-        {
-          "title": "서장훈",
-          "traffic": "2000"
-        },
-        {
-          "title": "러시아",
-          "traffic": "2000"
         },
         {
           "title": "스파이더맨",
+          "traffic": "5000"
+        },
+        {
+          "title": "성시경 사랑이 눈에 보이는 것보다 가까이 있음",
           "traffic": "2000"
         },
         {
-          "title": "서태지",
+          "title": "박주호",
           "traffic": "1000"
         },
         {
           "title": "단발",
-          "traffic": "1000"
+          "traffic": "2000"
         },
         {
-          "title": "성시경 사랑이 눈에 보이는 것보다 가까이 있음",
-          "traffic": "500"
+          "title": "서태지",
+          "traffic": "2000"
         },
         {
-          "title": "고경표",
-          "traffic": "1000"
-        },
-        {
-          "title": "조영남",
-          "traffic": "1000"
+          "title": "치매",
+          "traffic": "2000"
         }
       ]
     },
@@ -189,11 +189,15 @@
       "googleCategoryIds": [
         5
       ],
-      "updatedAt": "2026-12-24T20:45:37.451858+00:00",
+      "updatedAt": "2026-12-25T00:51:57.762544+00:00",
       "status": "ok",
       "refreshFailed": false,
-      "totalAvailable": 18,
+      "totalAvailable": 19,
       "items": [
+        {
+          "title": "이마트",
+          "traffic": "2000"
+        },
         {
           "title": "과일",
           "traffic": "20000"
@@ -277,73 +281,41 @@
       "googleCategoryIds": [
         4
       ],
-      "updatedAt": "2026-12-24T20:45:37.451858+00:00",
+      "updatedAt": "2026-12-25T00:51:57.762544+00:00",
       "status": "ok",
       "refreshFailed": false,
-      "totalAvailable": 183,
+      "totalAvailable": 186,
       "items": [
         {
           "title": "헨리 결혼",
           "traffic": "200000"
         },
         {
-          "title": "재혼 황후",
-          "traffic": "50000"
-        },
-        {
           "title": "이상민",
           "traffic": "20000"
         },
         {
-          "title": "sbs 가요대전",
-          "traffic": "5000"
+          "title": "재혼 황후",
+          "traffic": "50000"
         },
         {
-          "title": "홍윤화",
-          "traffic": "5000"
-        },
-        {
-          "title": "심형탁",
-          "traffic": "10000"
-        },
-        {
-          "title": "서장훈",
-          "traffic": "2000"
-        },
-        {
-          "title": "지은탁",
-          "traffic": "5000"
-        },
-        {
-          "title": "스파이더맨",
-          "traffic": "2000"
-        },
-        {
-          "title": "서태지",
-          "traffic": "1000"
-        },
-        {
-          "title": "단발",
+          "title": "황성빈",
           "traffic": "20000"
-        },
-        {
-          "title": "에일리",
-          "traffic": "200000"
-        },
-        {
-          "title": "성시경 사랑이 눈에 보이는 것보다 가까이 있음",
-          "traffic": "500"
-        },
-        {
-          "title": "조영남",
-          "traffic": "1000"
         },
         {
           "title": "허경환",
           "traffic": "50000"
         },
         {
-          "title": "이부진",
+          "title": "홍윤화",
+          "traffic": "10000"
+        },
+        {
+          "title": "sbs 가요대전",
+          "traffic": "10000"
+        },
+        {
+          "title": "심형탁",
           "traffic": "10000"
         },
         {
@@ -351,16 +323,48 @@
           "traffic": "10000"
         },
         {
-          "title": "이정재",
-          "traffic": "100000"
+          "title": "공효진",
+          "traffic": "10000"
         },
         {
-          "title": "박보검",
-          "traffic": "50000"
+          "title": "이부진",
+          "traffic": "10000"
         },
         {
-          "title": "원빈",
-          "traffic": "100000"
+          "title": "지은탁",
+          "traffic": "5000"
+        },
+        {
+          "title": "클린트 이스트우드",
+          "traffic": "10000"
+        },
+        {
+          "title": "스파이더맨",
+          "traffic": "5000"
+        },
+        {
+          "title": "성시경 사랑이 눈에 보이는 것보다 가까이 있음",
+          "traffic": "2000"
+        },
+        {
+          "title": "단발",
+          "traffic": "20000"
+        },
+        {
+          "title": "서태지",
+          "traffic": "2000"
+        },
+        {
+          "title": "운세",
+          "traffic": "2000"
+        },
+        {
+          "title": "크리스마스 노래",
+          "traffic": "1000"
+        },
+        {
+          "title": "박시환",
+          "traffic": "2000"
         }
       ]
     },
@@ -371,7 +375,7 @@
       "source": "https://trends.google.com/trending?geo=KR&hours=168&hl=ko",
       "method": "related_keyword_filter",
       "googleCategoryIds": [],
-      "updatedAt": "2026-12-24T20:45:37.451858+00:00",
+      "updatedAt": "2026-12-25T00:51:57.762544+00:00",
       "status": "ok",
       "refreshFailed": false,
       "totalAvailable": 0,
@@ -386,38 +390,34 @@
       "googleCategoryIds": [
         1
       ],
-      "updatedAt": "2026-12-24T20:45:37.451858+00:00",
+      "updatedAt": "2026-12-25T00:51:57.762544+00:00",
       "status": "ok",
       "refreshFailed": false,
-      "totalAvailable": 12,
+      "totalAvailable": 11,
       "items": [
         {
-          "title": "신차",
-          "traffic": "2000"
-        },
-        {
-          "title": "고경표",
-          "traffic": "1000"
+          "title": "이재용",
+          "traffic": "20000"
         },
         {
           "title": "기아 pv5",
           "traffic": "20000"
         },
         {
+          "title": "신차",
+          "traffic": "5000"
+        },
+        {
+          "title": "고경표",
+          "traffic": "1000"
+        },
+        {
           "title": "연비",
           "traffic": "20000"
         },
         {
-          "title": "테슬라 모델 y",
-          "traffic": "10000"
-        },
-        {
           "title": "kg모빌리티",
           "traffic": "5000"
-        },
-        {
-          "title": "제네시스 gv90",
-          "traffic": "2000"
         },
         {
           "title": "전기 자동차",
@@ -450,10 +450,10 @@
       "googleCategoryIds": [
         19
       ],
-      "updatedAt": "2026-12-24T20:45:37.451858+00:00",
+      "updatedAt": "2026-12-25T00:51:57.762544+00:00",
       "status": "ok",
       "refreshFailed": false,
-      "totalAvailable": 11,
+      "totalAvailable": 10,
       "items": [
         {
           "title": "택시",
@@ -492,10 +492,6 @@
           "traffic": "200"
         },
         {
-          "title": "항공대",
-          "traffic": "200"
-        },
-        {
           "title": "양산 도시철도",
           "traffic": "100"
         }
@@ -510,30 +506,62 @@
       "googleCategoryIds": [
         3
       ],
-      "updatedAt": "2026-12-24T20:45:37.451858+00:00",
+      "updatedAt": "2026-12-25T00:51:57.762544+00:00",
       "status": "ok",
       "refreshFailed": false,
-      "totalAvailable": 214,
+      "totalAvailable": 206,
       "items": [
         {
-          "title": "민생지원금",
-          "traffic": "100000"
+          "title": "배당",
+          "traffic": "20000"
         },
         {
-          "title": "이재용",
-          "traffic": "10000"
-        },
-        {
-          "title": "원자력 잠수함",
+          "title": "당진시",
           "traffic": "1000"
+        },
+        {
+          "title": "연기금",
+          "traffic": "200"
         },
         {
           "title": "gs건설",
           "traffic": "1000"
         },
         {
+          "title": "양양군",
+          "traffic": "200"
+        },
+        {
+          "title": "민생지원금",
+          "traffic": "100000"
+        },
+        {
+          "title": "이데일리",
+          "traffic": "200"
+        },
+        {
+          "title": "동원그룹",
+          "traffic": "200"
+        },
+        {
+          "title": "schd",
+          "traffic": "200"
+        },
+        {
           "title": "과일",
           "traffic": "20000"
+        },
+        {
+          "title": "삼성역",
+          "traffic": "200"
+        },
+        {
+          "title": "에어버스 a321neo",
+          "traffic": "200"
+        },
+        {
+          "title": "물류",
+          "traffic": "200"
         },
         {
           "title": "음식점",
@@ -544,56 +572,24 @@
           "traffic": "50000"
         },
         {
+          "title": "전주사랑상품권",
+          "traffic": "100"
+        },
+        {
           "title": "통장",
           "traffic": "20000"
-        },
-        {
-          "title": "산타",
-          "traffic": "2000"
-        },
-        {
-          "title": "손주",
-          "traffic": "20000"
-        },
-        {
-          "title": "재건축",
-          "traffic": "5000"
         },
         {
           "title": "중앙그룹",
           "traffic": "5000"
         },
         {
+          "title": "손주",
+          "traffic": "20000"
+        },
+        {
           "title": "파운드리",
           "traffic": "5000"
-        },
-        {
-          "title": "연금",
-          "traffic": "50000"
-        },
-        {
-          "title": "국내총생산",
-          "traffic": "5000"
-        },
-        {
-          "title": "구축함",
-          "traffic": "10000"
-        },
-        {
-          "title": "sk하이닉스",
-          "traffic": "50000"
-        },
-        {
-          "title": "현대카드",
-          "traffic": "2000"
-        },
-        {
-          "title": "보험",
-          "traffic": "2000"
-        },
-        {
-          "title": "중소기업",
-          "traffic": "10000"
         }
       ]
     },
@@ -607,46 +603,46 @@
         15,
         18
       ],
-      "updatedAt": "2026-12-24T20:45:37.451858+00:00",
+      "updatedAt": "2026-12-25T00:51:57.762544+00:00",
       "status": "ok",
       "refreshFailed": false,
-      "totalAvailable": 25,
+      "totalAvailable": 24,
       "items": [
         {
-          "title": "웨이퍼",
+          "title": "가짜 ai",
           "traffic": "50000"
         },
         {
-          "title": "앤트로픽",
-          "traffic": "10000"
-        },
-        {
-          "title": "넷플릭스",
-          "traffic": "5000"
-        },
-        {
-          "title": "005930",
-          "traffic": "20000"
-        },
-        {
-          "title": "휴머노이드 로봇",
-          "traffic": "1000"
-        },
-        {
-          "title": "아이폰",
-          "traffic": "1000"
+          "title": "웨이퍼",
+          "traffic": "50000"
         },
         {
           "title": "앤 트로픽",
           "traffic": "5000"
         },
         {
+          "title": "앤트로픽",
+          "traffic": "10000"
+        },
+        {
+          "title": "005930",
+          "traffic": "20000"
+        },
+        {
           "title": "lg전자",
           "traffic": "10000"
         },
         {
+          "title": "휴머노이드 로봇",
+          "traffic": "1000"
+        },
+        {
           "title": "서천 지진",
           "traffic": "10000"
+        },
+        {
+          "title": "아이폰",
+          "traffic": "1000"
         },
         {
           "title": "유기 발광 다이오드",
@@ -703,13 +699,13 @@
       "googleCategoryIds": [
         17
       ],
-      "updatedAt": "2026-12-24T20:45:37.451858+00:00",
+      "updatedAt": "2026-12-25T00:51:57.762544+00:00",
       "status": "ok",
       "refreshFailed": false,
-      "totalAvailable": 194,
+      "totalAvailable": 188,
       "items": [
         {
-          "title": "황성빈",
+          "title": "배당",
           "traffic": "20000"
         },
         {
@@ -717,76 +713,76 @@
           "traffic": "20000"
         },
         {
-          "title": "김연아",
-          "traffic": "5000"
-        },
-        {
-          "title": "김주원",
+          "title": "유강남",
           "traffic": "10000"
-        },
-        {
-          "title": "이현중",
-          "traffic": "5000"
-        },
-        {
-          "title": "merry christmas",
-          "traffic": "2000"
         },
         {
           "title": "신인감독 김연경 2",
           "traffic": "20000"
         },
         {
-          "title": "유강남",
-          "traffic": "10000"
+          "title": "김연아",
+          "traffic": "5000"
         },
         {
           "title": "천소윤",
           "traffic": "5000"
         },
         {
+          "title": "다윈 누녜스",
+          "traffic": "500"
+        },
+        {
+          "title": "양민혁",
+          "traffic": "20000"
+        },
+        {
+          "title": "표승주",
+          "traffic": "500"
+        },
+        {
+          "title": "키움 히어로즈",
+          "traffic": "20000"
+        },
+        {
+          "title": "김주원",
+          "traffic": "10000"
+        },
+        {
+          "title": "류현진",
+          "traffic": "200"
+        },
+        {
+          "title": "이현중",
+          "traffic": "5000"
+        },
+        {
+          "title": "김재환",
+          "traffic": "500"
+        },
+        {
           "title": "트레이드",
           "traffic": "50000"
         },
         {
-          "title": "서현숙",
-          "traffic": "10000"
+          "title": "엘레나 리바키나",
+          "traffic": "200"
         },
         {
           "title": "카를로스 카라스코",
           "traffic": "5000"
         },
         {
-          "title": "부산 kcc 대 원주 db",
-          "traffic": "2000"
+          "title": "서현숙",
+          "traffic": "10000"
+        },
+        {
+          "title": "배구",
+          "traffic": "20000"
         },
         {
           "title": "2027",
           "traffic": "5000"
-        },
-        {
-          "title": "la 클리퍼스 대 골든 스테이트",
-          "traffic": "5000"
-        },
-        {
-          "title": "india vs sri lanka",
-          "traffic": "2000"
-        },
-        {
-          "title": "아스널 대 맨유",
-          "traffic": "20000"
-        },
-        {
-          "title": "최충연",
-          "traffic": "20000"
-        },
-        {
-          "title": "김민재",
-          "traffic": "20000"
-        },
-        {
-          "title": "포수",
-          "traffic": "50000"
         }
       ]
     },
@@ -799,18 +795,18 @@
       "googleCategoryIds": [
         7
       ],
-      "updatedAt": "2026-12-24T20:45:37.451858+00:00",
+      "updatedAt": "2026-12-25T00:51:57.762544+00:00",
       "status": "ok",
       "refreshFailed": false,
       "totalAvailable": 17,
       "items": [
         {
-          "title": "대구광역시",
+          "title": "치매",
           "traffic": "2000"
         },
         {
-          "title": "브로콜리",
-          "traffic": "10000"
+          "title": "대구광역시",
+          "traffic": "2000"
         },
         {
           "title": "술",
@@ -829,16 +825,16 @@
           "traffic": "2000"
         },
         {
+          "title": "리노베이션",
+          "traffic": "2000"
+        },
+        {
           "title": "입원",
           "traffic": "200"
         },
         {
           "title": "처방전",
           "traffic": "200"
-        },
-        {
-          "title": "리노베이션",
-          "traffic": "2000"
         },
         {
           "title": "오은영",
