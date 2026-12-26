@@ -2,22 +2,14 @@
   "schema": 2,
   "country": "KR",
   "source": "https://trends.google.com/trending?geo=KR&hours=24&hl=ko",
-  "updatedAt": "2026-12-25T20:14:35.300727+00:00",
+  "updatedAt": "2026-12-26T00:03:52.291315+00:00",
   "items": [
     {
       "title": "민생회복 소비쿠폰",
       "traffic": "50000"
     },
     {
-      "title": "무안군",
-      "traffic": "10000"
-    },
-    {
-      "title": "방파제",
-      "traffic": "10000"
-    },
-    {
-      "title": "박주호",
+      "title": "재난지원금",
       "traffic": "10000"
     },
     {
@@ -25,64 +17,72 @@
       "traffic": "20000"
     },
     {
-      "title": "채소",
-      "traffic": "2000"
+      "title": "무안군",
+      "traffic": "10000"
     },
     {
       "title": "해커",
       "traffic": "5000"
     },
     {
-      "title": "건강",
+      "title": "채소",
       "traffic": "2000"
-    },
-    {
-      "title": "시가총액",
-      "traffic": "1000"
-    },
-    {
-      "title": "탁구",
-      "traffic": "5000"
-    },
-    {
-      "title": "뉴욕 대 샌안토니오",
-      "traffic": "500"
     },
     {
       "title": "한강 벨트",
       "traffic": "2000"
     },
     {
-      "title": "재난지원금",
-      "traffic": "200"
+      "title": "시가총액",
+      "traffic": "2000"
     },
     {
-      "title": "외야수",
-      "traffic": "10000"
+      "title": "la 레이커스 대 필라데피아",
+      "traffic": "1000"
     },
     {
-      "title": "날씨",
-      "traffic": "200000"
-    },
-    {
-      "title": "표승주",
-      "traffic": "5000"
-    },
-    {
-      "title": "nba",
-      "traffic": "200"
-    },
-    {
-      "title": "땅집고",
-      "traffic": "5000"
+      "title": "한국경제tv",
+      "traffic": "1000"
     },
     {
       "title": "넷플릭스",
       "traffic": "10000"
     },
     {
-      "title": "이규한",
+      "title": "운동",
       "traffic": "5000"
+    },
+    {
+      "title": "이혜영",
+      "traffic": "2000"
+    },
+    {
+      "title": "건강",
+      "traffic": "2000"
+    },
+    {
+      "title": "이규혁",
+      "traffic": "1000"
+    },
+    {
+      "title": "세종역",
+      "traffic": "2000"
+    },
+    {
+      "title": "탁구",
+      "traffic": "5000"
+    },
+    {
+      "title": "리사",
+      "traffic": "2000"
+    },
+    {
+      "title": "김혜성",
+      "traffic": "1000"
+    },
+    {
+      "title": "제이크 폴",
+      "traffic": "1000"
     }
   ],
   "groups": [
@@ -93,25 +93,17 @@
       "source": "https://trends.google.com/trending?geo=KR&hours=24&hl=ko",
       "method": "google_feed_order",
       "googleCategoryIds": [],
-      "updatedAt": "2026-12-25T20:14:35.300727+00:00",
+      "updatedAt": "2026-12-26T00:03:52.291315+00:00",
       "status": "ok",
       "refreshFailed": false,
-      "totalAvailable": 156,
+      "totalAvailable": 132,
       "items": [
         {
           "title": "민생회복 소비쿠폰",
           "traffic": "50000"
         },
         {
-          "title": "무안군",
-          "traffic": "10000"
-        },
-        {
-          "title": "방파제",
-          "traffic": "10000"
-        },
-        {
-          "title": "박주호",
+          "title": "재난지원금",
           "traffic": "10000"
         },
         {
@@ -119,64 +111,72 @@
           "traffic": "20000"
         },
         {
-          "title": "채소",
-          "traffic": "2000"
+          "title": "무안군",
+          "traffic": "10000"
         },
         {
           "title": "해커",
           "traffic": "5000"
         },
         {
-          "title": "건강",
+          "title": "채소",
           "traffic": "2000"
-        },
-        {
-          "title": "시가총액",
-          "traffic": "1000"
-        },
-        {
-          "title": "탁구",
-          "traffic": "5000"
-        },
-        {
-          "title": "뉴욕 대 샌안토니오",
-          "traffic": "500"
         },
         {
           "title": "한강 벨트",
           "traffic": "2000"
         },
         {
-          "title": "재난지원금",
-          "traffic": "200"
+          "title": "시가총액",
+          "traffic": "2000"
         },
         {
-          "title": "외야수",
-          "traffic": "10000"
+          "title": "la 레이커스 대 필라데피아",
+          "traffic": "1000"
         },
         {
-          "title": "날씨",
-          "traffic": "200000"
-        },
-        {
-          "title": "표승주",
-          "traffic": "5000"
-        },
-        {
-          "title": "nba",
-          "traffic": "200"
-        },
-        {
-          "title": "땅집고",
-          "traffic": "5000"
+          "title": "한국경제tv",
+          "traffic": "1000"
         },
         {
           "title": "넷플릭스",
           "traffic": "10000"
         },
         {
-          "title": "이규한",
+          "title": "운동",
           "traffic": "5000"
+        },
+        {
+          "title": "이혜영",
+          "traffic": "2000"
+        },
+        {
+          "title": "건강",
+          "traffic": "2000"
+        },
+        {
+          "title": "이규혁",
+          "traffic": "1000"
+        },
+        {
+          "title": "세종역",
+          "traffic": "2000"
+        },
+        {
+          "title": "탁구",
+          "traffic": "5000"
+        },
+        {
+          "title": "리사",
+          "traffic": "2000"
+        },
+        {
+          "title": "김혜성",
+          "traffic": "1000"
+        },
+        {
+          "title": "제이크 폴",
+          "traffic": "1000"
         }
       ]
     },
@@ -189,21 +189,25 @@
       "googleCategoryIds": [
         5
       ],
-      "updatedAt": "2026-12-25T20:14:35.300727+00:00",
+      "updatedAt": "2026-12-26T00:03:52.291315+00:00",
       "status": "ok",
       "refreshFailed": false,
       "totalAvailable": 17,
       "items": [
         {
-          "title": "과일",
-          "traffic": "20000"
-        },
-        {
           "title": "안성탕면",
           "traffic": "5000"
         },
         {
+          "title": "과일",
+          "traffic": "20000"
+        },
+        {
           "title": "음식점",
+          "traffic": "10000"
+        },
+        {
+          "title": "딸기시루",
           "traffic": "10000"
         },
         {
@@ -257,10 +261,6 @@
         {
           "title": "발효",
           "traffic": "100"
-        },
-        {
-          "title": "간식",
-          "traffic": "100"
         }
       ]
     },
@@ -273,30 +273,74 @@
       "googleCategoryIds": [
         4
       ],
-      "updatedAt": "2026-12-25T20:14:35.300727+00:00",
+      "updatedAt": "2026-12-26T00:03:52.291315+00:00",
       "status": "ok",
       "refreshFailed": false,
-      "totalAvailable": 180,
+      "totalAvailable": 176,
       "items": [
+        {
+          "title": "헨리 결혼",
+          "traffic": "200000"
+        },
+        {
+          "title": "허경환",
+          "traffic": "50000"
+        },
         {
           "title": "심형탁",
           "traffic": "20000"
         },
         {
-          "title": "해리포터 드라마",
-          "traffic": "10000"
+          "title": "이상민",
+          "traffic": "50000"
         },
         {
           "title": "성시경 사랑이 눈에 보이는 것보다 가까이 있음",
           "traffic": "5000"
         },
         {
-          "title": "헨리 결혼",
-          "traffic": "200000"
+          "title": "sbs 가요대전",
+          "traffic": "10000"
         },
         {
-          "title": "이상민",
-          "traffic": "50000"
+          "title": "해리포터 드라마",
+          "traffic": "10000"
+        },
+        {
+          "title": "한국경제tv",
+          "traffic": "1000"
+        },
+        {
+          "title": "단발",
+          "traffic": "2000"
+        },
+        {
+          "title": "이규혁",
+          "traffic": "1000"
+        },
+        {
+          "title": "리사",
+          "traffic": "2000"
+        },
+        {
+          "title": "서태지",
+          "traffic": "5000"
+        },
+        {
+          "title": "영화",
+          "traffic": "2000"
+        },
+        {
+          "title": "나홀로집에",
+          "traffic": "5000"
+        },
+        {
+          "title": "여신강림",
+          "traffic": "2000"
+        },
+        {
+          "title": "오나라",
+          "traffic": "500"
         },
         {
           "title": "에일리",
@@ -307,56 +351,12 @@
           "traffic": "50000"
         },
         {
-          "title": "청년문화예술패스",
-          "traffic": "2000"
+          "title": "임 혜인",
+          "traffic": "500"
         },
         {
-          "title": "sbs 가요대전",
-          "traffic": "10000"
-        },
-        {
-          "title": "허경환",
-          "traffic": "50000"
-        },
-        {
-          "title": "황성빈",
-          "traffic": "20000"
-        },
-        {
-          "title": "지은탁",
-          "traffic": "5000"
-        },
-        {
-          "title": "이정재",
-          "traffic": "100000"
-        },
-        {
-          "title": "차은우",
-          "traffic": "10000"
-        },
-        {
-          "title": "이규한",
-          "traffic": "5000"
-        },
-        {
-          "title": "원빈",
-          "traffic": "100000"
-        },
-        {
-          "title": "박보검",
-          "traffic": "50000"
-        },
-        {
-          "title": "홍윤화",
-          "traffic": "10000"
-        },
-        {
-          "title": "서태지",
-          "traffic": "5000"
-        },
-        {
-          "title": "이부진",
-          "traffic": "10000"
+          "title": "harry potter",
+          "traffic": "500"
         }
       ]
     },
@@ -367,7 +367,7 @@
       "source": "https://trends.google.com/trending?geo=KR&hours=168&hl=ko",
       "method": "related_keyword_filter",
       "googleCategoryIds": [],
-      "updatedAt": "2026-12-25T20:14:35.300727+00:00",
+      "updatedAt": "2026-12-26T00:03:52.291315+00:00",
       "status": "ok",
       "refreshFailed": false,
       "totalAvailable": 0,
@@ -382,14 +382,26 @@
       "googleCategoryIds": [
         1
       ],
-      "updatedAt": "2026-12-25T20:14:35.300727+00:00",
+      "updatedAt": "2026-12-26T00:03:52.291315+00:00",
       "status": "ok",
       "refreshFailed": false,
-      "totalAvailable": 15,
+      "totalAvailable": 14,
       "items": [
         {
           "title": "신차",
           "traffic": "5000"
+        },
+        {
+          "title": "기아 쏘렌토",
+          "traffic": "1000"
+        },
+        {
+          "title": "트럭",
+          "traffic": "2000"
+        },
+        {
+          "title": "기아 pv5",
+          "traffic": "20000"
         },
         {
           "title": "연비",
@@ -400,16 +412,8 @@
           "traffic": "10000"
         },
         {
-          "title": "덤프 트럭",
-          "traffic": "2000"
-        },
-        {
           "title": "고경표",
           "traffic": "2000"
-        },
-        {
-          "title": "기아 쏘렌토",
-          "traffic": "1000"
         },
         {
           "title": "kg모빌리티",
@@ -436,16 +440,8 @@
           "traffic": "500"
         },
         {
-          "title": "목적 기반 모빌리티",
-          "traffic": "200"
-        },
-        {
           "title": "자동차",
           "traffic": "1000"
-        },
-        {
-          "title": "현대 싼타페",
-          "traffic": "500"
         }
       ]
     },
@@ -458,22 +454,18 @@
       "googleCategoryIds": [
         19
       ],
-      "updatedAt": "2026-12-25T20:14:35.300727+00:00",
+      "updatedAt": "2026-12-26T00:03:52.291315+00:00",
       "status": "ok",
       "refreshFailed": false,
-      "totalAvailable": 10,
+      "totalAvailable": 9,
       "items": [
-        {
-          "title": "금오산케이블카",
-          "traffic": "1000"
-        },
         {
           "title": "트레킹",
           "traffic": "10000"
         },
         {
-          "title": "에어버스 a321neo",
-          "traffic": "500"
+          "title": "금오산케이블카",
+          "traffic": "1000"
         },
         {
           "title": "노천탕",
@@ -514,7 +506,7 @@
       "googleCategoryIds": [
         3
       ],
-      "updatedAt": "2026-12-25T20:14:35.300727+00:00",
+      "updatedAt": "2026-12-26T00:03:52.291315+00:00",
       "status": "ok",
       "refreshFailed": false,
       "totalAvailable": 219,
@@ -532,59 +524,27 @@
           "traffic": "20000"
         },
         {
+          "title": "재난지원금",
+          "traffic": "10000"
+        },
+        {
           "title": "이자",
           "traffic": "20000"
+        },
+        {
+          "title": "무안군",
+          "traffic": "10000"
         },
         {
           "title": "시가총액",
           "traffic": "2000"
         },
         {
-          "title": "재난지원금",
-          "traffic": "200"
-        },
-        {
-          "title": "땅집고",
-          "traffic": "5000"
-        },
-        {
           "title": "세종역",
           "traffic": "2000"
         },
         {
-          "title": "과일",
-          "traffic": "20000"
-        },
-        {
-          "title": "원자력 잠수함",
-          "traffic": "5000"
-        },
-        {
-          "title": "정기예금",
-          "traffic": "50000"
-        },
-        {
-          "title": "손주",
-          "traffic": "20000"
-        },
-        {
           "title": "개",
-          "traffic": "5000"
-        },
-        {
-          "title": "음식점",
-          "traffic": "10000"
-        },
-        {
-          "title": "통장",
-          "traffic": "20000"
-        },
-        {
-          "title": "연기금",
-          "traffic": "2000"
-        },
-        {
-          "title": "산타",
           "traffic": "5000"
         },
         {
@@ -592,12 +552,44 @@
           "traffic": "5000"
         },
         {
-          "title": "덤프 트럭",
+          "title": "연기금",
           "traffic": "2000"
         },
         {
-          "title": "연금",
-          "traffic": "50000"
+          "title": "홈플러스",
+          "traffic": "500"
+        },
+        {
+          "title": "sk하이닉스",
+          "traffic": "2000"
+        },
+        {
+          "title": "삼성전기",
+          "traffic": "500"
+        },
+        {
+          "title": "현궁",
+          "traffic": "200"
+        },
+        {
+          "title": "도로",
+          "traffic": "200"
+        },
+        {
+          "title": "유로",
+          "traffic": "200"
+        },
+        {
+          "title": "트럭",
+          "traffic": "2000"
+        },
+        {
+          "title": "양양군",
+          "traffic": "500"
+        },
+        {
+          "title": "과일",
+          "traffic": "20000"
         }
       ]
     },
@@ -611,17 +603,21 @@
         15,
         18
       ],
-      "updatedAt": "2026-12-25T20:14:35.300727+00:00",
+      "updatedAt": "2026-12-26T00:03:52.291315+00:00",
       "status": "ok",
       "refreshFailed": false,
       "totalAvailable": 22,
       "items": [
         {
+          "title": "넷플릭스",
+          "traffic": "10000"
+        },
+        {
           "title": "웨이퍼",
           "traffic": "50000"
         },
         {
-          "title": "넷플릭스",
+          "title": "가짜ai",
           "traffic": "10000"
         },
         {
@@ -665,12 +661,12 @@
           "traffic": "1000"
         },
         {
-          "title": "한빛사",
-          "traffic": "500"
-        },
-        {
           "title": "지포스",
           "traffic": "2000"
+        },
+        {
+          "title": "한빛사",
+          "traffic": "500"
         },
         {
           "title": "삼성 엑시노스",
@@ -691,10 +687,6 @@
         {
           "title": "rattle",
           "traffic": "200"
-        },
-        {
-          "title": "ionq",
-          "traffic": "200"
         }
       ]
     },
@@ -707,46 +699,70 @@
       "googleCategoryIds": [
         17
       ],
-      "updatedAt": "2026-12-25T20:14:35.300727+00:00",
+      "updatedAt": "2026-12-26T00:03:52.291315+00:00",
       "status": "ok",
       "refreshFailed": false,
-      "totalAvailable": 194,
+      "totalAvailable": 193,
       "items": [
         {
           "title": "히샬리송",
           "traffic": "20000"
         },
         {
+          "title": "표승주",
+          "traffic": "10000"
+        },
+        {
+          "title": "la 레이커스 대 필라데피아",
+          "traffic": "1000"
+        },
+        {
           "title": "탁구",
           "traffic": "5000"
         },
         {
+          "title": "김혜성",
+          "traffic": "2000"
+        },
+        {
+          "title": "제이크 폴",
+          "traffic": "1000"
+        },
+        {
           "title": "뉴욕 대 샌안토니오",
+          "traffic": "2000"
+        },
+        {
+          "title": "배준호",
           "traffic": "500"
         },
         {
-          "title": "외야수",
-          "traffic": "50000"
+          "title": "nba",
+          "traffic": "500"
+        },
+        {
+          "title": "허인서",
+          "traffic": "500"
         },
         {
           "title": "황성빈",
           "traffic": "20000"
         },
         {
-          "title": "표승주",
-          "traffic": "5000"
+          "title": "외야수",
+          "traffic": "50000"
         },
         {
-          "title": "nba",
+          "title": "nfl",
           "traffic": "200"
-        },
-        {
-          "title": "유강남",
-          "traffic": "10000"
         },
         {
           "title": "김민재",
           "traffic": "20000"
+        },
+        {
+          "title": "트레이드",
+          "traffic": "50000"
         },
         {
           "title": "신인감독 김연경 2",
@@ -757,40 +773,16 @@
           "traffic": "10000"
         },
         {
-          "title": "제이크 폴",
-          "traffic": "1000"
-        },
-        {
-          "title": "트레이드",
-          "traffic": "50000"
+          "title": "루카 부슈코비치",
+          "traffic": "200"
         },
         {
           "title": "천소윤",
           "traffic": "5000"
         },
         {
-          "title": "당구",
-          "traffic": "2000"
-        },
-        {
-          "title": "김연아",
-          "traffic": "5000"
-        },
-        {
-          "title": "이현중",
-          "traffic": "5000"
-        },
-        {
-          "title": "카를로스 카라스코",
-          "traffic": "5000"
-        },
-        {
-          "title": "서현숙",
-          "traffic": "10000"
-        },
-        {
-          "title": "아스널 대 맨유",
-          "traffic": "20000"
+          "title": "weather today",
+          "traffic": "100"
         }
       ]
     },
@@ -803,14 +795,22 @@
       "googleCategoryIds": [
         7
       ],
-      "updatedAt": "2026-12-25T20:14:35.300727+00:00",
+      "updatedAt": "2026-12-26T00:03:52.291315+00:00",
       "status": "ok",
       "refreshFailed": false,
-      "totalAvailable": 17,
+      "totalAvailable": 18,
       "items": [
+        {
+          "title": "대장암",
+          "traffic": "10000"
+        },
         {
           "title": "채소",
           "traffic": "2000"
+        },
+        {
+          "title": "운동",
+          "traffic": "5000"
         },
         {
           "title": "건강",
@@ -818,7 +818,7 @@
         },
         {
           "title": "의료",
-          "traffic": "500"
+          "traffic": "1000"
         },
         {
           "title": "술",
@@ -863,10 +863,6 @@
         {
           "title": "tv chosun",
           "traffic": "200"
-        },
-        {
-          "title": "종합병원",
-          "traffic": "500"
         },
         {
           "title": "메디게이트뉴스",
