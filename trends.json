@@ -2,7 +2,7 @@
   "schema": 2,
   "country": "KR",
   "source": "https://trends.google.com/trending?geo=KR&hours=24&hl=ko",
-  "updatedAt": "2026-12-26T17:19:01.504174+00:00",
+  "updatedAt": "2026-12-26T20:59:12.411304+00:00",
   "items": [
     {
       "title": "오은영",
@@ -14,15 +14,27 @@
     },
     {
       "title": "손영권",
-      "traffic": "5000"
+      "traffic": "10000"
     },
     {
       "title": "한국경제tv",
       "traffic": "10000"
     },
     {
+      "title": "농약",
+      "traffic": "5000"
+    },
+    {
       "title": "정철원",
       "traffic": "10000"
+    },
+    {
+      "title": "야구",
+      "traffic": "20000"
+    },
+    {
+      "title": "주제 무리뉴",
+      "traffic": "5000"
     },
     {
       "title": "신동엽",
@@ -33,23 +45,11 @@
       "traffic": "10000"
     },
     {
-      "title": "주제 무리뉴",
-      "traffic": "2000"
-    },
-    {
-      "title": "농약",
-      "traffic": "5000"
-    },
-    {
       "title": "레버리지",
       "traffic": "10000"
     },
     {
-      "title": "울브스 대 스완지 시티",
-      "traffic": "2000"
-    },
-    {
-      "title": "애스턴 빌라 대 리즈 유나이티드",
+      "title": "헐 시티 대 리버풀",
       "traffic": "5000"
     },
     {
@@ -61,28 +61,28 @@
       "traffic": "2000"
     },
     {
-      "title": "범죄",
-      "traffic": "2000"
+      "title": "이규혁",
+      "traffic": "10000"
     },
     {
-      "title": "아이쇼스피드",
-      "traffic": "2000"
+      "title": "애스턴 빌라 대 리즈 유나이티드",
+      "traffic": "5000"
     },
     {
       "title": "적금",
-      "traffic": "2000"
+      "traffic": "5000"
     },
     {
       "title": "환기",
       "traffic": "2000"
     },
     {
-      "title": "입스위치 대 브렌트퍼드",
-      "traffic": "500"
+      "title": "울브스 대 스완지 시티",
+      "traffic": "2000"
     },
     {
-      "title": "김성주",
-      "traffic": "10000"
+      "title": "주주",
+      "traffic": "5000"
     }
   ],
   "groups": [
@@ -93,10 +93,10 @@
       "source": "https://trends.google.com/trending?geo=KR&hours=24&hl=ko",
       "method": "google_feed_order",
       "googleCategoryIds": [],
-      "updatedAt": "2026-12-26T17:19:01.504174+00:00",
+      "updatedAt": "2026-12-26T20:59:12.411304+00:00",
       "status": "ok",
       "refreshFailed": false,
-      "totalAvailable": 141,
+      "totalAvailable": 147,
       "items": [
         {
           "title": "오은영",
@@ -108,15 +108,27 @@
         },
         {
           "title": "손영권",
-          "traffic": "5000"
+          "traffic": "10000"
         },
         {
           "title": "한국경제tv",
           "traffic": "10000"
         },
         {
+          "title": "농약",
+          "traffic": "5000"
+        },
+        {
           "title": "정철원",
           "traffic": "10000"
+        },
+        {
+          "title": "야구",
+          "traffic": "20000"
+        },
+        {
+          "title": "주제 무리뉴",
+          "traffic": "5000"
         },
         {
           "title": "신동엽",
@@ -127,23 +139,11 @@
           "traffic": "10000"
         },
         {
-          "title": "주제 무리뉴",
-          "traffic": "2000"
-        },
-        {
-          "title": "농약",
-          "traffic": "5000"
-        },
-        {
           "title": "레버리지",
           "traffic": "10000"
         },
         {
-          "title": "울브스 대 스완지 시티",
-          "traffic": "2000"
-        },
-        {
-          "title": "애스턴 빌라 대 리즈 유나이티드",
+          "title": "헐 시티 대 리버풀",
           "traffic": "5000"
         },
         {
@@ -155,28 +155,28 @@
           "traffic": "2000"
         },
         {
-          "title": "범죄",
-          "traffic": "2000"
+          "title": "이규혁",
+          "traffic": "10000"
         },
         {
-          "title": "아이쇼스피드",
-          "traffic": "2000"
+          "title": "애스턴 빌라 대 리즈 유나이티드",
+          "traffic": "5000"
         },
         {
           "title": "적금",
-          "traffic": "2000"
+          "traffic": "5000"
         },
         {
           "title": "환기",
           "traffic": "2000"
         },
         {
-          "title": "입스위치 대 브렌트퍼드",
-          "traffic": "500"
+          "title": "울브스 대 스완지 시티",
+          "traffic": "2000"
         },
         {
-          "title": "김성주",
-          "traffic": "10000"
+          "title": "주주",
+          "traffic": "5000"
         }
       ]
     },
@@ -189,10 +189,10 @@
       "googleCategoryIds": [
         5
       ],
-      "updatedAt": "2026-12-26T17:19:01.504174+00:00",
+      "updatedAt": "2026-12-26T20:59:12.411304+00:00",
       "status": "ok",
       "refreshFailed": false,
-      "totalAvailable": 18,
+      "totalAvailable": 16,
       "items": [
         {
           "title": "농약",
@@ -231,19 +231,11 @@
           "traffic": "10000"
         },
         {
-          "title": "류수영",
-          "traffic": "200"
-        },
-        {
           "title": "이마트",
           "traffic": "2000"
         },
         {
           "title": "시루 케이크",
-          "traffic": "2000"
-        },
-        {
-          "title": "와퍼",
           "traffic": "2000"
         },
         {
@@ -277,7 +269,7 @@
       "googleCategoryIds": [
         4
       ],
-      "updatedAt": "2026-12-26T17:19:01.504174+00:00",
+      "updatedAt": "2026-12-26T20:59:12.411304+00:00",
       "status": "ok",
       "refreshFailed": false,
       "totalAvailable": 181,
@@ -292,50 +284,54 @@
         },
         {
           "title": "손영권",
-          "traffic": "5000"
+          "traffic": "10000"
         },
         {
           "title": "한국경제tv",
           "traffic": "10000"
         },
         {
-          "title": "해리포터 드라마",
+          "title": "신동엽",
+          "traffic": "10000"
+        },
+        {
+          "title": "박재현",
           "traffic": "20000"
         },
         {
-          "title": "신동엽",
-          "traffic": "10000"
+          "title": "해리포터 드라마",
+          "traffic": "20000"
         },
         {
           "title": "jyp 엔터테인먼트",
           "traffic": "2000"
         },
         {
-          "title": "클린트 이스트우드",
+          "title": "이규혁",
           "traffic": "10000"
-        },
-        {
-          "title": "아이쇼스피드",
-          "traffic": "2000"
         },
         {
           "title": "너의 그라운드",
           "traffic": "1000"
         },
         {
-          "title": "오나라",
-          "traffic": "2000"
-        },
-        {
           "title": "헨리 결혼",
           "traffic": "200000"
+        },
+        {
+          "title": "christmas 2026",
+          "traffic": "50000"
         },
         {
           "title": "넷플릭스",
           "traffic": "20000"
         },
         {
-          "title": "christmas 2026",
+          "title": "에일리",
+          "traffic": "200000"
+        },
+        {
+          "title": "이상민",
           "traffic": "50000"
         },
         {
@@ -343,24 +339,20 @@
           "traffic": "10000"
         },
         {
+          "title": "재혼 황후",
+          "traffic": "50000"
+        },
+        {
           "title": "쿠시",
           "traffic": "10000"
         },
         {
-          "title": "이상민",
+          "title": "허경환",
           "traffic": "50000"
         },
         {
-          "title": "이규혁",
-          "traffic": "10000"
-        },
-        {
-          "title": "에일리",
-          "traffic": "200000"
-        },
-        {
-          "title": "재혼 황후",
-          "traffic": "50000"
+          "title": "심형탁",
+          "traffic": "20000"
         }
       ]
     },
@@ -371,7 +363,7 @@
       "source": "https://trends.google.com/trending?geo=KR&hours=168&hl=ko",
       "method": "related_keyword_filter",
       "googleCategoryIds": [],
-      "updatedAt": "2026-12-26T17:19:01.504174+00:00",
+      "updatedAt": "2026-12-26T20:59:12.411304+00:00",
       "status": "ok",
       "refreshFailed": false,
       "totalAvailable": 0,
@@ -386,7 +378,7 @@
       "googleCategoryIds": [
         1
       ],
-      "updatedAt": "2026-12-26T17:19:01.504174+00:00",
+      "updatedAt": "2026-12-26T20:59:12.411304+00:00",
       "status": "ok",
       "refreshFailed": false,
       "totalAvailable": 13,
@@ -408,12 +400,12 @@
           "traffic": "10000"
         },
         {
-          "title": "트럭",
-          "traffic": "500"
-        },
-        {
           "title": "덤프 트럭",
           "traffic": "2000"
+        },
+        {
+          "title": "트럭",
+          "traffic": "500"
         },
         {
           "title": "기아 쏘렌토",
@@ -454,7 +446,7 @@
       "googleCategoryIds": [
         19
       ],
-      "updatedAt": "2026-12-26T17:19:01.504174+00:00",
+      "updatedAt": "2026-12-26T20:59:12.411304+00:00",
       "status": "ok",
       "refreshFailed": false,
       "totalAvailable": 9,
@@ -468,16 +460,16 @@
           "traffic": "10000"
         },
         {
-          "title": "관광객",
-          "traffic": "500"
-        },
-        {
           "title": "금오산케이블카",
           "traffic": "1000"
         },
         {
           "title": "숙박",
           "traffic": "2000"
+        },
+        {
+          "title": "부동산 투자",
+          "traffic": "200"
         },
         {
           "title": "항공권",
@@ -506,10 +498,10 @@
       "googleCategoryIds": [
         3
       ],
-      "updatedAt": "2026-12-26T17:19:01.504174+00:00",
+      "updatedAt": "2026-12-26T20:59:12.411304+00:00",
       "status": "ok",
       "refreshFailed": false,
-      "totalAvailable": 214,
+      "totalAvailable": 212,
       "items": [
         {
           "title": "민생지원금",
@@ -521,7 +513,7 @@
         },
         {
           "title": "해커",
-          "traffic": "20000"
+          "traffic": "10000"
         },
         {
           "title": "레버리지",
@@ -533,38 +525,34 @@
         },
         {
           "title": "적금",
-          "traffic": "2000"
-        },
-        {
-          "title": "이재용",
-          "traffic": "50000"
-        },
-        {
-          "title": "이자",
-          "traffic": "50000"
-        },
-        {
-          "title": "재난지원금",
-          "traffic": "20000"
+          "traffic": "5000"
         },
         {
           "title": "주주",
           "traffic": "20000"
         },
         {
-          "title": "무안군",
+          "title": "이재용",
+          "traffic": "50000"
+        },
+        {
+          "title": "삼성전기",
+          "traffic": "1000"
+        },
+        {
+          "title": "이자",
+          "traffic": "50000"
+        },
+        {
+          "title": "세종특별자치시",
           "traffic": "10000"
         },
         {
+          "title": "재난지원금",
+          "traffic": "20000"
+        },
+        {
           "title": "시가총액",
-          "traffic": "2000"
-        },
-        {
-          "title": "천궁",
-          "traffic": "2000"
-        },
-        {
-          "title": "세종역",
           "traffic": "2000"
         },
         {
@@ -572,11 +560,7 @@
           "traffic": "20000"
         },
         {
-          "title": "우선주",
-          "traffic": "500"
-        },
-        {
-          "title": "용인서울고속도로",
+          "title": "세종역",
           "traffic": "2000"
         },
         {
@@ -584,12 +568,20 @@
           "traffic": "20000"
         },
         {
-          "title": "한화시스템",
-          "traffic": "1000"
+          "title": "용인서울고속도로",
+          "traffic": "2000"
+        },
+        {
+          "title": "우선주",
+          "traffic": "500"
         },
         {
           "title": "음식점",
           "traffic": "10000"
+        },
+        {
+          "title": "통장",
+          "traffic": "20000"
         }
       ]
     },
@@ -603,10 +595,10 @@
         15,
         18
       ],
-      "updatedAt": "2026-12-26T17:19:01.504174+00:00",
+      "updatedAt": "2026-12-26T20:59:12.411304+00:00",
       "status": "ok",
       "refreshFailed": false,
-      "totalAvailable": 20,
+      "totalAvailable": 19,
       "items": [
         {
           "title": "가짜 ai",
@@ -627,10 +619,6 @@
         {
           "title": "아이폰",
           "traffic": "500"
-        },
-        {
-          "title": "인천대학교 송도캠퍼스",
-          "traffic": "1000"
         },
         {
           "title": "서천 지진",
@@ -699,10 +687,10 @@
       "googleCategoryIds": [
         17
       ],
-      "updatedAt": "2026-12-26T17:19:01.504174+00:00",
+      "updatedAt": "2026-12-26T20:59:12.411304+00:00",
       "status": "ok",
       "refreshFailed": false,
-      "totalAvailable": 189,
+      "totalAvailable": 185,
       "items": [
         {
           "title": "토트넘 대 본머스",
@@ -713,55 +701,55 @@
           "traffic": "20000"
         },
         {
-          "title": "박재현",
-          "traffic": "10000"
+          "title": "야구",
+          "traffic": "20000"
         },
         {
           "title": "주제 무리뉴",
-          "traffic": "2000"
+          "traffic": "5000"
         },
         {
-          "title": "울브스 대 스완지 시티",
-          "traffic": "2000"
+          "title": "헐 시티 대 리버풀",
+          "traffic": "5000"
         },
         {
           "title": "애스턴 빌라 대 리즈 유나이티드",
           "traffic": "5000"
         },
         {
+          "title": "울브스 대 스완지 시티",
+          "traffic": "2000"
+        },
+        {
           "title": "입스위치 대 브렌트퍼드",
+          "traffic": "2000"
+        },
+        {
+          "title": "에버튼 대 선덜랜드 순위",
           "traffic": "500"
-        },
-        {
-          "title": "셀틱 대 머더웰",
-          "traffic": "500"
-        },
-        {
-          "title": "spurs vs bournemouth",
-          "traffic": "500"
-        },
-        {
-          "title": "야구",
-          "traffic": "20000"
-        },
-        {
-          "title": "웨스트 햄 대 노리치 시티",
-          "traffic": "200"
         },
         {
           "title": "표승주",
           "traffic": "20000"
         },
         {
-          "title": "히샬리송",
-          "traffic": "20000"
+          "title": "엄지성",
+          "traffic": "2000"
         },
         {
           "title": "임종훈",
           "traffic": "5000"
         },
         {
+          "title": "히샬리송",
+          "traffic": "20000"
+        },
+        {
           "title": "골든 스테이트 대 덴버",
+          "traffic": "5000"
+        },
+        {
+          "title": "김혜성",
           "traffic": "5000"
         },
         {
@@ -773,16 +761,16 @@
           "traffic": "10000"
         },
         {
-          "title": "aston villa vs leeds",
-          "traffic": "500"
-        },
-        {
           "title": "트레이드",
           "traffic": "50000"
         },
         {
           "title": "김주원",
           "traffic": "10000"
+        },
+        {
+          "title": "신인감독 김연경 2",
+          "traffic": "20000"
         }
       ]
     },
@@ -795,7 +783,7 @@
       "googleCategoryIds": [
         7
       ],
-      "updatedAt": "2026-12-26T17:19:01.504174+00:00",
+      "updatedAt": "2026-12-26T20:59:12.411304+00:00",
       "status": "ok",
       "refreshFailed": false,
       "totalAvailable": 17,
@@ -805,12 +793,12 @@
           "traffic": "10000"
         },
         {
-          "title": "강남세브란스병원",
-          "traffic": "2000"
-        },
-        {
           "title": "대장암",
           "traffic": "10000"
+        },
+        {
+          "title": "강남세브란스병원",
+          "traffic": "2000"
         },
         {
           "title": "채소",
@@ -821,12 +809,12 @@
           "traffic": "2000"
         },
         {
-          "title": "의료",
-          "traffic": "500"
-        },
-        {
           "title": "술",
           "traffic": "2000"
+        },
+        {
+          "title": "의료",
+          "traffic": "500"
         },
         {
           "title": "대구광역시",
