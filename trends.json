@@ -2,10 +2,14 @@
   "schema": 2,
   "country": "KR",
   "source": "https://trends.google.com/trending?geo=KR&hours=24&hl=ko",
-  "updatedAt": "2026-12-27T18:37:17.857147+00:00",
+  "updatedAt": "2026-12-27T22:38:39.259530+00:00",
   "items": [
     {
       "title": "맨유 대 노팅엄 포레스트",
+      "traffic": "20000"
+    },
+    {
+      "title": "치마",
       "traffic": "20000"
     },
     {
@@ -17,11 +21,11 @@
       "traffic": "20000"
     },
     {
-      "title": "배윤정",
+      "title": "한경",
       "traffic": "10000"
     },
     {
-      "title": "한경",
+      "title": "코번트리 대 첼시",
       "traffic": "10000"
     },
     {
@@ -30,59 +34,55 @@
     },
     {
       "title": "외환위기",
-      "traffic": "2000"
-    },
-    {
-      "title": "박승규",
       "traffic": "5000"
     },
     {
-      "title": "알나스르 대 알와슬",
-      "traffic": "1000"
-    },
-    {
-      "title": "man utd vs nottm forest",
-      "traffic": "1000"
-    },
-    {
-      "title": "독재",
+      "title": "크리스털 팰리스 대 아스널",
       "traffic": "5000"
-    },
-    {
-      "title": "장흥군",
-      "traffic": "5000"
-    },
-    {
-      "title": "제니",
-      "traffic": "1000"
-    },
-    {
-      "title": "man utd đấu với nottm forest",
-      "traffic": "200"
-    },
-    {
-      "title": "แมนยู พบ ฟอเรสต์",
-      "traffic": "200"
     },
     {
       "title": "기안84",
       "traffic": "10000"
     },
     {
-      "title": "천위페이",
-      "traffic": "200"
-    },
-    {
-      "title": "김영철",
+      "title": "배윤정",
       "traffic": "10000"
     },
     {
-      "title": "신유빈",
-      "traffic": "1000"
+      "title": "박승규",
+      "traffic": "5000"
     },
     {
-      "title": "청담동",
-      "traffic": "1000"
+      "title": "달력",
+      "traffic": "5000"
+    },
+    {
+      "title": "나성범",
+      "traffic": "5000"
+    },
+    {
+      "title": "제니",
+      "traffic": "2000"
+    },
+    {
+      "title": "독재",
+      "traffic": "5000"
+    },
+    {
+      "title": "세종의사당",
+      "traffic": "2000"
+    },
+    {
+      "title": "최용수",
+      "traffic": "2000"
+    },
+    {
+      "title": "자녀",
+      "traffic": "5000"
+    },
+    {
+      "title": "종이팩",
+      "traffic": "2000"
     }
   ],
   "groups": [
@@ -93,13 +93,17 @@
       "source": "https://trends.google.com/trending?geo=KR&hours=24&hl=ko",
       "method": "google_feed_order",
       "googleCategoryIds": [],
-      "updatedAt": "2026-12-27T18:37:17.857147+00:00",
+      "updatedAt": "2026-12-27T22:38:39.259530+00:00",
       "status": "ok",
       "refreshFailed": false,
-      "totalAvailable": 130,
+      "totalAvailable": 125,
       "items": [
         {
           "title": "맨유 대 노팅엄 포레스트",
+          "traffic": "20000"
+        },
+        {
+          "title": "치마",
           "traffic": "20000"
         },
         {
@@ -111,11 +115,11 @@
           "traffic": "20000"
         },
         {
-          "title": "배윤정",
+          "title": "한경",
           "traffic": "10000"
         },
         {
-          "title": "한경",
+          "title": "코번트리 대 첼시",
           "traffic": "10000"
         },
         {
@@ -124,59 +128,55 @@
         },
         {
           "title": "외환위기",
-          "traffic": "2000"
-        },
-        {
-          "title": "박승규",
           "traffic": "5000"
         },
         {
-          "title": "알나스르 대 알와슬",
-          "traffic": "1000"
-        },
-        {
-          "title": "man utd vs nottm forest",
-          "traffic": "1000"
-        },
-        {
-          "title": "독재",
+          "title": "크리스털 팰리스 대 아스널",
           "traffic": "5000"
-        },
-        {
-          "title": "장흥군",
-          "traffic": "5000"
-        },
-        {
-          "title": "제니",
-          "traffic": "1000"
-        },
-        {
-          "title": "man utd đấu với nottm forest",
-          "traffic": "200"
-        },
-        {
-          "title": "แมนยู พบ ฟอเรสต์",
-          "traffic": "200"
         },
         {
           "title": "기안84",
           "traffic": "10000"
         },
         {
-          "title": "천위페이",
-          "traffic": "200"
-        },
-        {
-          "title": "김영철",
+          "title": "배윤정",
           "traffic": "10000"
         },
         {
-          "title": "신유빈",
-          "traffic": "1000"
+          "title": "박승규",
+          "traffic": "5000"
         },
         {
-          "title": "청담동",
-          "traffic": "1000"
+          "title": "달력",
+          "traffic": "5000"
+        },
+        {
+          "title": "나성범",
+          "traffic": "5000"
+        },
+        {
+          "title": "제니",
+          "traffic": "2000"
+        },
+        {
+          "title": "독재",
+          "traffic": "5000"
+        },
+        {
+          "title": "세종의사당",
+          "traffic": "2000"
+        },
+        {
+          "title": "최용수",
+          "traffic": "2000"
+        },
+        {
+          "title": "자녀",
+          "traffic": "5000"
+        },
+        {
+          "title": "종이팩",
+          "traffic": "2000"
         }
       ]
     },
@@ -189,15 +189,11 @@
       "googleCategoryIds": [
         5
       ],
-      "updatedAt": "2026-12-27T18:37:17.857147+00:00",
+      "updatedAt": "2026-12-27T22:38:39.259530+00:00",
       "status": "ok",
       "refreshFailed": false,
-      "totalAvailable": 14,
+      "totalAvailable": 13,
       "items": [
-        {
-          "title": "행운버거",
-          "traffic": "2000"
-        },
         {
           "title": "밥",
           "traffic": "20000"
@@ -211,8 +207,8 @@
           "traffic": "20000"
         },
         {
-          "title": "굴",
-          "traffic": "100"
+          "title": "행운버거",
+          "traffic": "2000"
         },
         {
           "title": "음식점",
@@ -235,12 +231,12 @@
           "traffic": "2000"
         },
         {
-          "title": "류수영",
-          "traffic": "200"
-        },
-        {
           "title": "돼지",
           "traffic": "1000"
+        },
+        {
+          "title": "류수영",
+          "traffic": "200"
         },
         {
           "title": "버거킹 달력",
@@ -261,10 +257,10 @@
       "googleCategoryIds": [
         4
       ],
-      "updatedAt": "2026-12-27T18:37:17.857147+00:00",
+      "updatedAt": "2026-12-27T22:38:39.259530+00:00",
       "status": "ok",
       "refreshFailed": false,
-      "totalAvailable": 182,
+      "totalAvailable": 177,
       "items": [
         {
           "title": "오은영",
@@ -276,26 +272,46 @@
         },
         {
           "title": "kbs 연예대상",
-          "traffic": "10000"
+          "traffic": "20000"
+        },
+        {
+          "title": "야구",
+          "traffic": "50000"
         },
         {
           "title": "서희원",
           "traffic": "20000"
         },
         {
+          "title": "휴대 전화",
+          "traffic": "20000"
+        },
+        {
+          "title": "허경환",
+          "traffic": "50000"
+        },
+        {
+          "title": "기안84",
+          "traffic": "10000"
+        },
+        {
           "title": "배윤정",
           "traffic": "10000"
         },
         {
-          "title": "해리포터 드라마",
+          "title": "김종국",
+          "traffic": "10000"
+        },
+        {
+          "title": "박서진",
           "traffic": "20000"
         },
         {
-          "title": "신동엽",
-          "traffic": "20000"
+          "title": "김재중",
+          "traffic": "1000"
         },
         {
-          "title": "기안84",
+          "title": "김국희",
           "traffic": "10000"
         },
         {
@@ -303,23 +319,11 @@
           "traffic": "200000"
         },
         {
-          "title": "김종국",
-          "traffic": "10000"
-        },
-        {
-          "title": "휴대 전화",
-          "traffic": "20000"
-        },
-        {
-          "title": "김원효",
-          "traffic": "10000"
-        },
-        {
           "title": "christmas 2026",
           "traffic": "50000"
         },
         {
-          "title": "서인영",
+          "title": "김원효",
           "traffic": "10000"
         },
         {
@@ -327,24 +331,16 @@
           "traffic": "200000"
         },
         {
-          "title": "허경환",
-          "traffic": "50000"
-        },
-        {
-          "title": "최용수",
-          "traffic": "2000"
-        },
-        {
-          "title": "이규혁",
+          "title": "서인영",
           "traffic": "10000"
         },
         {
-          "title": "재혼 황후",
-          "traffic": "50000"
+          "title": "이정현",
+          "traffic": "200"
         },
         {
-          "title": "이상민",
-          "traffic": "50000"
+          "title": "12월 27일",
+          "traffic": "10000"
         }
       ]
     },
@@ -355,7 +351,7 @@
       "source": "https://trends.google.com/trending?geo=KR&hours=168&hl=ko",
       "method": "related_keyword_filter",
       "googleCategoryIds": [],
-      "updatedAt": "2026-12-27T18:37:17.857147+00:00",
+      "updatedAt": "2026-12-27T22:38:39.259530+00:00",
       "status": "ok",
       "refreshFailed": false,
       "totalAvailable": 0,
@@ -370,7 +366,7 @@
       "googleCategoryIds": [
         1
       ],
-      "updatedAt": "2026-12-27T18:37:17.857147+00:00",
+      "updatedAt": "2026-12-27T22:38:39.259530+00:00",
       "status": "ok",
       "refreshFailed": false,
       "totalAvailable": 13,
@@ -384,12 +380,12 @@
           "traffic": "5000"
         },
         {
-          "title": "고경표",
-          "traffic": "5000"
-        },
-        {
           "title": "테슬라 모델 y",
           "traffic": "10000"
+        },
+        {
+          "title": "고경표",
+          "traffic": "5000"
         },
         {
           "title": "덤프 트럭",
@@ -438,7 +434,7 @@
       "googleCategoryIds": [
         19
       ],
-      "updatedAt": "2026-12-27T18:37:17.857147+00:00",
+      "updatedAt": "2026-12-27T22:38:39.259530+00:00",
       "status": "ok",
       "refreshFailed": false,
       "totalAvailable": 7,
@@ -482,7 +478,7 @@
       "googleCategoryIds": [
         3
       ],
-      "updatedAt": "2026-12-27T18:37:17.857147+00:00",
+      "updatedAt": "2026-12-27T22:38:39.259530+00:00",
       "status": "ok",
       "refreshFailed": false,
       "totalAvailable": 208,
@@ -492,55 +488,39 @@
           "traffic": "500000"
         },
         {
+          "title": "기사",
+          "traffic": "20000"
+        },
+        {
           "title": "한경",
           "traffic": "10000"
         },
         {
           "title": "외환위기",
-          "traffic": "2000"
-        },
-        {
-          "title": "김영철",
-          "traffic": "20000"
-        },
-        {
-          "title": "기사",
-          "traffic": "20000"
+          "traffic": "5000"
         },
         {
           "title": "레버리지",
           "traffic": "20000"
         },
         {
-          "title": "이재용",
-          "traffic": "50000"
-        },
-        {
-          "title": "자녀",
-          "traffic": "5000"
-        },
-        {
-          "title": "적금",
-          "traffic": "10000"
-        },
-        {
-          "title": "이자",
-          "traffic": "50000"
-        },
-        {
-          "title": "종이팩",
-          "traffic": "1000"
-        },
-        {
-          "title": "환기",
-          "traffic": "5000"
+          "title": "김영철",
+          "traffic": "20000"
         },
         {
           "title": "세종의사당",
           "traffic": "2000"
         },
         {
-          "title": "관광",
+          "title": "자녀",
+          "traffic": "5000"
+        },
+        {
+          "title": "종이팩",
+          "traffic": "2000"
+        },
+        {
+          "title": "환기",
           "traffic": "5000"
         },
         {
@@ -548,24 +528,40 @@
           "traffic": "1000"
         },
         {
-          "title": "재난지원금",
-          "traffic": "20000"
-        },
-        {
-          "title": "예금",
-          "traffic": "5000"
-        },
-        {
-          "title": "시가총액",
-          "traffic": "5000"
-        },
-        {
-          "title": "과일",
-          "traffic": "20000"
+          "title": "굴",
+          "traffic": "1000"
         },
         {
           "title": "기름",
           "traffic": "2000"
+        },
+        {
+          "title": "회장",
+          "traffic": "500"
+        },
+        {
+          "title": "인천경제자유구역",
+          "traffic": "500"
+        },
+        {
+          "title": "lng선",
+          "traffic": "1000"
+        },
+        {
+          "title": "한국남부발전",
+          "traffic": "200"
+        },
+        {
+          "title": "이재용",
+          "traffic": "50000"
+        },
+        {
+          "title": "철도",
+          "traffic": "500"
+        },
+        {
+          "title": "소득세",
+          "traffic": "100"
         }
       ]
     },
@@ -579,18 +575,22 @@
         15,
         18
       ],
-      "updatedAt": "2026-12-27T18:37:17.857147+00:00",
+      "updatedAt": "2026-12-27T22:38:39.259530+00:00",
       "status": "ok",
       "refreshFailed": false,
       "totalAvailable": 20,
       "items": [
         {
+          "title": "휴대 전화",
+          "traffic": "20000"
+        },
+        {
           "title": "가짜ai",
           "traffic": "20000"
         },
         {
-          "title": "휴대 전화",
-          "traffic": "20000"
+          "title": "lg이노텍",
+          "traffic": "500"
         },
         {
           "title": "웨이퍼",
@@ -601,15 +601,11 @@
           "traffic": "10000"
         },
         {
-          "title": "네이버클라우드",
+          "title": "삼성전기",
           "traffic": "1000"
         },
         {
-          "title": "lg이노텍",
-          "traffic": "500"
-        },
-        {
-          "title": "삼성전기",
+          "title": "네이버클라우드",
           "traffic": "1000"
         },
         {
@@ -675,17 +671,41 @@
       "googleCategoryIds": [
         17
       ],
-      "updatedAt": "2026-12-27T18:37:17.857147+00:00",
+      "updatedAt": "2026-12-27T22:38:39.259530+00:00",
       "status": "ok",
       "refreshFailed": false,
-      "totalAvailable": 180,
+      "totalAvailable": 165,
       "items": [
         {
           "title": "맨유 대 노팅엄 포레스트",
           "traffic": "20000"
         },
         {
+          "title": "코번트리 대 첼시",
+          "traffic": "10000"
+        },
+        {
+          "title": "크리스털 팰리스 대 아스널",
+          "traffic": "5000"
+        },
+        {
           "title": "박승규",
+          "traffic": "5000"
+        },
+        {
+          "title": "나성범",
+          "traffic": "5000"
+        },
+        {
+          "title": "정철원",
+          "traffic": "20000"
+        },
+        {
+          "title": "천위페이",
+          "traffic": "1000"
+        },
+        {
+          "title": "신유빈",
           "traffic": "5000"
         },
         {
@@ -697,68 +717,44 @@
           "traffic": "1000"
         },
         {
-          "title": "야구",
-          "traffic": "50000"
+          "title": "ลำดับของ แมนยู พบ ฟอเรสต์",
+          "traffic": "1000"
         },
         {
-          "title": "man utd đấu với nottm forest",
-          "traffic": "200"
+          "title": "맨유",
+          "traffic": "2000"
         },
         {
-          "title": "แมนยู พบ ฟอเรสต์",
-          "traffic": "200"
+          "title": "이주은",
+          "traffic": "2000"
         },
         {
           "title": "토트넘 대 본머스",
           "traffic": "20000"
         },
         {
-          "title": "천위페이",
+          "title": "thứ hạng của man utd gặp nottingham forest",
+          "traffic": "500"
+        },
+        {
+          "title": "두산 박지훈",
+          "traffic": "50000"
+        },
+        {
+          "title": "패트릭 위즈덤",
+          "traffic": "2000"
+        },
+        {
+          "title": "palace vs arsenal",
           "traffic": "200"
         },
         {
-          "title": "신유빈",
-          "traffic": "5000"
-        },
-        {
-          "title": "박정우",
-          "traffic": "20000"
-        },
-        {
-          "title": "조상우",
-          "traffic": "5000"
+          "title": "klasemen manchester united f.c. vs nottingham forest",
+          "traffic": "100"
         },
         {
           "title": "주제 무리뉴",
           "traffic": "5000"
-        },
-        {
-          "title": "인도",
-          "traffic": "5000"
-        },
-        {
-          "title": "박재현",
-          "traffic": "10000"
-        },
-        {
-          "title": "박지훈",
-          "traffic": "50000"
-        },
-        {
-          "title": "헐 시티 대 리버풀",
-          "traffic": "10000"
-        },
-        {
-          "title": "주앙 페드루",
-          "traffic": "1000"
-        },
-        {
-          "title": "india vs sri lanka",
-          "traffic": "5000"
-        },
-        {
-          "title": "표승주",
-          "traffic": "20000"
         }
       ]
     },
@@ -771,10 +767,10 @@
       "googleCategoryIds": [
         7
       ],
-      "updatedAt": "2026-12-27T18:37:17.857147+00:00",
+      "updatedAt": "2026-12-27T22:38:39.259530+00:00",
       "status": "ok",
       "refreshFailed": false,
-      "totalAvailable": 18,
+      "totalAvailable": 20,
       "items": [
         {
           "title": "밥",
@@ -785,16 +781,20 @@
           "traffic": "10000"
         },
         {
-          "title": "김송",
+          "title": "대장암",
           "traffic": "10000"
         },
         {
-          "title": "대장암",
+          "title": "김송",
           "traffic": "10000"
         },
         {
           "title": "강남세브란스병원",
           "traffic": "5000"
+        },
+        {
+          "title": "의사",
+          "traffic": "2000"
         },
         {
           "title": "채소",
@@ -815,6 +815,10 @@
         {
           "title": "의료",
           "traffic": "500"
+        },
+        {
+          "title": "국가유공자",
+          "traffic": "200"
         },
         {
           "title": "헌혈",
