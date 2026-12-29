@@ -2,87 +2,87 @@
   "schema": 2,
   "country": "KR",
   "source": "https://trends.google.com/trending?geo=KR&hours=24&hl=ko",
-  "updatedAt": "2026-12-28T20:43:53.812042+00:00",
+  "updatedAt": "2026-12-29T03:15:29.499691+00:00",
   "items": [
     {
       "title": "사미자",
+      "traffic": "20000"
+    },
+    {
+      "title": "카리나",
+      "traffic": "20000"
+    },
+    {
+      "title": "성빈",
       "traffic": "10000"
     },
     {
-      "title": "걸스데이",
-      "traffic": "5000"
-    },
-    {
-      "title": "삼성",
-      "traffic": "2000"
-    },
-    {
-      "title": "여운국",
-      "traffic": "2000"
-    },
-    {
-      "title": "권상우",
+      "title": "거래",
       "traffic": "10000"
     },
     {
-      "title": "권영선",
-      "traffic": "5000"
-    },
-    {
-      "title": "강남구",
-      "traffic": "5000"
-    },
-    {
-      "title": "관세사",
-      "traffic": "5000"
-    },
-    {
-      "title": "분식회계",
-      "traffic": "2000"
-    },
-    {
-      "title": "난방",
+      "title": "권영선 피아니스트",
       "traffic": "10000"
     },
     {
       "title": "옥주현",
+      "traffic": "5000"
+    },
+    {
+      "title": "천궁",
+      "traffic": "5000"
+    },
+    {
+      "title": "반품",
       "traffic": "2000"
+    },
+    {
+      "title": "이동건",
+      "traffic": "2000"
+    },
+    {
+      "title": "31기 영호 여자친구",
+      "traffic": "5000"
     },
     {
       "title": "미국 쿠바",
       "traffic": "20000"
     },
     {
-      "title": "준장",
-      "traffic": "2000"
-    },
-    {
-      "title": "김다현",
+      "title": "분식회계",
       "traffic": "5000"
     },
     {
-      "title": "전현무",
+      "title": "박진만",
       "traffic": "2000"
     },
     {
       "title": "이상순",
-      "traffic": "1000"
-    },
-    {
-      "title": "31기 영호 여자친구",
       "traffic": "2000"
     },
     {
-      "title": "웹툰",
+      "title": "걸스데이",
+      "traffic": "5000"
+    },
+    {
+      "title": "준장",
+      "traffic": "2000"
+    },
+    {
+      "title": "여운국",
+      "traffic": "5000"
+    },
+    {
+      "title": "스크린골프",
       "traffic": "2000"
     },
     {
       "title": "서울 이랜드 fc",
-      "traffic": "1000"
+      "traffic": "2000"
     },
     {
-      "title": "계엄",
-      "traffic": "2000"
+      "title": "웹툰",
+      "traffic": "5000"
     }
   ],
   "groups": [
@@ -93,90 +93,90 @@
       "source": "https://trends.google.com/trending?geo=KR&hours=24&hl=ko",
       "method": "google_feed_order",
       "googleCategoryIds": [],
-      "updatedAt": "2026-12-28T20:43:53.812042+00:00",
+      "updatedAt": "2026-12-29T03:15:29.499691+00:00",
       "status": "ok",
       "refreshFailed": false,
-      "totalAvailable": 160,
+      "totalAvailable": 147,
       "items": [
         {
           "title": "사미자",
+          "traffic": "20000"
+        },
+        {
+          "title": "카리나",
+          "traffic": "20000"
+        },
+        {
+          "title": "성빈",
           "traffic": "10000"
         },
         {
-          "title": "걸스데이",
-          "traffic": "5000"
-        },
-        {
-          "title": "삼성",
-          "traffic": "2000"
-        },
-        {
-          "title": "여운국",
-          "traffic": "2000"
-        },
-        {
-          "title": "권상우",
+          "title": "거래",
           "traffic": "10000"
         },
         {
-          "title": "권영선",
-          "traffic": "5000"
-        },
-        {
-          "title": "강남구",
-          "traffic": "5000"
-        },
-        {
-          "title": "관세사",
-          "traffic": "5000"
-        },
-        {
-          "title": "분식회계",
-          "traffic": "2000"
-        },
-        {
-          "title": "난방",
+          "title": "권영선 피아니스트",
           "traffic": "10000"
         },
         {
           "title": "옥주현",
+          "traffic": "5000"
+        },
+        {
+          "title": "천궁",
+          "traffic": "5000"
+        },
+        {
+          "title": "반품",
           "traffic": "2000"
+        },
+        {
+          "title": "이동건",
+          "traffic": "2000"
+        },
+        {
+          "title": "31기 영호 여자친구",
+          "traffic": "5000"
         },
         {
           "title": "미국 쿠바",
           "traffic": "20000"
         },
         {
-          "title": "준장",
-          "traffic": "2000"
-        },
-        {
-          "title": "김다현",
+          "title": "분식회계",
           "traffic": "5000"
         },
         {
-          "title": "전현무",
+          "title": "박진만",
           "traffic": "2000"
         },
         {
           "title": "이상순",
-          "traffic": "1000"
-        },
-        {
-          "title": "31기 영호 여자친구",
           "traffic": "2000"
         },
         {
-          "title": "웹툰",
+          "title": "걸스데이",
+          "traffic": "5000"
+        },
+        {
+          "title": "준장",
+          "traffic": "2000"
+        },
+        {
+          "title": "여운국",
+          "traffic": "5000"
+        },
+        {
+          "title": "스크린골프",
           "traffic": "2000"
         },
         {
           "title": "서울 이랜드 fc",
-          "traffic": "1000"
+          "traffic": "2000"
         },
         {
-          "title": "계엄",
-          "traffic": "2000"
+          "title": "웹툰",
+          "traffic": "5000"
         }
       ]
     },
@@ -189,13 +189,13 @@
       "googleCategoryIds": [
         5
       ],
-      "updatedAt": "2026-12-28T20:43:53.812042+00:00",
+      "updatedAt": "2026-12-29T03:15:29.499691+00:00",
       "status": "ok",
       "refreshFailed": false,
-      "totalAvailable": 12,
+      "totalAvailable": 11,
       "items": [
         {
-          "title": "편의점",
+          "title": "행운버거",
           "traffic": "2000"
         },
         {
@@ -209,10 +209,6 @@
         {
           "title": "과일",
           "traffic": "20000"
-        },
-        {
-          "title": "행운버거",
-          "traffic": "2000"
         },
         {
           "title": "음식점",
@@ -253,33 +249,29 @@
       "googleCategoryIds": [
         4
       ],
-      "updatedAt": "2026-12-28T20:43:53.812042+00:00",
+      "updatedAt": "2026-12-29T03:15:29.499691+00:00",
       "status": "ok",
       "refreshFailed": false,
-      "totalAvailable": 187,
+      "totalAvailable": 184,
       "items": [
         {
-          "title": "서희원",
+          "title": "카리나",
           "traffic": "20000"
+        },
+        {
+          "title": "성빈",
+          "traffic": "10000"
         },
         {
           "title": "현혹",
           "traffic": "20000"
         },
         {
-          "title": "김종국",
-          "traffic": "20000"
-        },
-        {
-          "title": "걸스데이",
-          "traffic": "5000"
-        },
-        {
-          "title": "권상우",
+          "title": "권영선 피아니스트",
           "traffic": "10000"
         },
         {
-          "title": "권영선",
+          "title": "옥주현",
           "traffic": "5000"
         },
         {
@@ -287,35 +279,31 @@
           "traffic": "20000"
         },
         {
-          "title": "옥주현",
+          "title": "이동건",
           "traffic": "2000"
-        },
-        {
-          "title": "2026 kbs 연예대상",
-          "traffic": "20000"
-        },
-        {
-          "title": "김다현",
-          "traffic": "5000"
-        },
-        {
-          "title": "전현무",
-          "traffic": "2000"
-        },
-        {
-          "title": "이상순",
-          "traffic": "1000"
         },
         {
           "title": "31기 영호 여자친구",
+          "traffic": "5000"
+        },
+        {
+          "title": "이상순",
           "traffic": "2000"
+        },
+        {
+          "title": "걸스데이",
+          "traffic": "5000"
         },
         {
           "title": "오은영",
           "traffic": "200000"
         },
         {
-          "title": "아이쇼스피드",
+          "title": "송가인",
+          "traffic": "500"
+        },
+        {
+          "title": "이지현",
           "traffic": "2000"
         },
         {
@@ -323,20 +311,28 @@
           "traffic": "100000"
         },
         {
-          "title": "호프",
-          "traffic": "50000"
+          "title": "서희원",
+          "traffic": "20000"
         },
         {
-          "title": "헨리 결혼",
-          "traffic": "200000"
+          "title": "호프",
+          "traffic": "50000"
         },
         {
           "title": "kbs 연예대상",
           "traffic": "20000"
         },
         {
-          "title": "christmas 2026",
-          "traffic": "50000"
+          "title": "전현무",
+          "traffic": "2000"
+        },
+        {
+          "title": "헨리 결혼",
+          "traffic": "200000"
+        },
+        {
+          "title": "김종국",
+          "traffic": "20000"
         }
       ]
     },
@@ -347,7 +343,7 @@
       "source": "https://trends.google.com/trending?geo=KR&hours=168&hl=ko",
       "method": "related_keyword_filter",
       "googleCategoryIds": [],
-      "updatedAt": "2026-12-28T20:43:53.812042+00:00",
+      "updatedAt": "2026-12-29T03:15:29.499691+00:00",
       "status": "ok",
       "refreshFailed": false,
       "totalAvailable": 0,
@@ -362,7 +358,7 @@
       "googleCategoryIds": [
         1
       ],
-      "updatedAt": "2026-12-28T20:43:53.812042+00:00",
+      "updatedAt": "2026-12-29T03:15:29.499691+00:00",
       "status": "ok",
       "refreshFailed": false,
       "totalAvailable": 11,
@@ -372,16 +368,20 @@
           "traffic": "10000"
         },
         {
+          "title": "자동차",
+          "traffic": "2000"
+        },
+        {
           "title": "연비",
           "traffic": "20000"
         },
         {
-          "title": "신차",
-          "traffic": "5000"
-        },
-        {
           "title": "테슬라 모델 y",
           "traffic": "10000"
+        },
+        {
+          "title": "신차",
+          "traffic": "5000"
         },
         {
           "title": "고경표",
@@ -390,10 +390,6 @@
         {
           "title": "덤프 트럭",
           "traffic": "2000"
-        },
-        {
-          "title": "자동차",
-          "traffic": "5000"
         },
         {
           "title": "기아 쏘렌토",
@@ -422,14 +418,18 @@
       "googleCategoryIds": [
         19
       ],
-      "updatedAt": "2026-12-28T20:43:53.812042+00:00",
+      "updatedAt": "2026-12-29T03:15:29.499691+00:00",
       "status": "ok",
       "refreshFailed": false,
-      "totalAvailable": 8,
+      "totalAvailable": 9,
       "items": [
         {
           "title": "관광",
           "traffic": "5000"
+        },
+        {
+          "title": "소비",
+          "traffic": "500"
         },
         {
           "title": "철도",
@@ -470,21 +470,17 @@
       "googleCategoryIds": [
         3
       ],
-      "updatedAt": "2026-12-28T20:43:53.812042+00:00",
+      "updatedAt": "2026-12-29T03:15:29.499691+00:00",
       "status": "ok",
       "refreshFailed": false,
-      "totalAvailable": 208,
+      "totalAvailable": 204,
       "items": [
         {
+          "title": "가짜 ai",
+          "traffic": "50000"
+        },
+        {
           "title": "종이팩",
-          "traffic": "5000"
-        },
-        {
-          "title": "삼성",
-          "traffic": "2000"
-        },
-        {
-          "title": "난방",
           "traffic": "10000"
         },
         {
@@ -493,6 +489,18 @@
         },
         {
           "title": "웹툰",
+          "traffic": "5000"
+        },
+        {
+          "title": "투자 전략",
+          "traffic": "1000"
+        },
+        {
+          "title": "대중교통",
+          "traffic": "2000"
+        },
+        {
+          "title": "리벨리온",
           "traffic": "2000"
         },
         {
@@ -500,28 +508,44 @@
           "traffic": "2000"
         },
         {
-          "title": "건설",
+          "title": "가스 터빈",
           "traffic": "1000"
         },
         {
-          "title": "편의점",
+          "title": "서울 경전철 서부선",
+          "traffic": "1000"
+        },
+        {
+          "title": "삼성",
+          "traffic": "10000"
+        },
+        {
+          "title": "건설",
           "traffic": "2000"
         },
         {
-          "title": "기사",
-          "traffic": "50000"
+          "title": "청담동",
+          "traffic": "10000"
         },
         {
           "title": "다산정약용함",
           "traffic": "5000"
         },
         {
-          "title": "이재용",
-          "traffic": "50000"
+          "title": "팔당대교",
+          "traffic": "200"
+        },
+        {
+          "title": "난방",
+          "traffic": "10000"
         },
         {
           "title": "투자",
           "traffic": "20000"
+        },
+        {
+          "title": "이재용",
+          "traffic": "50000"
         },
         {
           "title": "대한민국 공소 청",
@@ -530,30 +554,6 @@
         {
           "title": "편지",
           "traffic": "5000"
-        },
-        {
-          "title": "외환위기",
-          "traffic": "10000"
-        },
-        {
-          "title": "레버리지",
-          "traffic": "20000"
-        },
-        {
-          "title": "보일러",
-          "traffic": "5000"
-        },
-        {
-          "title": "이자",
-          "traffic": "50000"
-        },
-        {
-          "title": "로봇",
-          "traffic": "5000"
-        },
-        {
-          "title": "상표",
-          "traffic": "500"
         }
       ]
     },
@@ -567,38 +567,42 @@
         15,
         18
       ],
-      "updatedAt": "2026-12-28T20:43:53.812042+00:00",
+      "updatedAt": "2026-12-29T03:15:29.499691+00:00",
       "status": "ok",
       "refreshFailed": false,
-      "totalAvailable": 25,
+      "totalAvailable": 24,
       "items": [
         {
           "title": "가짜ai",
           "traffic": "20000"
         },
         {
-          "title": "삼성",
-          "traffic": "2000"
+          "title": "방학",
+          "traffic": "500"
         },
         {
-          "title": "삼성 갤럭시 z 폴드 6",
-          "traffic": "500"
+          "title": "포스텍",
+          "traffic": "200"
         },
         {
           "title": "웨이퍼",
           "traffic": "50000"
         },
         {
-          "title": "로봇",
-          "traffic": "5000"
-        },
-        {
           "title": "아폴로 8 호",
           "traffic": "2000"
         },
         {
+          "title": "삼성 갤럭시 z 폴드 6",
+          "traffic": "1000"
+        },
+        {
           "title": "영재학교",
           "traffic": "2000"
+        },
+        {
+          "title": "카카오",
+          "traffic": "500"
         },
         {
           "title": "제프리 힌턴",
@@ -609,24 +613,24 @@
           "traffic": "500"
         },
         {
-          "title": "삼성 갤럭시",
-          "traffic": "500"
-        },
-        {
           "title": "삼성전기",
           "traffic": "1000"
+        },
+        {
+          "title": "삼성 갤럭시",
+          "traffic": "500"
         },
         {
           "title": "서천 지진",
           "traffic": "10000"
         },
         {
-          "title": "네이버클라우드",
-          "traffic": "1000"
+          "title": "bbc",
+          "traffic": "200"
         },
         {
-          "title": "플레이스테이션 5",
-          "traffic": "2000"
+          "title": "네이버클라우드",
+          "traffic": "1000"
         },
         {
           "title": "휴머노이드 로봇",
@@ -645,10 +649,6 @@
           "traffic": "1000"
         },
         {
-          "title": "기상청",
-          "traffic": "200"
-        },
-        {
           "title": "xbox",
           "traffic": "1000"
         }
@@ -663,17 +663,33 @@
       "googleCategoryIds": [
         17
       ],
-      "updatedAt": "2026-12-28T20:43:53.812042+00:00",
+      "updatedAt": "2026-12-29T03:15:29.499691+00:00",
       "status": "ok",
       "refreshFailed": false,
-      "totalAvailable": 166,
+      "totalAvailable": 155,
       "items": [
         {
-          "title": "서울 이랜드 fc",
-          "traffic": "1000"
+          "title": "박진만",
+          "traffic": "2000"
         },
         {
-          "title": "천위페이",
+          "title": "스크린골프",
+          "traffic": "2000"
+        },
+        {
+          "title": "서울 이랜드 fc",
+          "traffic": "2000"
+        },
+        {
+          "title": "타티아나 타라소바",
+          "traffic": "2000"
+        },
+        {
+          "title": "이주은",
+          "traffic": "2000"
+        },
+        {
+          "title": "패트릭 위즈덤",
           "traffic": "5000"
         },
         {
@@ -681,27 +697,11 @@
           "traffic": "20000"
         },
         {
-          "title": "타티아나 타라 소바",
-          "traffic": "2000"
-        },
-        {
-          "title": "패트릭 위즈덤",
-          "traffic": "2000"
-        },
-        {
           "title": "야구",
           "traffic": "50000"
         },
         {
           "title": "원더독스",
-          "traffic": "20000"
-        },
-        {
-          "title": "크리스털 팰리스 대 아스널",
-          "traffic": "10000"
-        },
-        {
-          "title": "김민재",
           "traffic": "20000"
         },
         {
@@ -713,12 +713,24 @@
           "traffic": "20000"
         },
         {
+          "title": "크리스털 팰리스 대 아스널",
+          "traffic": "10000"
+        },
+        {
+          "title": "김민재",
+          "traffic": "20000"
+        },
+        {
           "title": "정철원",
           "traffic": "20000"
         },
         {
           "title": "박승규",
           "traffic": "10000"
+        },
+        {
+          "title": "천위페이",
+          "traffic": "5000"
         },
         {
           "title": "조상우",
@@ -729,24 +741,12 @@
           "traffic": "10000"
         },
         {
-          "title": "박재현",
-          "traffic": "10000"
-        },
-        {
           "title": "히샬리송",
           "traffic": "20000"
         },
         {
           "title": "신유빈",
           "traffic": "10000"
-        },
-        {
-          "title": "주제 무리뉴",
-          "traffic": "5000"
-        },
-        {
-          "title": "표승주",
-          "traffic": "20000"
         }
       ]
     },
@@ -759,14 +759,22 @@
       "googleCategoryIds": [
         7
       ],
-      "updatedAt": "2026-12-28T20:43:53.812042+00:00",
+      "updatedAt": "2026-12-29T03:15:29.499691+00:00",
       "status": "ok",
       "refreshFailed": false,
-      "totalAvailable": 23,
+      "totalAvailable": 24,
       "items": [
+        {
+          "title": "가짜 ai",
+          "traffic": "50000"
+        },
         {
           "title": "굴",
           "traffic": "10000"
+        },
+        {
+          "title": "셀트리온",
+          "traffic": "200"
         },
         {
           "title": "밥",
@@ -778,7 +786,7 @@
         },
         {
           "title": "전라남도",
-          "traffic": "100"
+          "traffic": "500"
         },
         {
           "title": "김송",
@@ -829,19 +837,11 @@
           "traffic": "200"
         },
         {
-          "title": "hlb이노베이션",
+          "title": "국가유공자",
           "traffic": "200"
         },
         {
-          "title": "삼일제약",
-          "traffic": "100"
-        },
-        {
-          "title": "노화",
-          "traffic": "1000"
-        },
-        {
-          "title": "처방전",
+          "title": "hlb이노베이션",
           "traffic": "200"
         }
       ]
