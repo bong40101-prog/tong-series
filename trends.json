@@ -2,26 +2,14 @@
   "schema": 2,
   "country": "KR",
   "source": "https://trends.google.com/trending?geo=KR&hours=24&hl=ko",
-  "updatedAt": "2026-12-31T01:20:05.858317+00:00",
+  "updatedAt": "2026-12-31T08:03:44.705079+00:00",
   "items": [
     {
       "title": "새해 전야",
-      "traffic": "50000"
-    },
-    {
-      "title": "서인영",
       "traffic": "100000"
     },
     {
-      "title": "부모",
-      "traffic": "20000"
-    },
-    {
-      "title": "테슬라",
-      "traffic": "20000"
-    },
-    {
-      "title": "맨유 대 선덜랜드",
+      "title": "대한민국 행정안전부 장관",
       "traffic": "20000"
     },
     {
@@ -29,11 +17,31 @@
       "traffic": "20000"
     },
     {
-      "title": "성북구",
+      "title": "굿파트너",
+      "traffic": "20000"
+    },
+    {
+      "title": "new year's eve",
+      "traffic": "10000"
+    },
+    {
+      "title": "송일국",
       "traffic": "10000"
     },
     {
       "title": "사찰",
+      "traffic": "20000"
+    },
+    {
+      "title": "성북구",
+      "traffic": "10000"
+    },
+    {
+      "title": "맨유 대 선덜랜드",
+      "traffic": "20000"
+    },
+    {
+      "title": "권희동",
       "traffic": "10000"
     },
     {
@@ -41,31 +49,27 @@
       "traffic": "10000"
     },
     {
-      "title": "추미애",
-      "traffic": "10000"
-    },
-    {
-      "title": "애스턴 빌라 대 리버풀",
-      "traffic": "10000"
+      "title": "장례",
+      "traffic": "5000"
     },
     {
       "title": "미스터 트롯 4",
       "traffic": "20000"
     },
     {
-      "title": "날씨",
-      "traffic": "500000"
-    },
-    {
-      "title": "송일국",
+      "title": "차태현",
       "traffic": "5000"
     },
     {
-      "title": "권희동",
-      "traffic": "5000"
+      "title": "애스턴 빌라 대 리버풀",
+      "traffic": "10000"
     },
     {
-      "title": "new year's eve",
+      "title": "무릎",
+      "traffic": "2000"
+    },
+    {
+      "title": "세계 배드민턴 연맹",
       "traffic": "2000"
     },
     {
@@ -73,16 +77,12 @@
       "traffic": "10000"
     },
     {
-      "title": "입스위치 대 첼시",
-      "traffic": "5000"
-    },
-    {
       "title": "이정현 검찰 총장",
       "traffic": "5000"
     },
     {
-      "title": "주호영",
-      "traffic": "5000"
+      "title": "차승원",
+      "traffic": "1000"
     }
   ],
   "groups": [
@@ -93,29 +93,17 @@
       "source": "https://trends.google.com/trending?geo=KR&hours=24&hl=ko",
       "method": "google_feed_order",
       "googleCategoryIds": [],
-      "updatedAt": "2026-12-31T01:20:05.858317+00:00",
+      "updatedAt": "2026-12-31T08:03:44.705079+00:00",
       "status": "ok",
       "refreshFailed": false,
-      "totalAvailable": 182,
+      "totalAvailable": 199,
       "items": [
         {
           "title": "새해 전야",
-          "traffic": "50000"
-        },
-        {
-          "title": "서인영",
           "traffic": "100000"
         },
         {
-          "title": "부모",
-          "traffic": "20000"
-        },
-        {
-          "title": "테슬라",
-          "traffic": "20000"
-        },
-        {
-          "title": "맨유 대 선덜랜드",
+          "title": "대한민국 행정안전부 장관",
           "traffic": "20000"
         },
         {
@@ -123,11 +111,31 @@
           "traffic": "20000"
         },
         {
-          "title": "성북구",
+          "title": "굿파트너",
+          "traffic": "20000"
+        },
+        {
+          "title": "new year's eve",
+          "traffic": "10000"
+        },
+        {
+          "title": "송일국",
           "traffic": "10000"
         },
         {
           "title": "사찰",
+          "traffic": "20000"
+        },
+        {
+          "title": "성북구",
+          "traffic": "10000"
+        },
+        {
+          "title": "맨유 대 선덜랜드",
+          "traffic": "20000"
+        },
+        {
+          "title": "권희동",
           "traffic": "10000"
         },
         {
@@ -135,31 +143,27 @@
           "traffic": "10000"
         },
         {
-          "title": "추미애",
-          "traffic": "10000"
-        },
-        {
-          "title": "애스턴 빌라 대 리버풀",
-          "traffic": "10000"
+          "title": "장례",
+          "traffic": "5000"
         },
         {
           "title": "미스터 트롯 4",
           "traffic": "20000"
         },
         {
-          "title": "날씨",
-          "traffic": "500000"
-        },
-        {
-          "title": "송일국",
+          "title": "차태현",
           "traffic": "5000"
         },
         {
-          "title": "권희동",
-          "traffic": "5000"
+          "title": "애스턴 빌라 대 리버풀",
+          "traffic": "10000"
         },
         {
-          "title": "new year's eve",
+          "title": "무릎",
+          "traffic": "2000"
+        },
+        {
+          "title": "세계 배드민턴 연맹",
           "traffic": "2000"
         },
         {
@@ -167,16 +171,12 @@
           "traffic": "10000"
         },
         {
-          "title": "입스위치 대 첼시",
-          "traffic": "5000"
-        },
-        {
           "title": "이정현 검찰 총장",
           "traffic": "5000"
         },
         {
-          "title": "주호영",
-          "traffic": "5000"
+          "title": "차승원",
+          "traffic": "1000"
         }
       ]
     },
@@ -189,11 +189,19 @@
       "googleCategoryIds": [
         5
       ],
-      "updatedAt": "2026-12-31T01:20:05.858317+00:00",
+      "updatedAt": "2026-12-31T08:03:44.705079+00:00",
       "status": "ok",
       "refreshFailed": false,
-      "totalAvailable": 10,
+      "totalAvailable": 12,
       "items": [
+        {
+          "title": "大晦日",
+          "traffic": "1000"
+        },
+        {
+          "title": "비발디 파크",
+          "traffic": "200"
+        },
         {
           "title": "맥도날드",
           "traffic": "5000"
@@ -216,7 +224,7 @@
         },
         {
           "title": "롯데마트",
-          "traffic": "100"
+          "traffic": "200"
         },
         {
           "title": "농약",
@@ -245,29 +253,25 @@
       "googleCategoryIds": [
         4
       ],
-      "updatedAt": "2026-12-31T01:20:05.858317+00:00",
+      "updatedAt": "2026-12-31T08:03:44.705079+00:00",
       "status": "ok",
       "refreshFailed": false,
-      "totalAvailable": 184,
+      "totalAvailable": 183,
       "items": [
         {
           "title": "김민경",
           "traffic": "50000"
         },
         {
-          "title": "서인영",
-          "traffic": "100000"
-        },
-        {
           "title": "김태희",
           "traffic": "50000"
         },
         {
-          "title": "출연료",
+          "title": "굿파트너",
           "traffic": "20000"
         },
         {
-          "title": "mbc 방송연예대상",
+          "title": "송일국",
           "traffic": "20000"
         },
         {
@@ -275,60 +279,64 @@
           "traffic": "20000"
         },
         {
-          "title": "권영선",
-          "traffic": "50000"
+          "title": "mbc 방송연예대상",
+          "traffic": "20000"
+        },
+        {
+          "title": "sbs 연예대상",
+          "traffic": "10000"
         },
         {
           "title": "미스터 트롯 4",
           "traffic": "20000"
         },
         {
-          "title": "송일국",
-          "traffic": "5000"
+          "title": "차태현",
+          "traffic": "10000"
         },
         {
-          "title": "옥순이",
-          "traffic": "20000"
+          "title": "차승원",
+          "traffic": "1000"
         },
         {
-          "title": "sbs 연예대상",
-          "traffic": "5000"
-        },
-        {
-          "title": "김다예",
+          "title": "이현이",
           "traffic": "2000"
         },
         {
-          "title": "나는 solo",
-          "traffic": "2000"
+          "title": "지예은",
+          "traffic": "1000"
         },
         {
-          "title": "배우",
-          "traffic": "2000"
+          "title": "새해인사",
+          "traffic": "1000"
+        },
+        {
+          "title": "서인영",
+          "traffic": "100000"
         },
         {
           "title": "카리나",
           "traffic": "100000"
         },
         {
-          "title": "김신영",
-          "traffic": "1000"
-        },
-        {
-          "title": "이현이",
-          "traffic": "1000"
-        },
-        {
-          "title": "박병 은",
+          "title": "방송",
           "traffic": "2000"
         },
         {
+          "title": "권영선 피아니스트",
+          "traffic": "50000"
+        },
+        {
           "title": "문상민",
+          "traffic": "1000"
+        },
+        {
+          "title": "가요대제전",
           "traffic": "500"
         },
         {
-          "title": "오은영",
-          "traffic": "200000"
+          "title": "2027년 띠",
+          "traffic": "500"
         }
       ]
     },
@@ -339,7 +347,7 @@
       "source": "https://trends.google.com/trending?geo=KR&hours=168&hl=ko",
       "method": "related_keyword_filter",
       "googleCategoryIds": [],
-      "updatedAt": "2026-12-31T01:20:05.858317+00:00",
+      "updatedAt": "2026-12-31T08:03:44.705079+00:00",
       "status": "ok",
       "refreshFailed": false,
       "totalAvailable": 0,
@@ -354,14 +362,26 @@
       "googleCategoryIds": [
         1
       ],
-      "updatedAt": "2026-12-31T01:20:05.858317+00:00",
+      "updatedAt": "2026-12-31T08:03:44.705079+00:00",
       "status": "ok",
       "refreshFailed": false,
-      "totalAvailable": 12,
+      "totalAvailable": 14,
       "items": [
         {
-          "title": "한국지엠",
+          "title": "테슬라",
+          "traffic": "50000"
+        },
+        {
+          "title": "중고차",
+          "traffic": "1000"
+        },
+        {
+          "title": "박용진",
           "traffic": "500"
+        },
+        {
+          "title": "한국지엠",
+          "traffic": "2000"
         },
         {
           "title": "현대자동차그룹",
@@ -402,10 +422,6 @@
         {
           "title": "m",
           "traffic": "100"
-        },
-        {
-          "title": "kgm 렉스턴",
-          "traffic": "500"
         }
       ]
     },
@@ -418,18 +434,18 @@
       "googleCategoryIds": [
         19
       ],
-      "updatedAt": "2026-12-31T01:20:05.858317+00:00",
+      "updatedAt": "2026-12-31T08:03:44.705079+00:00",
       "status": "ok",
       "refreshFailed": false,
       "totalAvailable": 10,
       "items": [
         {
-          "title": "새해 전야",
-          "traffic": "50000"
+          "title": "양산 도시철도",
+          "traffic": "2000"
         },
         {
-          "title": "양산 도시철도",
-          "traffic": "1000"
+          "title": "south korea",
+          "traffic": "2000"
         },
         {
           "title": "관광",
@@ -474,29 +490,21 @@
       "googleCategoryIds": [
         3
       ],
-      "updatedAt": "2026-12-31T01:20:05.858317+00:00",
+      "updatedAt": "2026-12-31T08:03:44.705079+00:00",
       "status": "ok",
       "refreshFailed": false,
-      "totalAvailable": 218,
+      "totalAvailable": 224,
       "items": [
         {
-          "title": "테슬라",
-          "traffic": "20000"
-        },
-        {
-          "title": "성북구",
-          "traffic": "10000"
-        },
-        {
-          "title": "추미애",
-          "traffic": "20000"
-        },
-        {
-          "title": "삼전 닉스",
+          "title": "구축함",
           "traffic": "5000"
         },
         {
-          "title": "기초노령연금",
+          "title": "k1 전차",
+          "traffic": "1000"
+        },
+        {
+          "title": "캐디",
           "traffic": "1000"
         },
         {
@@ -504,60 +512,68 @@
           "traffic": "2000"
         },
         {
-          "title": "예금",
+          "title": "담보 대출",
+          "traffic": "1000"
+        },
+        {
+          "title": "기초노령연금",
+          "traffic": "5000"
+        },
+        {
+          "title": "서동주",
+          "traffic": "200"
+        },
+        {
+          "title": "스타일난다",
+          "traffic": "200"
+        },
+        {
+          "title": "비발디 파크",
+          "traffic": "200"
+        },
+        {
+          "title": "삼성전기",
+          "traffic": "50000"
+        },
+        {
+          "title": "철도망",
+          "traffic": "5000"
+        },
+        {
+          "title": "삼성",
           "traffic": "20000"
+        },
+        {
+          "title": "삼전 닉스",
+          "traffic": "5000"
+        },
+        {
+          "title": "거래",
+          "traffic": "20000"
+        },
+        {
+          "title": "이재용",
+          "traffic": "50000"
         },
         {
           "title": "커피믹스",
           "traffic": "5000"
         },
         {
-          "title": "두나무",
-          "traffic": "2000"
-        },
-        {
-          "title": "새해인사",
-          "traffic": "200"
-        },
-        {
-          "title": "평촌신도시",
-          "traffic": "500"
-        },
-        {
-          "title": "양산 도시철도",
-          "traffic": "1000"
-        },
-        {
-          "title": "삼성전기",
-          "traffic": "20000"
-        },
-        {
-          "title": "상장지수 펀드",
-          "traffic": "20000"
-        },
-        {
-          "title": "사천시",
-          "traffic": "500"
-        },
-        {
-          "title": "에코프로",
-          "traffic": "2000"
-        },
-        {
-          "title": "회사",
-          "traffic": "500"
-        },
-        {
-          "title": "영양군",
-          "traffic": "100"
-        },
-        {
           "title": "은행",
           "traffic": "10000"
         },
         {
-          "title": "이재용",
-          "traffic": "50000"
+          "title": "양산 도시철도",
+          "traffic": "2000"
+        },
+        {
+          "title": "세액공제",
+          "traffic": "200"
+        },
+        {
+          "title": "종이팩",
+          "traffic": "5000"
         }
       ]
     },
@@ -571,18 +587,26 @@
         15,
         18
       ],
-      "updatedAt": "2026-12-31T01:20:05.858317+00:00",
+      "updatedAt": "2026-12-31T08:03:44.705079+00:00",
       "status": "ok",
       "refreshFailed": false,
-      "totalAvailable": 20,
+      "totalAvailable": 19,
       "items": [
         {
-          "title": "삼전 닉스",
+          "title": "삼성 갤럭시 z 시리즈",
+          "traffic": "2000"
+        },
+        {
+          "title": "모빙",
+          "traffic": "500"
+        },
+        {
+          "title": "소프트웨어 개발자",
           "traffic": "5000"
         },
         {
-          "title": "삼성",
-          "traffic": "20000"
+          "title": "가격",
+          "traffic": "2000"
         },
         {
           "title": "편의점",
@@ -601,19 +625,19 @@
           "traffic": "5000"
         },
         {
-          "title": "소프트웨어",
-          "traffic": "500"
-        },
-        {
           "title": "삼성 갤럭시 z 폴드 6",
           "traffic": "1000"
         },
         {
-          "title": "ai",
-          "traffic": "1000"
+          "title": "소프트웨어",
+          "traffic": "500"
         },
         {
           "title": "카카오",
+          "traffic": "1000"
+        },
+        {
+          "title": "ai",
           "traffic": "1000"
         },
         {
@@ -637,24 +661,12 @@
           "traffic": "100"
         },
         {
-          "title": "아이폰",
-          "traffic": "1000"
-        },
-        {
-          "title": "삼성 갤럭시",
-          "traffic": "500"
-        },
-        {
-          "title": "005930",
-          "traffic": "5000"
-        },
-        {
           "title": "이데일리",
           "traffic": "100"
         },
         {
-          "title": "기상청",
-          "traffic": "200"
+          "title": "아이폰",
+          "traffic": "500"
         }
       ]
     },
@@ -667,34 +679,54 @@
       "googleCategoryIds": [
         17
       ],
-      "updatedAt": "2026-12-31T01:20:05.858317+00:00",
+      "updatedAt": "2026-12-31T08:03:44.705079+00:00",
       "status": "ok",
       "refreshFailed": false,
-      "totalAvailable": 178,
+      "totalAvailable": 174,
       "items": [
         {
           "title": "맨유 대 선덜랜드",
           "traffic": "50000"
         },
         {
+          "title": "권희동",
+          "traffic": "10000"
+        },
+        {
           "title": "애스턴 빌라 대 리버풀",
           "traffic": "10000"
         },
         {
-          "title": "권희동",
-          "traffic": "5000"
+          "title": "세계 배드민턴 연맹",
+          "traffic": "2000"
         },
         {
           "title": "풀럼 대 아스널",
           "traffic": "10000"
         },
         {
+          "title": "디에고 시메오네",
+          "traffic": "2000"
+        },
+        {
+          "title": "kbo 리그",
+          "traffic": "5000"
+        },
+        {
           "title": "입스위치 대 첼시",
           "traffic": "5000"
         },
         {
-          "title": "kbo 리그",
-          "traffic": "2000"
+          "title": "토트넘 대 브라이턴",
+          "traffic": "20000"
+        },
+        {
+          "title": "피닉스 대 필라데피아",
+          "traffic": "1000"
+        },
+        {
+          "title": "이승우",
+          "traffic": "1000"
         },
         {
           "title": "뉴캐슬 대 노팅엄 포레스트",
@@ -709,48 +741,28 @@
           "traffic": "2000"
         },
         {
-          "title": "알렉스 바에나",
-          "traffic": "1000"
-        },
-        {
-          "title": "코번트리 대 브렌트퍼드",
-          "traffic": "1000"
-        },
-        {
-          "title": "코번트리 시티 fc 대 브렌트퍼드 fc",
-          "traffic": "500"
-        },
-        {
-          "title": "aston villa vs liverpool f.c. standings",
-          "traffic": "2000"
-        },
-        {
-          "title": "manchester united f.c. vs sunderland a.f.c. standings",
-          "traffic": "1000"
-        },
-        {
-          "title": "블레이크 스넬",
-          "traffic": "1000"
-        },
-        {
-          "title": "제시 린가드",
-          "traffic": "200"
-        },
-        {
-          "title": "토트넘 대 브라이턴",
-          "traffic": "20000"
-        },
-        {
-          "title": "thứ hạng của man utd gặp sunderland",
-          "traffic": "1000"
+          "title": "야구",
+          "traffic": "50000"
         },
         {
           "title": "두산 베어스",
           "traffic": "20000"
         },
         {
-          "title": "แมนยู พบ ซันเดอร์แลนด์",
-          "traffic": "1000"
+          "title": "김대유",
+          "traffic": "2000"
+        },
+        {
+          "title": "코번트리 대 브렌트퍼드",
+          "traffic": "2000"
+        },
+        {
+          "title": "kia 타이거즈",
+          "traffic": "20000"
+        },
+        {
+          "title": "최가온",
+          "traffic": "200"
         }
       ]
     },
@@ -763,21 +775,17 @@
       "googleCategoryIds": [
         7
       ],
-      "updatedAt": "2026-12-31T01:20:05.858317+00:00",
+      "updatedAt": "2026-12-31T08:03:44.705079+00:00",
       "status": "ok",
       "refreshFailed": false,
-      "totalAvailable": 23,
+      "totalAvailable": 24,
       "items": [
         {
           "title": "혈당",
           "traffic": "10000"
         },
         {
-          "title": "의료",
-          "traffic": "1000"
-        },
-        {
-          "title": "감염",
+          "title": "무릎",
           "traffic": "2000"
         },
         {
@@ -785,7 +793,15 @@
           "traffic": "10000"
         },
         {
-          "title": "자궁경부암",
+          "title": "감염",
+          "traffic": "2000"
+        },
+        {
+          "title": "암",
+          "traffic": "1000"
+        },
+        {
+          "title": "weather",
           "traffic": "5000"
         },
         {
@@ -793,8 +809,12 @@
           "traffic": "20000"
         },
         {
-          "title": "암",
-          "traffic": "20000"
+          "title": "자궁경부암",
+          "traffic": "5000"
+        },
+        {
+          "title": "의료",
+          "traffic": "1000"
         },
         {
           "title": "뇌",
@@ -839,14 +859,6 @@
         {
           "title": "폭음",
           "traffic": "500"
-        },
-        {
-          "title": "셀트리온",
-          "traffic": "500"
-        },
-        {
-          "title": "의약품",
-          "traffic": "200"
         }
       ]
     }
