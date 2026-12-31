@@ -2,78 +2,78 @@
   "schema": 2,
   "country": "KR",
   "source": "https://trends.google.com/trending?geo=KR&hours=24&hl=ko",
-  "updatedAt": "2026-12-31T16:17:54.638082+00:00",
+  "updatedAt": "2026-12-31T21:59:18.808631+00:00",
   "items": [
     {
       "title": "굿파트너",
       "traffic": "50000"
     },
     {
-      "title": "승리",
-      "traffic": "10000"
+      "title": "새해 첫날",
+      "traffic": "200000"
     },
     {
       "title": "김흥국",
       "traffic": "10000"
     },
     {
-      "title": "2027년",
+      "title": "승리",
       "traffic": "10000"
     },
     {
-      "title": "권희동",
-      "traffic": "10000"
+      "title": "대한민국 행정안전부 장관",
+      "traffic": "50000"
     },
     {
       "title": "초과근무",
       "traffic": "5000"
     },
     {
-      "title": "송일국",
-      "traffic": "20000"
-    },
-    {
-      "title": "가요대제전",
-      "traffic": "10000"
-    },
-    {
-      "title": "아침",
-      "traffic": "200000"
-    },
-    {
       "title": "황정음",
       "traffic": "2000"
     },
     {
-      "title": "새해 첫곡",
-      "traffic": "5000"
-    },
-    {
-      "title": "차승원",
-      "traffic": "5000"
-    },
-    {
-      "title": "새해인사",
+      "title": "아침",
       "traffic": "2000"
     },
     {
-      "title": "happy new year",
-      "traffic": "2000"
+      "title": "디에고 시메오네",
+      "traffic": "5000"
     },
     {
       "title": "세계 배드민턴 연맹",
       "traffic": "5000"
     },
     {
-      "title": "장례",
-      "traffic": "10000"
-    },
-    {
       "title": "황연주",
       "traffic": "2000"
     },
     {
-      "title": "sbs 연기대상",
+      "title": "장례",
+      "traffic": "10000"
+    },
+    {
+      "title": "새해인사",
+      "traffic": "5000"
+    },
+    {
+      "title": "하이마트",
+      "traffic": "2000"
+    },
+    {
+      "title": "2027년",
+      "traffic": "5000"
+    },
+    {
+      "title": "네팔",
+      "traffic": "2000"
+    },
+    {
+      "title": "장애인",
+      "traffic": "2000"
+    },
+    {
+      "title": "경무관",
       "traffic": "2000"
     },
     {
@@ -81,7 +81,7 @@
       "traffic": "5000"
     },
     {
-      "title": "무릎",
+      "title": "new year's day",
       "traffic": "2000"
     }
   ],
@@ -93,81 +93,81 @@
       "source": "https://trends.google.com/trending?geo=KR&hours=24&hl=ko",
       "method": "google_feed_order",
       "googleCategoryIds": [],
-      "updatedAt": "2026-12-31T16:17:54.638082+00:00",
+      "updatedAt": "2026-12-31T21:59:18.808631+00:00",
       "status": "ok",
       "refreshFailed": false,
-      "totalAvailable": 221,
+      "totalAvailable": 190,
       "items": [
         {
           "title": "굿파트너",
           "traffic": "50000"
         },
         {
-          "title": "승리",
-          "traffic": "10000"
+          "title": "새해 첫날",
+          "traffic": "200000"
         },
         {
           "title": "김흥국",
           "traffic": "10000"
         },
         {
-          "title": "2027년",
+          "title": "승리",
           "traffic": "10000"
         },
         {
-          "title": "권희동",
-          "traffic": "10000"
+          "title": "대한민국 행정안전부 장관",
+          "traffic": "50000"
         },
         {
           "title": "초과근무",
           "traffic": "5000"
         },
         {
-          "title": "송일국",
-          "traffic": "20000"
-        },
-        {
-          "title": "가요대제전",
-          "traffic": "10000"
-        },
-        {
-          "title": "아침",
-          "traffic": "200000"
-        },
-        {
           "title": "황정음",
           "traffic": "2000"
         },
         {
-          "title": "새해 첫곡",
-          "traffic": "5000"
-        },
-        {
-          "title": "차승원",
-          "traffic": "5000"
-        },
-        {
-          "title": "새해인사",
+          "title": "아침",
           "traffic": "2000"
         },
         {
-          "title": "happy new year",
-          "traffic": "2000"
+          "title": "디에고 시메오네",
+          "traffic": "5000"
         },
         {
           "title": "세계 배드민턴 연맹",
           "traffic": "5000"
         },
         {
-          "title": "장례",
-          "traffic": "10000"
-        },
-        {
           "title": "황연주",
           "traffic": "2000"
         },
         {
-          "title": "sbs 연기대상",
+          "title": "장례",
+          "traffic": "10000"
+        },
+        {
+          "title": "새해인사",
+          "traffic": "5000"
+        },
+        {
+          "title": "하이마트",
+          "traffic": "2000"
+        },
+        {
+          "title": "2027년",
+          "traffic": "5000"
+        },
+        {
+          "title": "네팔",
+          "traffic": "2000"
+        },
+        {
+          "title": "장애인",
+          "traffic": "2000"
+        },
+        {
+          "title": "경무관",
           "traffic": "2000"
         },
         {
@@ -175,7 +175,7 @@
           "traffic": "5000"
         },
         {
-          "title": "무릎",
+          "title": "new year's day",
           "traffic": "2000"
         }
       ]
@@ -189,26 +189,26 @@
       "googleCategoryIds": [
         5
       ],
-      "updatedAt": "2026-12-31T16:17:54.638082+00:00",
+      "updatedAt": "2026-12-31T21:59:18.808631+00:00",
       "status": "ok",
       "refreshFailed": false,
       "totalAvailable": 14,
       "items": [
         {
-          "title": "大晦日",
-          "traffic": "1000"
+          "title": "아침",
+          "traffic": "2000"
         },
         {
-          "title": "맥도날드",
-          "traffic": "2000"
+          "title": "맥주",
+          "traffic": "1000"
         },
         {
           "title": "커피",
           "traffic": "5000"
         },
         {
-          "title": "배스킨라빈스",
-          "traffic": "500"
+          "title": "맥도날드",
+          "traffic": "2000"
         },
         {
           "title": "밥",
@@ -221,6 +221,10 @@
         {
           "title": "생선",
           "traffic": "5000"
+        },
+        {
+          "title": "배스킨라빈스",
+          "traffic": "500"
         },
         {
           "title": "농약",
@@ -237,10 +241,6 @@
         {
           "title": "베스킨라빈스",
           "traffic": "100"
-        },
-        {
-          "title": "이마트",
-          "traffic": "2000"
         },
         {
           "title": "음식점",
@@ -261,42 +261,34 @@
       "googleCategoryIds": [
         4
       ],
-      "updatedAt": "2026-12-31T16:17:54.638082+00:00",
+      "updatedAt": "2026-12-31T21:59:18.808631+00:00",
       "status": "ok",
       "refreshFailed": false,
-      "totalAvailable": 200,
+      "totalAvailable": 198,
       "items": [
         {
           "title": "굿파트너",
           "traffic": "50000"
         },
         {
-          "title": "mbc 방송연예대상",
-          "traffic": "20000"
+          "title": "김흥국",
+          "traffic": "10000"
+        },
+        {
+          "title": "김민경",
+          "traffic": "50000"
         },
         {
           "title": "김태희",
           "traffic": "100000"
         },
         {
+          "title": "mbc 방송연예대상",
+          "traffic": "20000"
+        },
+        {
           "title": "승리",
           "traffic": "10000"
-        },
-        {
-          "title": "new year's eve",
-          "traffic": "20000"
-        },
-        {
-          "title": "김흥국",
-          "traffic": "10000"
-        },
-        {
-          "title": "송일국",
-          "traffic": "20000"
-        },
-        {
-          "title": "가요대제전",
-          "traffic": "100000"
         },
         {
           "title": "sbs 연예대상",
@@ -307,12 +299,16 @@
           "traffic": "2000"
         },
         {
-          "title": "새해 첫곡",
+          "title": "배우",
           "traffic": "5000"
         },
         {
           "title": "차승원",
           "traffic": "5000"
+        },
+        {
+          "title": "디스패치",
+          "traffic": "2000"
         },
         {
           "title": "sbs 연기대상",
@@ -323,28 +319,32 @@
           "traffic": "2000"
         },
         {
-          "title": "전소영",
+          "title": "new year's eve",
+          "traffic": "20000"
+        },
+        {
+          "title": "카리나",
+          "traffic": "100000"
+        },
+        {
+          "title": "새해 첫곡",
+          "traffic": "5000"
+        },
+        {
+          "title": "진기주",
           "traffic": "2000"
         },
         {
-          "title": "남궁민",
-          "traffic": "2000"
+          "title": "변우석",
+          "traffic": "1000"
         },
         {
-          "title": "디스패치",
-          "traffic": "2000"
+          "title": "서인영",
+          "traffic": "100000"
         },
         {
-          "title": "김민경",
-          "traffic": "50000"
-        },
-        {
-          "title": "mbc",
-          "traffic": "2000"
-        },
-        {
-          "title": "홍백가합전",
-          "traffic": "2000"
+          "title": "송일국",
+          "traffic": "20000"
         }
       ]
     },
@@ -355,7 +355,7 @@
       "source": "https://trends.google.com/trending?geo=KR&hours=168&hl=ko",
       "method": "related_keyword_filter",
       "googleCategoryIds": [],
-      "updatedAt": "2026-12-31T16:17:54.638082+00:00",
+      "updatedAt": "2026-12-31T21:59:18.808631+00:00",
       "status": "ok",
       "refreshFailed": false,
       "totalAvailable": 0,
@@ -370,11 +370,15 @@
       "googleCategoryIds": [
         1
       ],
-      "updatedAt": "2026-12-31T16:17:54.638082+00:00",
+      "updatedAt": "2026-12-31T21:59:18.808631+00:00",
       "status": "ok",
       "refreshFailed": false,
       "totalAvailable": 11,
       "items": [
+        {
+          "title": "테슬라",
+          "traffic": "50000"
+        },
         {
           "title": "중고차",
           "traffic": "2000"
@@ -384,16 +388,12 @@
           "traffic": "2000"
         },
         {
-          "title": "박용진",
-          "traffic": "500"
+          "title": "하이브리드 차량",
+          "traffic": "10000"
         },
         {
           "title": "현대자동차그룹",
           "traffic": "2000"
-        },
-        {
-          "title": "하이브리드 차량",
-          "traffic": "10000"
         },
         {
           "title": "현대자동차",
@@ -430,46 +430,46 @@
       "googleCategoryIds": [
         19
       ],
-      "updatedAt": "2026-12-31T16:17:54.638082+00:00",
+      "updatedAt": "2026-12-31T21:59:18.808631+00:00",
       "status": "ok",
       "refreshFailed": false,
       "totalAvailable": 11,
       "items": [
         {
-          "title": "비행기",
-          "traffic": "5000"
-        },
-        {
-          "title": "항공기",
-          "traffic": "500"
+          "title": "연휴",
+          "traffic": "2000"
         },
         {
           "title": "양산 도시철도",
           "traffic": "2000"
         },
         {
-          "title": "관광",
-          "traffic": "5000"
+          "title": "항공기",
+          "traffic": "500"
         },
         {
-          "title": "동해선",
-          "traffic": "500"
+          "title": "관광",
+          "traffic": "5000"
         },
         {
           "title": "철도",
           "traffic": "2000"
         },
         {
+          "title": "동해선",
+          "traffic": "500"
+        },
+        {
           "title": "김포골드라인",
           "traffic": "1000"
         },
         {
-          "title": "과천시",
-          "traffic": "100"
-        },
-        {
           "title": "금오산케이블카",
           "traffic": "1000"
+        },
+        {
+          "title": "파라타항공",
+          "traffic": "200"
         },
         {
           "title": "버스",
@@ -490,58 +490,58 @@
       "googleCategoryIds": [
         3
       ],
-      "updatedAt": "2026-12-31T16:17:54.638082+00:00",
+      "updatedAt": "2026-12-31T21:59:18.808631+00:00",
       "status": "ok",
       "refreshFailed": false,
-      "totalAvailable": 224,
+      "totalAvailable": 221,
       "items": [
         {
-          "title": "테슬라",
-          "traffic": "50000"
+          "title": "추미애",
+          "traffic": "20000"
         },
         {
           "title": "캐디",
           "traffic": "5000"
         },
         {
-          "title": "비행기",
+          "title": "기초노령연금",
           "traffic": "5000"
         },
         {
-          "title": "하이마트",
-          "traffic": "2000"
+          "title": "맥주",
+          "traffic": "1000"
         },
         {
           "title": "담보 대출",
           "traffic": "2000"
         },
         {
-          "title": "서동주",
+          "title": "수원발 ktx",
           "traffic": "1000"
         },
         {
-          "title": "수원발 ktx",
-          "traffic": "500"
+          "title": "서동주",
+          "traffic": "1000"
         },
         {
           "title": "삼성물산",
           "traffic": "500"
         },
         {
-          "title": "추미애",
-          "traffic": "20000"
+          "title": "세액공제",
+          "traffic": "200"
+        },
+        {
+          "title": "삼성전기",
+          "traffic": "50000"
         },
         {
           "title": "압구정 현대아파트",
           "traffic": "10000"
         },
         {
-          "title": "올해",
+          "title": "엘앤에프",
           "traffic": "200"
-        },
-        {
-          "title": "삼성전기",
-          "traffic": "50000"
         },
         {
           "title": "삼성",
@@ -552,28 +552,28 @@
           "traffic": "20000"
         },
         {
-          "title": "기초노령연금",
-          "traffic": "5000"
-        },
-        {
-          "title": "k1 전차",
-          "traffic": "2000"
+          "title": "네이버",
+          "traffic": "10000"
         },
         {
           "title": "거래",
           "traffic": "20000"
         },
         {
-          "title": "스타일난다",
-          "traffic": "500"
-        },
-        {
           "title": "은행",
           "traffic": "10000"
         },
         {
-          "title": "커피",
+          "title": "k1 전차",
+          "traffic": "2000"
+        },
+        {
+          "title": "종이팩",
           "traffic": "5000"
+        },
+        {
+          "title": "증권회사",
+          "traffic": "2000"
         }
       ]
     },
@@ -587,18 +587,18 @@
         15,
         18
       ],
-      "updatedAt": "2026-12-31T16:17:54.638082+00:00",
+      "updatedAt": "2026-12-31T21:59:18.808631+00:00",
       "status": "ok",
       "refreshFailed": false,
-      "totalAvailable": 21,
+      "totalAvailable": 20,
       "items": [
-        {
-          "title": "소프트웨어 개발자",
-          "traffic": "5000"
-        },
         {
           "title": "삼성 갤럭시 z 시리즈",
           "traffic": "2000"
+        },
+        {
+          "title": "소프트웨어 개발자",
+          "traffic": "5000"
         },
         {
           "title": "컴퓨터",
@@ -641,15 +641,11 @@
           "traffic": "1000"
         },
         {
-          "title": "대장암",
-          "traffic": "1000"
-        },
-        {
           "title": "제프리 힌턴",
           "traffic": "1000"
         },
         {
-          "title": "ai",
+          "title": "대장암",
           "traffic": "1000"
         },
         {
@@ -657,12 +653,12 @@
           "traffic": "500"
         },
         {
-          "title": "포스텍",
-          "traffic": "200"
+          "title": "ai",
+          "traffic": "1000"
         },
         {
-          "title": "삼성 갤럭시",
-          "traffic": "500"
+          "title": "포스텍",
+          "traffic": "200"
         },
         {
           "title": "보안뉴스",
@@ -671,6 +667,10 @@
         {
           "title": "아이폰",
           "traffic": "500"
+        },
+        {
+          "title": "이데일리",
+          "traffic": "100"
         }
       ]
     },
@@ -683,14 +683,18 @@
       "googleCategoryIds": [
         17
       ],
-      "updatedAt": "2026-12-31T16:17:54.638082+00:00",
+      "updatedAt": "2026-12-31T21:59:18.808631+00:00",
       "status": "ok",
       "refreshFailed": false,
-      "totalAvailable": 177,
+      "totalAvailable": 175,
       "items": [
         {
           "title": "권희동",
           "traffic": "10000"
+        },
+        {
+          "title": "디에고 시메오네",
+          "traffic": "5000"
         },
         {
           "title": "세계 배드민턴 연맹",
@@ -701,11 +705,7 @@
           "traffic": "2000"
         },
         {
-          "title": "디에고 시메오네",
-          "traffic": "5000"
-        },
-        {
-          "title": "안양 정관장 대 썬더스",
+          "title": "정승원",
           "traffic": "1000"
         },
         {
@@ -713,16 +713,16 @@
           "traffic": "50000"
         },
         {
-          "title": "정승원",
+          "title": "안양 정관장 대 썬더스",
+          "traffic": "1000"
+        },
+        {
+          "title": "타일러 오스틴",
           "traffic": "500"
         },
         {
           "title": "애스턴 빌라 대 리버풀",
           "traffic": "10000"
-        },
-        {
-          "title": "2026",
-          "traffic": "500"
         },
         {
           "title": "풀럼 대 아스널",
@@ -737,19 +737,27 @@
           "traffic": "5000"
         },
         {
-          "title": "수원 kt 대 고양 소노",
-          "traffic": "1000"
-        },
-        {
           "title": "야구",
           "traffic": "50000"
+        },
+        {
+          "title": "두산 베어스",
+          "traffic": "20000"
         },
         {
           "title": "kbo 리그",
           "traffic": "5000"
         },
         {
-          "title": "두산 베어스",
+          "title": "박건우",
+          "traffic": "2000"
+        },
+        {
+          "title": "토트넘 대 본머스",
+          "traffic": "20000"
+        },
+        {
+          "title": "kia 타이거즈",
           "traffic": "20000"
         },
         {
@@ -757,16 +765,8 @@
           "traffic": "2000"
         },
         {
-          "title": "nhk",
-          "traffic": "500"
-        },
-        {
-          "title": "박건우",
+          "title": "김대유",
           "traffic": "2000"
-        },
-        {
-          "title": "ddp",
-          "traffic": "100"
         }
       ]
     },
@@ -779,18 +779,22 @@
       "googleCategoryIds": [
         7
       ],
-      "updatedAt": "2026-12-31T16:17:54.638082+00:00",
+      "updatedAt": "2026-12-31T21:59:18.808631+00:00",
       "status": "ok",
       "refreshFailed": false,
       "totalAvailable": 27,
       "items": [
         {
-          "title": "무릎",
+          "title": "아침",
           "traffic": "2000"
         },
         {
-          "title": "건강보험",
-          "traffic": "10000"
+          "title": "일출",
+          "traffic": "2000"
+        },
+        {
+          "title": "무릎",
+          "traffic": "2000"
         },
         {
           "title": "혈당",
@@ -817,12 +821,12 @@
           "traffic": "10000"
         },
         {
-          "title": "의료",
-          "traffic": "1000"
-        },
-        {
           "title": "뇌",
           "traffic": "2000"
+        },
+        {
+          "title": "의료",
+          "traffic": "1000"
         },
         {
           "title": "김송",
@@ -851,10 +855,6 @@
         {
           "title": "의사",
           "traffic": "2000"
-        },
-        {
-          "title": "영양군",
-          "traffic": "200"
         },
         {
           "title": "정은경",
