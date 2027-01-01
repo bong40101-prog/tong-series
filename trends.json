@@ -2,54 +2,78 @@
   "schema": 2,
   "country": "KR",
   "source": "https://trends.google.com/trending?geo=KR&hours=24&hl=ko",
-  "updatedAt": "2027-01-01T10:15:31.719481+00:00",
+  "updatedAt": "2027-01-01T18:16:49.863145+00:00",
   "items": [
-    {
-      "title": "새해 첫날",
-      "traffic": "100000"
-    },
     {
       "title": "땅",
       "traffic": "50000"
+    },
+    {
+      "title": "현금",
+      "traffic": "50000"
+    },
+    {
+      "title": "mc몽",
+      "traffic": "20000"
+    },
+    {
+      "title": "김준수",
+      "traffic": "10000"
     },
     {
       "title": "용암",
       "traffic": "20000"
     },
     {
-      "title": "mc몽",
-      "traffic": "10000"
-    },
-    {
-      "title": "new year's day",
-      "traffic": "10000"
-    },
-    {
-      "title": "하이마트",
-      "traffic": "10000"
-    },
-    {
       "title": "총학생회",
-      "traffic": "10000"
+      "traffic": "20000"
     },
     {
-      "title": "황정음",
-      "traffic": "10000"
-    },
-    {
-      "title": "김지원",
-      "traffic": "10000"
-    },
-    {
-      "title": "변우석",
-      "traffic": "10000"
-    },
-    {
-      "title": "김준수",
+      "title": "에스컬레이터",
       "traffic": "5000"
     },
     {
-      "title": "하석진",
+      "title": "임세령",
+      "traffic": "2000"
+    },
+    {
+      "title": "이승엽",
+      "traffic": "5000"
+    },
+    {
+      "title": "아버지",
+      "traffic": "5000"
+    },
+    {
+      "title": "군인",
+      "traffic": "5000"
+    },
+    {
+      "title": "알나스르 대 알힐랄",
+      "traffic": "1000"
+    },
+    {
+      "title": "김밥",
+      "traffic": "2000"
+    },
+    {
+      "title": "엄지성",
+      "traffic": "1000"
+    },
+    {
+      "title": "al-nassr vs al-hilal",
+      "traffic": "500"
+    },
+    {
+      "title": "김중연",
+      "traffic": "2000"
+    },
+    {
+      "title": "대한민국 행정안전부",
+      "traffic": "1000"
+    },
+    {
+      "title": "사고",
       "traffic": "10000"
     },
     {
@@ -57,32 +81,8 @@
       "traffic": "10000"
     },
     {
-      "title": "에스컬레이터",
-      "traffic": "2000"
-    },
-    {
-      "title": "kbs 연기대상",
-      "traffic": "10000"
-    },
-    {
-      "title": "핵연료",
-      "traffic": "10000"
-    },
-    {
-      "title": "이승엽",
-      "traffic": "2000"
-    },
-    {
-      "title": "경무관",
-      "traffic": "5000"
-    },
-    {
-      "title": "김밥",
-      "traffic": "2000"
-    },
-    {
-      "title": "군인",
-      "traffic": "2000"
+      "title": "공연",
+      "traffic": "20000"
     }
   ],
   "groups": [
@@ -93,57 +93,81 @@
       "source": "https://trends.google.com/trending?geo=KR&hours=24&hl=ko",
       "method": "google_feed_order",
       "googleCategoryIds": [],
-      "updatedAt": "2027-01-01T10:15:31.719481+00:00",
+      "updatedAt": "2027-01-01T18:16:49.863145+00:00",
       "status": "ok",
       "refreshFailed": false,
-      "totalAvailable": 183,
+      "totalAvailable": 134,
       "items": [
-        {
-          "title": "새해 첫날",
-          "traffic": "100000"
-        },
         {
           "title": "땅",
           "traffic": "50000"
+        },
+        {
+          "title": "현금",
+          "traffic": "50000"
+        },
+        {
+          "title": "mc몽",
+          "traffic": "20000"
+        },
+        {
+          "title": "김준수",
+          "traffic": "10000"
         },
         {
           "title": "용암",
           "traffic": "20000"
         },
         {
-          "title": "mc몽",
-          "traffic": "10000"
-        },
-        {
-          "title": "new year's day",
-          "traffic": "10000"
-        },
-        {
-          "title": "하이마트",
-          "traffic": "10000"
-        },
-        {
           "title": "총학생회",
-          "traffic": "10000"
+          "traffic": "20000"
         },
         {
-          "title": "황정음",
-          "traffic": "10000"
-        },
-        {
-          "title": "김지원",
-          "traffic": "10000"
-        },
-        {
-          "title": "변우석",
-          "traffic": "10000"
-        },
-        {
-          "title": "김준수",
+          "title": "에스컬레이터",
           "traffic": "5000"
         },
         {
-          "title": "하석진",
+          "title": "임세령",
+          "traffic": "2000"
+        },
+        {
+          "title": "이승엽",
+          "traffic": "5000"
+        },
+        {
+          "title": "아버지",
+          "traffic": "5000"
+        },
+        {
+          "title": "군인",
+          "traffic": "5000"
+        },
+        {
+          "title": "알나스르 대 알힐랄",
+          "traffic": "1000"
+        },
+        {
+          "title": "김밥",
+          "traffic": "2000"
+        },
+        {
+          "title": "엄지성",
+          "traffic": "1000"
+        },
+        {
+          "title": "al-nassr vs al-hilal",
+          "traffic": "500"
+        },
+        {
+          "title": "김중연",
+          "traffic": "2000"
+        },
+        {
+          "title": "대한민국 행정안전부",
+          "traffic": "1000"
+        },
+        {
+          "title": "사고",
           "traffic": "10000"
         },
         {
@@ -151,32 +175,8 @@
           "traffic": "10000"
         },
         {
-          "title": "에스컬레이터",
-          "traffic": "2000"
-        },
-        {
-          "title": "kbs 연기대상",
-          "traffic": "10000"
-        },
-        {
-          "title": "핵연료",
-          "traffic": "10000"
-        },
-        {
-          "title": "이승엽",
-          "traffic": "2000"
-        },
-        {
-          "title": "경무관",
-          "traffic": "5000"
-        },
-        {
-          "title": "김밥",
-          "traffic": "2000"
-        },
-        {
-          "title": "군인",
-          "traffic": "2000"
+          "title": "공연",
+          "traffic": "20000"
         }
       ]
     },
@@ -189,34 +189,26 @@
       "googleCategoryIds": [
         5
       ],
-      "updatedAt": "2027-01-01T10:15:31.719481+00:00",
+      "updatedAt": "2027-01-01T18:16:49.863145+00:00",
       "status": "ok",
       "refreshFailed": false,
-      "totalAvailable": 15,
+      "totalAvailable": 13,
       "items": [
         {
           "title": "김밥",
           "traffic": "2000"
         },
         {
-          "title": "떡국 레시피",
-          "traffic": "20000"
+          "title": "커피",
+          "traffic": "10000"
         },
         {
-          "title": "전북 현대 모터스 fc",
-          "traffic": "1000"
-        },
-        {
-          "title": "밥",
-          "traffic": "20000"
+          "title": "떡국",
+          "traffic": "2000"
         },
         {
           "title": "굴",
           "traffic": "10000"
-        },
-        {
-          "title": "커피",
-          "traffic": "5000"
         },
         {
           "title": "생선",
@@ -231,12 +223,12 @@
           "traffic": "5000"
         },
         {
-          "title": "유튜브",
-          "traffic": "5000"
-        },
-        {
           "title": "행운버거",
           "traffic": "2000"
+        },
+        {
+          "title": "유튜브",
+          "traffic": "5000"
         },
         {
           "title": "배스킨라빈스",
@@ -265,10 +257,10 @@
       "googleCategoryIds": [
         4
       ],
-      "updatedAt": "2027-01-01T10:15:31.719481+00:00",
+      "updatedAt": "2027-01-01T18:16:49.863145+00:00",
       "status": "ok",
       "refreshFailed": false,
-      "totalAvailable": 205,
+      "totalAvailable": 198,
       "items": [
         {
           "title": "김흥국",
@@ -276,6 +268,10 @@
         },
         {
           "title": "mc몽",
+          "traffic": "20000"
+        },
+        {
+          "title": "김준수",
           "traffic": "10000"
         },
         {
@@ -288,35 +284,19 @@
         },
         {
           "title": "김지원",
-          "traffic": "10000"
-        },
-        {
-          "title": "김준수",
-          "traffic": "5000"
-        },
-        {
-          "title": "하석진",
-          "traffic": "10000"
-        },
-        {
-          "title": "송일국",
           "traffic": "20000"
-        },
-        {
-          "title": "kbs 연기대상",
-          "traffic": "10000"
         },
         {
           "title": "sbs 연예대상",
           "traffic": "10000"
         },
         {
-          "title": "진기주",
-          "traffic": "5000"
+          "title": "임세령",
+          "traffic": "2000"
         },
         {
-          "title": "새해인사",
-          "traffic": "5000"
+          "title": "하니",
+          "traffic": "20000"
         },
         {
           "title": "디스패치",
@@ -327,14 +307,6 @@
           "traffic": "50000"
         },
         {
-          "title": "김연경",
-          "traffic": "20000"
-        },
-        {
-          "title": "공연",
-          "traffic": "100000"
-        },
-        {
           "title": "김중연",
           "traffic": "20000"
         },
@@ -343,12 +315,32 @@
           "traffic": "50000"
         },
         {
+          "title": "김태희",
+          "traffic": "100000"
+        },
+        {
           "title": "카리나",
           "traffic": "100000"
         },
         {
-          "title": "유시은",
-          "traffic": "500"
+          "title": "kbs 연기대상",
+          "traffic": "10000"
+        },
+        {
+          "title": "오은영",
+          "traffic": "200000"
+        },
+        {
+          "title": "서인영",
+          "traffic": "100000"
+        },
+        {
+          "title": "김연경",
+          "traffic": "20000"
+        },
+        {
+          "title": "권영선 피아니스트",
+          "traffic": "50000"
         }
       ]
     },
@@ -359,7 +351,7 @@
       "source": "https://trends.google.com/trending?geo=KR&hours=168&hl=ko",
       "method": "related_keyword_filter",
       "googleCategoryIds": [],
-      "updatedAt": "2027-01-01T10:15:31.719481+00:00",
+      "updatedAt": "2027-01-01T18:16:49.863145+00:00",
       "status": "ok",
       "refreshFailed": false,
       "totalAvailable": 0,
@@ -374,30 +366,30 @@
       "googleCategoryIds": [
         1
       ],
-      "updatedAt": "2027-01-01T10:15:31.719481+00:00",
+      "updatedAt": "2027-01-01T18:16:49.863145+00:00",
       "status": "ok",
       "refreshFailed": false,
       "totalAvailable": 12,
       "items": [
         {
-          "title": "새해 첫날",
-          "traffic": "200000"
+          "title": "테슬라",
+          "traffic": "50000"
+        },
+        {
+          "title": "이투데이",
+          "traffic": "2000"
+        },
+        {
+          "title": "르노 그랑 콜레오스",
+          "traffic": "10000"
         },
         {
           "title": "자동차 검사",
           "traffic": "2000"
         },
         {
-          "title": "이투데이",
-          "traffic": "500"
-        },
-        {
           "title": "중고차",
           "traffic": "2000"
-        },
-        {
-          "title": "하이브리드 차량",
-          "traffic": "10000"
         },
         {
           "title": "현대자동차그룹",
@@ -438,18 +430,14 @@
       "googleCategoryIds": [
         19
       ],
-      "updatedAt": "2027-01-01T10:15:31.719481+00:00",
+      "updatedAt": "2027-01-01T18:16:49.863145+00:00",
       "status": "ok",
       "refreshFailed": false,
-      "totalAvailable": 9,
+      "totalAvailable": 8,
       "items": [
         {
-          "title": "비행기",
-          "traffic": "10000"
-        },
-        {
-          "title": "버스",
-          "traffic": "2000"
+          "title": "시간",
+          "traffic": "5000"
         },
         {
           "title": "관광",
@@ -490,10 +478,10 @@
       "googleCategoryIds": [
         3
       ],
-      "updatedAt": "2027-01-01T10:15:31.719481+00:00",
+      "updatedAt": "2027-01-01T18:16:49.863145+00:00",
       "status": "ok",
       "refreshFailed": false,
-      "totalAvailable": 215,
+      "totalAvailable": 214,
       "items": [
         {
           "title": "땅",
@@ -512,43 +500,39 @@
           "traffic": "5000"
         },
         {
+          "title": "커피",
+          "traffic": "10000"
+        },
+        {
           "title": "로보택시",
           "traffic": "2000"
         },
         {
-          "title": "건강보험",
-          "traffic": "10000"
-        },
-        {
           "title": "무역",
-          "traffic": "1000"
-        },
-        {
-          "title": "광주광역시",
-          "traffic": "500"
+          "traffic": "2000"
         },
         {
           "title": "자영업",
           "traffic": "5000"
         },
         {
-          "title": "용인반도체클러스터",
-          "traffic": "2000"
-        },
-        {
-          "title": "대동모빌리티",
-          "traffic": "500"
-        },
-        {
           "title": "삼성전기",
           "traffic": "50000"
+        },
+        {
+          "title": "삼성",
+          "traffic": "20000"
         },
         {
           "title": "압구정 현대아파트",
           "traffic": "10000"
         },
         {
-          "title": "삼성",
+          "title": "용인반도체클러스터",
+          "traffic": "2000"
+        },
+        {
+          "title": "예금",
           "traffic": "20000"
         },
         {
@@ -556,24 +540,28 @@
           "traffic": "5000"
         },
         {
-          "title": "예금",
+          "title": "거래",
           "traffic": "20000"
         },
         {
           "title": "주가",
-          "traffic": "5000"
+          "traffic": "2000"
+        },
+        {
+          "title": "광주광역시",
+          "traffic": "1000"
         },
         {
           "title": "담보 대출",
           "traffic": "2000"
         },
         {
-          "title": "이데일리",
-          "traffic": "1000"
+          "title": "은행",
+          "traffic": "10000"
         },
         {
-          "title": "삼성물산",
-          "traffic": "1000"
+          "title": "세액공제",
+          "traffic": "2000"
         }
       ]
     },
@@ -587,10 +575,10 @@
         15,
         18
       ],
-      "updatedAt": "2027-01-01T10:15:31.719481+00:00",
+      "updatedAt": "2027-01-01T18:16:49.863145+00:00",
       "status": "ok",
       "refreshFailed": false,
-      "totalAvailable": 19,
+      "totalAvailable": 21,
       "items": [
         {
           "title": "삼성 갤럭시 z 시리즈",
@@ -601,16 +589,20 @@
           "traffic": "5000"
         },
         {
-          "title": "컴퓨터",
-          "traffic": "2000"
+          "title": "설날",
+          "traffic": "1000"
         },
         {
           "title": "가격",
           "traffic": "2000"
         },
         {
-          "title": "모빙",
-          "traffic": "500"
+          "title": "컴퓨터",
+          "traffic": "2000"
+        },
+        {
+          "title": "lg디스플레이",
+          "traffic": "200"
         },
         {
           "title": "편의점",
@@ -619,6 +611,10 @@
         {
           "title": "아폴로 8 호",
           "traffic": "2000"
+        },
+        {
+          "title": "모빙",
+          "traffic": "500"
         },
         {
           "title": "영재학교",
@@ -663,10 +659,6 @@
         {
           "title": "보안뉴스",
           "traffic": "100"
-        },
-        {
-          "title": "아이폰",
-          "traffic": "500"
         }
       ]
     },
@@ -679,21 +671,25 @@
       "googleCategoryIds": [
         17
       ],
-      "updatedAt": "2027-01-01T10:15:31.719481+00:00",
+      "updatedAt": "2027-01-01T18:16:49.863145+00:00",
       "status": "ok",
       "refreshFailed": false,
-      "totalAvailable": 176,
+      "totalAvailable": 179,
       "items": [
         {
-          "title": "정승원",
+          "title": "알나스르 대 알힐랄",
+          "traffic": "1000"
+        },
+        {
+          "title": "엄지성",
           "traffic": "2000"
         },
         {
-          "title": "황연주",
-          "traffic": "5000"
+          "title": "al-nassr vs al-hilal",
+          "traffic": "500"
         },
         {
-          "title": "리영직",
+          "title": "스완지 시티 대 찰턴",
           "traffic": "1000"
         },
         {
@@ -701,59 +697,39 @@
           "traffic": "10000"
         },
         {
-          "title": "최주환",
-          "traffic": "200"
-        },
-        {
-          "title": "권희동",
-          "traffic": "10000"
+          "title": "황연주",
+          "traffic": "5000"
         },
         {
           "title": "맨유 대 선덜랜드",
           "traffic": "50000"
         },
         {
-          "title": "옌스 카스트로프",
-          "traffic": "2000"
+          "title": "권희동",
+          "traffic": "10000"
         },
         {
-          "title": "kia 타이거즈",
-          "traffic": "10000"
+          "title": "김효주",
+          "traffic": "1000"
+        },
+        {
+          "title": "브리스틀 시티 대 웨스트 햄",
+          "traffic": "500"
+        },
+        {
+          "title": "정승원",
+          "traffic": "2000"
         },
         {
           "title": "골프",
           "traffic": "5000"
         },
         {
-          "title": "레알 마드리드 cf",
-          "traffic": "200"
-        },
-        {
-          "title": "원주 db 대 창원 lg",
-          "traffic": "1000"
-        },
-        {
-          "title": "여자 월드컵",
-          "traffic": "1000"
-        },
-        {
           "title": "세계 배드민턴 연맹",
           "traffic": "5000"
         },
         {
-          "title": "강성형",
-          "traffic": "2000"
-        },
-        {
-          "title": "뉴올리언스 대 la 레이커스",
-          "traffic": "2000"
-        },
-        {
-          "title": "애스턴 빌라 대 리버풀",
-          "traffic": "10000"
-        },
-        {
-          "title": "전북 현대 모터스 fc",
+          "title": "리영직",
           "traffic": "1000"
         },
         {
@@ -761,8 +737,24 @@
           "traffic": "20000"
         },
         {
+          "title": "kia 타이거즈",
+          "traffic": "10000"
+        },
+        {
+          "title": "애스턴 빌라 대 리버풀",
+          "traffic": "10000"
+        },
+        {
           "title": "야구",
           "traffic": "50000"
+        },
+        {
+          "title": "강성형",
+          "traffic": "2000"
+        },
+        {
+          "title": "풀럼 대 아스널",
+          "traffic": "5000"
         }
       ]
     },
@@ -775,14 +767,18 @@
       "googleCategoryIds": [
         7
       ],
-      "updatedAt": "2027-01-01T10:15:31.719481+00:00",
+      "updatedAt": "2027-01-01T18:16:49.863145+00:00",
       "status": "ok",
       "refreshFailed": false,
       "totalAvailable": 25,
       "items": [
         {
-          "title": "건강보험",
+          "title": "혈당",
           "traffic": "10000"
+        },
+        {
+          "title": "종합병원",
+          "traffic": "200"
         },
         {
           "title": "만성",
@@ -793,16 +789,12 @@
           "traffic": "2000"
         },
         {
-          "title": "건강",
-          "traffic": "2000"
-        },
-        {
           "title": "노화",
           "traffic": "10000"
         },
         {
-          "title": "밥",
-          "traffic": "20000"
+          "title": "건강",
+          "traffic": "2000"
         },
         {
           "title": "감염",
@@ -817,20 +809,20 @@
           "traffic": "10000"
         },
         {
-          "title": "뇌",
-          "traffic": "2000"
-        },
-        {
           "title": "김송",
           "traffic": "10000"
         },
         {
-          "title": "의료",
-          "traffic": "1000"
+          "title": "뇌",
+          "traffic": "2000"
         },
         {
           "title": "강남세브란스병원",
           "traffic": "2000"
+        },
+        {
+          "title": "의료",
+          "traffic": "1000"
         },
         {
           "title": "나영석",
@@ -845,12 +837,12 @@
           "traffic": "2000"
         },
         {
-          "title": "정은경",
-          "traffic": "200"
-        },
-        {
           "title": "간호사",
           "traffic": "500"
+        },
+        {
+          "title": "정은경",
+          "traffic": "200"
         },
         {
           "title": "스포츠",
